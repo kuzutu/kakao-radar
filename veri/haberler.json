@@ -1,10 +1,23 @@
 {
- "uretim": "2026-11-28T12:18:50.452077+00:00",
+ "uretim": "2026-11-28T20:32:52.179407+00:00",
  "kaynakSayisi": 27,
  "calisanKaynak": 17,
- "haberSayisi": 94,
+ "haberSayisi": 95,
  "cevirili": true,
  "haberler": [
+  {
+   "baslik": "Côte d’Ivoire-AIP/ Des chercheurs du CNRA opposés au transfert de leur patrimoine scientifique vers le nouvel Institut du café et du cacao",
+   "link": "https://www.aip.ci/cote-divoire-aip-des-chercheurs-du-cnra-opposes-au-transfert-de-leur-patrimoine-scientifique-vers-le-nouvel-institut-du-cafe-et-du-cacao/?utm_source=rss&utm_medium=rss&utm_campaign=cote-divoire-aip-des-chercheurs-du-cnra-opposes-au-transfert-de-leur-patrimoine-scientifique-vers-le-nouvel-institut-du-cafe-et-du-cacao",
+   "tarih": "2026-11-28T11:39:50+00:00",
+   "ozet": "",
+   "kaynak": "AIP · CI resmî ajans",
+   "grup": "AIP · CI resmî ajans",
+   "alan": "aip.ci",
+   "w": 1.0,
+   "kaynakUyari": "",
+   "baslikTR": "Fildişi Sahili-AIP/CNRA araştırmacıları, bilimsel miraslarının yeni Kahve ve Kakao Enstitüsü'ne aktarılmasına karşı çıktı",
+   "okunur": true
+  },
   {
    "baslik": "Ghana agri group welcomes free cocoa crop fertiliser campaign",
    "link": "https://www.confectioneryproduction.com/news/60466/ghana-group-welcomes-vital-free-cocoa-crop-fertiliser-campaign/",
@@ -1232,7 +1245,7 @@
   [
    "ICCO",
    "10 haber",
-   958,
+   1017,
    "https://www.icco.org/wp-json/wp/v2/posts?per_page=20&orderby=date&order=desc&_fields=title,link,date,excerpt",
    "dogrudan",
    null,
@@ -1241,7 +1254,7 @@
   [
    "CIGHCI · Fildişi-Gana",
    "2 haber",
-   1386,
+   1552,
    "https://www.cighci.org/wp-json/wp/v2/posts?per_page=20&orderby=date&order=desc&_fields=title,link,date,excerpt",
    "dogrudan",
    null,
@@ -1250,7 +1263,7 @@
   [
    "ECA · Avrupa öğütme",
    "3 kayit var ama hepsi 60 gunden eski",
-   14297,
+   14421,
    "",
    "",
    null,
@@ -1259,7 +1272,7 @@
   [
    "CAOBISCO · AB sanayi",
    "konuya uyan haber yok (20 kayit tarandi)",
-   57578,
+   58343,
    "",
    "",
    null,
@@ -1268,7 +1281,7 @@
   [
    "CocoaRadar",
    "15 haber",
-   125,
+   170,
    "https://cocoaradar.com/archive/rss/",
    "dogrudan",
    null,
@@ -1277,7 +1290,7 @@
   [
    "World Cocoa Foundation",
    "2 haber",
-   513,
+   519,
    "https://worldcocoafoundation.org/news-and-resources/resources-feed.xml",
    "onbellek",
    null,
@@ -1286,7 +1299,7 @@
   [
    "The Cocoa Post",
    "25 kayit var ama hepsi 60 gunden eski",
-   7682,
+   8506,
    "",
    "",
    null,
@@ -1295,7 +1308,7 @@
   [
    "CocoaIntel",
    "15 haber",
-   170,
+   56,
    "https://www.cocoaintel.com/feed/",
    "dogrudan",
    null,
@@ -1304,7 +1317,7 @@
   [
    "Panamir",
    "besleme tanimsiz (988 bayt, vekil)",
-   39076,
+   38930,
    "",
    "",
    null,
@@ -1313,7 +1326,7 @@
   [
    "Barchart · Softs",
    "4 haber",
-   119,
+   185,
    "https://www.barchart.com/news/rss/commodities/softs",
    "dogrudan",
    null,
@@ -1322,7 +1335,7 @@
   [
    "ConfectioneryNews",
    "8 haber",
-   270,
+   220,
    "https://www.confectionerynews.com/arc/outboundfeeds/rss/",
    "dogrudan",
    null,
@@ -1331,7 +1344,7 @@
   [
    "FoodNavigator",
    "4 haber",
-   160,
+   224,
    "https://www.foodnavigator.com/arc/outboundfeeds/rss/",
    "dogrudan",
    null,
@@ -1340,7 +1353,7 @@
   [
    "Food Manufacture",
    "konuya uyan haber yok (20 kayit tarandi)",
-   6945,
+   7272,
    "",
    "",
    null,
@@ -1349,7 +1362,7 @@
   [
    "Bakery & Snacks",
    "1 haber",
-   247,
+   182,
    "https://www.bakeryandsnacks.com/arc/outboundfeeds/rss/",
    "dogrudan",
    null,
@@ -1358,7 +1371,7 @@
   [
    "Confectionery Production",
    "9 haber",
-   1508,
+   1904,
    "https://www.confectioneryproduction.com/?s=cocoa&feed=rss2",
    "dogrudan",
    null,
@@ -1367,7 +1380,7 @@
   [
    "MyJoyOnline · GH",
    "15 haber",
-   771,
+   271,
    "https://www.myjoyonline.com/?s=cocoa&feed=rss2",
    "dogrudan",
    null,
@@ -1375,8 +1388,8 @@
   ],
   [
    "AIP · CI resmî ajans",
-   "4 haber",
-   15549,
+   "5 haber",
+   18690,
    "https://www.aip.ci/?s=cacao&feed=rss2",
    "dogrudan",
    null,
@@ -1384,8 +1397,8 @@
   ],
   [
    "Sika Finance · CI",
-   "besleme tanimsiz (17492 bayt, vekil)",
-   33165,
+   "worker: HTTP Error 404: Not Found | allorigins: The read operation tim",
+   61371,
    "",
    "",
    null,
@@ -1394,7 +1407,7 @@
   [
    "Business in Cameroon",
    "1 haber",
-   402,
+   670,
    "https://www.businessincameroon.com/index.php/component/obrss/fullrss",
    "onbellek",
    null,
@@ -1403,7 +1416,7 @@
   [
    "Investir au Cameroun",
    "worker: HTTP Error 500: Internal Server Err | allorigins: The read ope",
-   34510,
+   34699,
    "",
    "",
    null,
@@ -1411,8 +1424,8 @@
   ],
   [
    "BusinessDay · NG",
-   "besleme tanimsiz (88074 bayt, vekil)",
-   22298,
+   "besleme tanimsiz (88073 bayt, vekil)",
+   22797,
    "",
    "",
    null,
@@ -1421,7 +1434,7 @@
   [
    "Anecacao · EC",
    "1 haber",
-   2078,
+   1655,
    "https://www.anecacao.com/feed/",
    "dogrudan",
    null,
@@ -1430,7 +1443,7 @@
   [
    "Intl Cocoa Initiative",
    "8 haber",
-   597,
+   592,
    "https://www.cocoainitiative.org/rss.xml",
    "onbellek",
    null,
@@ -1439,7 +1452,7 @@
   [
    "Bank of Ghana",
    "konuya uyan haber yok (3 kayit tarandi)",
-   30511,
+   25771,
    "",
    "",
    null,
@@ -1448,7 +1461,7 @@
   [
    "3News · GH",
    "1 haber",
-   1389,
+   1392,
    "https://3news.com/tag/cocoa/feed/",
    "dogrudan",
    null,
@@ -1457,7 +1470,7 @@
   [
    "Asaase Radio · GH",
    "worker: HTTP Error 403: Forbidden | allorigins: The read operation tim",
-   60924,
+   60783,
    "",
    "",
    null,
@@ -1466,7 +1479,7 @@
   [
    "Ghanaian Times",
    "1 haber",
-   3819,
+   5047,
    "https://www.ghanaiantimes.com.gh/?s=cocoa&feed=rss2",
    "dogrudan",
    null,
