@@ -1,10 +1,36 @@
 {
- "uretim": "2026-11-29T18:15:51.525118+00:00",
+ "uretim": "2026-11-30T00:44:56.183796+00:00",
  "kaynakSayisi": 27,
  "calisanKaynak": 17,
- "haberSayisi": 94,
+ "haberSayisi": 95,
  "cevirili": true,
  "haberler": [
+  {
+   "baslik": "Sefwi Adjoafua residents urge Mahama to fulfil borehole promise as cocoa farms suffer",
+   "link": "https://www.myjoyonline.com/sefwi-adjoafua-residents-urge-mahama-to-fulfil-borehole-promise-as-cocoa-farms-suffer/",
+   "tarih": "2026-11-29T19:15:37+00:00",
+   "ozet": "Residents of Sefwi Adjoafua in the Western North Region have appealed to President John Mahama to fulfil his promises to cocoa farmers, accusing the government of failing to provide basic infrastructure needed to protect their farms and sustain production.",
+   "kaynak": "MyJoyOnline · GH",
+   "grup": "MyJoyOnline · GH",
+   "alan": "myjoyonline.com",
+   "w": 0.9,
+   "kaynakUyari": "",
+   "baslikTR": "Sefwi Adjoafua sakinleri, kakao çiftlikleri zarar görürken Mahama'yı sondaj kuyusu sözlerini yerine getirmeye çağırdı",
+   "okunur": true
+  },
+  {
+   "baslik": "Miracles Aboagye accuses gov’t of worsening cocoa farmers’ hardship",
+   "link": "https://www.myjoyonline.com/miracles-aboagye-accuses-govt-of-worsening-cocoa-farmers-hardship/",
+   "tarih": "2026-11-29T18:56:07+00:00",
+   "ozet": "The NPP Director of Communications, Dennis Miracles Aboagye, has accused the Mahama administration of worsening the economic hardship facing cocoa farmers, insisting that the recent stability of the cedi has not translated into improved livelihoods for farming",
+   "kaynak": "MyJoyOnline · GH",
+   "grup": "MyJoyOnline · GH",
+   "alan": "myjoyonline.com",
+   "w": 0.9,
+   "kaynakUyari": "",
+   "baslikTR": "Mucizeler Aboagye, hükümeti kakao çiftçilerinin sıkıntısını daha da kötüleştirmekle suçladı",
+   "okunur": true
+  },
   {
    "baslik": "Côte d’Ivoire-AIP/ Des chercheurs du CNRA opposés au transfert de leur patrimoine scientifique vers le nouvel Institut du café et du cacao",
    "link": "https://www.aip.ci/cote-divoire-aip-des-chercheurs-du-cnra-opposes-au-transfert-de-leur-patrimoine-scientifique-vers-le-nouvel-institut-du-cafe-et-du-cacao/?utm_source=rss&utm_medium=rss&utm_campaign=cote-divoire-aip-des-chercheurs-du-cnra-opposes-au-transfert-de-leur-patrimoine-scientifique-vers-le-nouvel-institut-du-cafe-et-du-cacao",
@@ -458,19 +484,6 @@
    "w": 1.0,
    "kaynakUyari": "",
    "baslikTR": "Fildişi Sahili-AIP/Eşitlik Programı 3: Kakao sektöründeki paydaşlar sürdürülebilirlik zorluklarını aşmak için kolektif bir yaklaşım arıyor",
-   "okunur": true
-  },
-  {
-   "baslik": "Côte d’Ivoire-AIP /Les producteurs de café-cacao de la région de la Nawa sensibilisés à la couverture maladie universelle",
-   "link": "https://www.aip.ci/cote-divoire-aip-les-producteurs-de-cafe-cacao-de-la-region-de-la-nawa-sensibilises-a-la-couverture-maladie-universelle/?utm_source=rss&utm_medium=rss&utm_campaign=cote-divoire-aip-les-producteurs-de-cafe-cacao-de-la-region-de-la-nawa-sensibilises-a-la-couverture-maladie-universelle",
-   "tarih": "2026-11-25T09:20:18+00:00",
-   "ozet": "",
-   "kaynak": "AIP · CI resmî ajans",
-   "grup": "AIP · CI resmî ajans",
-   "alan": "aip.ci",
-   "w": 1.0,
-   "kaynakUyari": "",
-   "baslikTR": "Fildişi Sahili-AIP / Nawa bölgesindeki kahve-kakao üreticileri evrensel sağlık sigortası konusunda bilinçlendirildi",
    "okunur": true
   },
   {
@@ -1232,7 +1245,7 @@
   [
    "ICCO",
    "10 haber",
-   1271,
+   973,
    "https://www.icco.org/wp-json/wp/v2/posts?per_page=20&orderby=date&order=desc&_fields=title,link,date,excerpt",
    "dogrudan",
    null,
@@ -1241,7 +1254,7 @@
   [
    "CIGHCI · Fildişi-Gana",
    "2 haber",
-   1439,
+   1511,
    "https://www.cighci.org/wp-json/wp/v2/posts?per_page=20&orderby=date&order=desc&_fields=title,link,date,excerpt",
    "dogrudan",
    null,
@@ -1250,7 +1263,7 @@
   [
    "ECA · Avrupa öğütme",
    "3 kayit var ama hepsi 60 gunden eski",
-   18495,
+   16145,
    "",
    "",
    null,
@@ -1259,7 +1272,7 @@
   [
    "CAOBISCO · AB sanayi",
    "konuya uyan haber yok (20 kayit tarandi)",
-   60049,
+   58617,
    "",
    "",
    null,
@@ -1268,7 +1281,7 @@
   [
    "CocoaRadar",
    "15 haber",
-   174,
+   117,
    "https://cocoaradar.com/archive/rss/",
    "dogrudan",
    null,
@@ -1277,7 +1290,7 @@
   [
    "World Cocoa Foundation",
    "1 haber",
-   589,
+   580,
    "https://worldcocoafoundation.org/news-and-resources/resources-feed.xml",
    "onbellek",
    null,
@@ -1286,7 +1299,7 @@
   [
    "The Cocoa Post",
    "25 kayit var ama hepsi 60 gunden eski",
-   7978,
+   9406,
    "",
    "",
    null,
@@ -1295,7 +1308,7 @@
   [
    "CocoaIntel",
    "15 haber",
-   146,
+   180,
    "https://www.cocoaintel.com/feed/",
    "dogrudan",
    null,
@@ -1304,7 +1317,7 @@
   [
    "Panamir",
    "besleme tanimsiz (988 bayt, vekil)",
-   27267,
+   35015,
    "",
    "",
    null,
@@ -1313,7 +1326,7 @@
   [
    "Barchart · Softs",
    "4 haber",
-   238,
+   210,
    "https://www.barchart.com/news/rss/commodities/softs",
    "dogrudan",
    null,
@@ -1322,7 +1335,7 @@
   [
    "ConfectioneryNews",
    "8 haber",
-   360,
+   690,
    "https://www.confectionerynews.com/arc/outboundfeeds/rss/",
    "dogrudan",
    null,
@@ -1331,7 +1344,7 @@
   [
    "FoodNavigator",
    "4 haber",
-   377,
+   571,
    "https://www.foodnavigator.com/arc/outboundfeeds/rss/",
    "dogrudan",
    null,
@@ -1340,7 +1353,7 @@
   [
    "Food Manufacture",
    "konuya uyan haber yok (20 kayit tarandi)",
-   8528,
+   8759,
    "",
    "",
    null,
@@ -1349,7 +1362,7 @@
   [
    "Bakery & Snacks",
    "1 haber",
-   799,
+   585,
    "https://www.bakeryandsnacks.com/arc/outboundfeeds/rss/",
    "dogrudan",
    null,
@@ -1358,7 +1371,7 @@
   [
    "Confectionery Production",
    "9 haber",
-   2314,
+   1556,
    "https://www.confectioneryproduction.com/?s=cocoa&feed=rss2",
    "dogrudan",
    null,
@@ -1366,8 +1379,8 @@
   ],
   [
    "MyJoyOnline · GH",
-   "15 haber",
-   619,
+   "17 haber",
+   907,
    "https://www.myjoyonline.com/?s=cocoa&feed=rss2",
    "dogrudan",
    null,
@@ -1375,8 +1388,8 @@
   ],
   [
    "AIP · CI resmî ajans",
-   "5 haber",
-   20561,
+   "4 haber",
+   7388,
    "https://www.aip.ci/?s=cacao&feed=rss2",
    "dogrudan",
    null,
@@ -1384,8 +1397,8 @@
   ],
   [
    "Sika Finance · CI",
-   "besleme tanimsiz (17492 bayt, vekil)",
-   9266,
+   "worker: HTTP Error 404: Not Found | allorigins: The read operation tim",
+   61634,
    "",
    "",
    null,
@@ -1394,7 +1407,7 @@
   [
    "Business in Cameroon",
    "1 haber",
-   452,
+   575,
    "https://www.businessincameroon.com/index.php/component/obrss/fullrss",
    "onbellek",
    null,
@@ -1402,8 +1415,8 @@
   ],
   [
    "Investir au Cameroun",
-   "besleme tanimsiz (5 bayt, vekil)",
-   11815,
+   "worker: HTTP Error 500: Internal Server Err | allorigins: The read ope",
+   34806,
    "",
    "",
    null,
@@ -1412,7 +1425,7 @@
   [
    "BusinessDay · NG",
    "besleme tanimsiz (88285 bayt, vekil)",
-   24701,
+   29909,
    "",
    "",
    null,
@@ -1421,7 +1434,7 @@
   [
    "Anecacao · EC",
    "1 haber",
-   2204,
+   1561,
    "https://www.anecacao.com/feed/",
    "dogrudan",
    null,
@@ -1430,7 +1443,7 @@
   [
    "Intl Cocoa Initiative",
    "8 haber",
-   667,
+   690,
    "https://www.cocoainitiative.org/rss.xml",
    "onbellek",
    null,
@@ -1439,7 +1452,7 @@
   [
    "Bank of Ghana",
    "konuya uyan haber yok (3 kayit tarandi)",
-   30119,
+   22699,
    "",
    "",
    null,
@@ -1448,7 +1461,7 @@
   [
    "3News · GH",
    "1 haber",
-   2062,
+   2702,
    "https://3news.com/tag/cocoa/feed/",
    "dogrudan",
    null,
@@ -1456,8 +1469,8 @@
   ],
   [
    "Asaase Radio · GH",
-   "besleme tanimsiz (5756 bayt, vekil)",
-   10541,
+   "worker: HTTP Error 403: Forbidden | allorigins: HTTP Error 520: <none>",
+   55955,
    "",
    "",
    null,
@@ -1466,7 +1479,7 @@
   [
    "Ghanaian Times",
    "1 haber",
-   6919,
+   3867,
    "https://www.ghanaiantimes.com.gh/?s=cocoa&feed=rss2",
    "dogrudan",
    null,
