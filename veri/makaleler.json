@@ -149,6 +149,18 @@
 "Dördünü bir arada okumak: Kakao oldukça stresli ve Ayı yönlü olmaya devam ediyor, ancak daha güçlü eşleştirilmiş bitişler kırılgan stabilizasyonu desteklerken, eksik teknik onarım ve nitelikli fiziksel kanıtlar, onaylanmış bir iyileşme çağrısını engelliyor."
 ]
 },
+"https://cocoaradar.com/cocoas-fragmented-data-problem/": {
+"p": [
+"When cocoa futures rise, a farmer can read that cocoa is worth more before seeing any change in the price a trader offers. Both figures can be right. One tells us what traders are paying for a futures contract.",
+"The other helps determine whether a household can afford to prune trees, replace diseased stock or hire labour for the next harvest. The gap between them is one of cocoa's most important stories. It is also one of the hardest to follow.",
+"The International Cocoa Organization’s daily indicator averages quotations for the three nearest active futures months in London and New York. The price a buyer pays for physical beans also depends on a differential that reflects factors such as origin, quality and delivery terms. Much of that trade is negotiated privately. In Ghana and Côte d’Ivoire, national pricing arrangements help determine when and how international market moves reach the farm gate."
+],
+"pTR": [
+"Kakao vadeli işlemleri yükseldiğinde, bir çiftçi, tüccarın teklif ettiği fiyatta herhangi bir değişiklik görmeden önce kakaonun daha değerli olduğunu okuyabilir. Her iki rakam da doğru olabilir. Biri bize yatırımcıların bir vadeli işlem sözleşmesi için ne kadar ödediğini anlatıyor.",
+"Diğeri ise bir hanenin ağaçları budamaya, hastalıklı hayvanları değiştirmeye veya bir sonraki hasat için işçi kiralamaya gücünün yetip yetmeyeceğini belirlemeye yardımcı oluyor. Aralarındaki boşluk kakaonun en önemli hikayelerinden biridir. Aynı zamanda takip edilmesi en zor olanlardan biridir.",
+"Uluslararası Kakao Örgütü'nün günlük göstergesi, Londra ve New York'taki en yakın üç aktif vadeli işlem ayına ilişkin kotasyonların ortalamasını alıyor. Bir alıcının fiziksel çekirdekler için ödediği fiyat aynı zamanda menşe, kalite ve teslimat koşulları gibi faktörleri yansıtan bir farklılığa da bağlıdır. Bu ticaretin büyük kısmı özel olarak müzakere ediliyor. Gana ve Fildişi Sahili'nde ulusal fiyatlandırma düzenlemeleri, uluslararası pazar hareketlerinin çiftliğin kapısına ne zaman ve nasıl ulaşacağını belirlemeye yardımcı olur."
+]
+},
 "https://cocoaradar.com/cocoas-renewed-sell-off-leaves-the-supply-question-open/": {
 "p": [
 "Stress · Direction · Confidence · Pressure",
@@ -225,52 +237,6 @@
 ],
 "pTR": [
 "Machu Picchu Foods'un tedarik zincirinin izini sürerken editör Anthony Myers'ın ormanlardan fabrikaya olan yolculuğunu takip edin"
-]
-},
-"https://cocoaradar.com/rainforest-alliance-launches-eudr-data-report-for-cocoa-and-coffee-producers/": {
-"p": [
-"The Rainforest Alliance has launched a report allowing cocoa and coffee producers to share existing farm data and assessment information directly with buyers, complementing its transaction-based traceability system.",
-"Announced on 3 November, the EUDR Producer Report brings together information intended to demonstrate alignment with the European Union Deforestation Regulation. The organisation says producers can use it to answer enquiries from existing customers and support discussions with potential trading partners.",
-"For cocoa producers, the practical change is how they can present that information. Rather than assembling documents from several sources or relying on data sharing associated with a recorded transaction, certificate holders can download a package to share separately.",
-"According to the announcement, the package contains a Farm Certificate Holder EUDR alignment document, including a deforestation risk assessment, legality information and farm geolocation data in GeoJSON format.",
-"The report draws on information producers have already supplied for assessments and audits. Rainforest Alliance says the information belongs to producers and that the new tool makes it easier to retrieve and use.",
-"“Producers have invested considerable time and effort in meeting EUDR-aligned requirements,” said Yuri Feres, the organisation’s country director for Brazil.",
-"“They should be able to put that investment to use when working with buyers. This report gives them a practical way to present the information they already hold, whether responding to an existing customer or discussing a potential new trading relationship.”",
-"Certification and EUDR Alignment Are Separate",
-"The launch builds on Rainforest Alliance’s existing programme of farm assessments, geolocation data collection, legality checks and traceability.",
-"Its published guidance identifies five additional EUDR-aligned requirements for cocoa and coffee farm certificate holders. Failure to meet these requirements does not affect certification status, a distinction that matters when buyers assess what a supplier’s certification demonstrates.",
-"The organisation’s alignment policy covers farm mapping, measures against corruption, evidence of applicable tax payments and restrictions on forest conversion after 31 December 2020. These requirements form part of Rainforest Alliance’s own alignment framework.",
-"Certificate holders must resolve all non-conformities against the additional requirements to secure verification of EUDR alignment and appear on the organisation’s public list. That list is intended to help downstream businesses identify suppliers meeting the framework, according to the alignment policy.",
-"The producer report provides a way to present supporting information. The announcement does not establish that downloading or sharing it is sufficient to demonstrate fulfilment of every applicable EUDR obligation.",
-"Commercial Benefits Still to Be Demonstrated",
-"Rainforest Alliance says more than 1,000 coffee and cocoa farm certificate holders across 22 countries have met its EUDR-aligned requirements. Together, they represent more than one million farms and nearly two million farmers and workers, according to the organisation.",
-"Those figures cover both commodities. The announcement provides neither a cocoa-only breakdown nor figures showing how many certificate holders have downloaded or shared the new report.",
-"It also provides no evidence of additional sales, new contracts or price premiums resulting from its use. The proposed commercial benefit is that producers can more readily show prospective buyers the work they have already completed.",
-"For buyers, the package offers another route to supplier information. Its usefulness will depend on whether the documentation answers their enquiries and can be incorporated into their assessment processes.",
-"Coffee and cocoa farm certificate holders can access the report through their Power BI accounts, Rainforest Alliance says. The tool complements the organisation’s existing transaction-based data sharing.",
-"The immediate development is greater producer control over how existing documentation is presented to buyers. That could make previous investment in mapping and assessments more useful when seeking customers. Whether it creates new trading opportunities will require evidence from producers and buyers using the report."
-],
-"pTR": [
-"Rainforest Alliance, işleme dayalı izlenebilirlik sistemini tamamlayan, kakao ve kahve üreticilerinin mevcut çiftlik verilerini ve değerlendirme bilgilerini doğrudan alıcılarla paylaşmalarına olanak tanıyan bir rapor başlattı.",
-"3 Kasım'da açıklanan EUDR Üretici Raporu, Avrupa Birliği Ormansızlaşma Yönetmeliğine uyumu göstermeyi amaçlayan bilgileri bir araya getiriyor. Kuruluş, üreticilerin bunu mevcut müşterilerden gelen soruları yanıtlamak ve potansiyel ticaret ortaklarıyla yapılan görüşmeleri desteklemek için kullanabileceğini söylüyor.",
-"Kakao üreticileri için pratik değişiklik, bu bilgiyi nasıl sunabilecekleridir. Sertifika sahipleri, çeşitli kaynaklardan gelen belgeleri bir araya getirmek veya kayıtlı bir işlemle ilişkili veri paylaşımına güvenmek yerine, ayrı olarak paylaşmak üzere bir paket indirebilir.",
-"Duyuruya göre paket, ormansızlaşma risk değerlendirmesi, yasallık bilgileri ve GeoJSON formatında çiftlik coğrafi konum verilerini içeren bir Çiftlik Sertifikası Sahibi EUDR uyum belgesini içeriyor.",
-"Rapor, üreticilerin değerlendirmeler ve denetimler için halihazırda sağladığı bilgilere dayanıyor. Rainforest Alliance, bilgilerin üreticilere ait olduğunu ve yeni aracın bu bilgilerin alınmasını ve kullanılmasını kolaylaştırdığını söylüyor.",
-"Kuruluşun Brezilya ülke direktörü Yuri Feres, \"Üreticiler EUDR uyumlu gereklilikleri karşılamak için önemli miktarda zaman ve çaba harcadılar\" dedi.",
-"\"Alıcılarla çalışırken bu yatırımı kullanabilmeliler. Bu rapor, ister mevcut bir müşteriye yanıt verirken ister potansiyel yeni bir ticari ilişkiyi tartışırken, onlara halihazırda sahip oldukları bilgileri sunmanın pratik bir yolunu sunuyor.\"",
-"Sertifikasyon ve EUDR Uyumlaması Ayrıdır",
-"Lansman, Rainforest Alliance'ın mevcut çiftlik değerlendirmeleri, coğrafi konum verileri toplama, yasallık kontrolleri ve izlenebilirlik programına dayanıyor.",
-"Yayınlanan kılavuzu, kakao ve kahve çiftliği sertifika sahipleri için EUDR'ye uygun beş ek gerekliliği tanımlamaktadır. Bu gerekliliklerin karşılanamaması, sertifikasyon durumunu etkilemez; bu, alıcıların bir tedarikçinin sertifikasyonunun neyi gösterdiğini değerlendirmesinde önemli olan bir ayrımdır.",
-"Kuruluşun uyum politikası, çiftlik haritalarını, yolsuzluğa karşı önlemleri, geçerli vergi ödemelerine ilişkin kanıtları ve 31 Aralık 2020'den sonra orman dönüşümüne ilişkin kısıtlamaları kapsamaktadır. Bu gereklilikler Rainforest Alliance'ın kendi uyum çerçevesinin bir parçasını oluşturmaktadır.",
-"Sertifika sahipleri, EUDR uyumluluğunun doğrulanmasını sağlamak ve kuruluşun genel listesinde yer almak için ek gereksinimlere ilişkin tüm uygunsuzlukları çözmelidir. Bu listenin amacı, alt sektördeki işletmelerin uyum politikasına göre çerçeveyi karşılayan tedarikçileri belirlemesine yardımcı olmaktır.",
-"Üretici raporu destekleyici bilgilerin sunulması için bir yol sağlar. Duyuru, indirmenin veya paylaşmanın geçerli her EUDR yükümlülüğünün yerine getirildiğini göstermek için yeterli olduğunu ortaya koymaz.",
-"Ticari Faydaları Hala Gösterilecek",
-"Rainforest Alliance, 22 ülkede 1000'den fazla kahve ve kakao çiftliği sertifikası sahibinin EUDR uyumlu gerekliliklerini karşıladığını söylüyor. Kuruluşa göre, bunlar birlikte bir milyondan fazla çiftliği ve yaklaşık iki milyon çiftçi ve işçiyi temsil ediyor.",
-"Bu rakamlar her iki ürünü de kapsıyor. Duyuruda ne yalnızca kakao dökümü ne de kaç sertifika sahibinin yeni raporu indirdiğini veya paylaştığını gösteren rakamlar yer alıyor.",
-"Ayrıca, kullanımından kaynaklanan ek satışlara, yeni sözleşmelere veya fiyat primlerine ilişkin hiçbir kanıt sunmamaktadır. Önerilen ticari fayda, üreticilerin potansiyel alıcılara halihazırda tamamlamış oldukları işleri daha kolay gösterebilmeleridir.",
-"Alıcılar için paket, tedarikçi bilgilerine giden başka bir yol sunuyor. Yararlılığı, dokümantasyonun onların sorularına cevap verip vermediğine ve değerlendirme süreçlerine dahil edilip edilemeyeceğine bağlı olacaktır.",
-"Rainforest Alliance, kahve ve kakao çiftliği sertifikası sahiplerinin rapora Power BI hesapları aracılığıyla erişebileceğini söylüyor. Araç, kuruluşun mevcut işlem tabanlı veri paylaşımını tamamlıyor.",
-"Acil gelişme, mevcut belgelerin alıcılara nasıl sunulacağı konusunda üreticinin daha fazla kontrol sahibi olmasıdır. Bu, müşteri ararken haritalama ve değerlendirmelere yapılan önceki yatırımları daha faydalı hale getirebilir. Yeni ticaret fırsatları yaratıp yaratmayacağı, raporu kullanan üreticiler ve alıcılardan kanıt gerektirecektir."
 ]
 },
 "https://cocoaradar.com/sustainability-programmes-yield-and-the-crisis/": {
@@ -525,28 +491,6 @@
 "Kahve-kakao konseyi, bu proje aracılığıyla kahve ve kakao sektörlerinin rekabet gücünü güçlendirmeyi, iklim değişikliğine uyumlarını iyileştirmeyi ve dünyanın önde gelen kakao üreticisi Fildişi Sahili'nin bu iki spekülasyonun küresel ekonomisindeki konumunu sağlamlaştırmayı amaçlıyor."
 ]
 },
-"https://www.aip.ci/cote-divoire-aip-le-synap-ci-conteste-le-bilan-de-loperation-de-rachat-des-stocks-residuels-du-conseil-du-cafe-cacao/?utm_source=rss&utm_medium=rss&utm_campaign=cote-divoire-aip-le-synap-ci-conteste-le-bilan-de-loperation-de-rachat-des-stocks-residuels-du-conseil-du-cafe-cacao": {
-"p": [
-"Abidjan, 25 nov 2026 (AIP)- Le Syndicat national agricole pour le progrès en Côte d’Ivoire (SYNAPCI) a contesté, mercredi 25 novembre 2026, le bilan de l’opération de rachat des stocks résiduels de cacao présenté par le Conseil du café-cacao, dénonçant des incohérences dans les chiffres publiés et réclamant davantage de transparence sur la gestion de cette opération.",
-"Lors d’une conférence de presse tenue à Abidjan Plateau, son président national, Koné Moussa, a notamment remis en cause les volumes attribués aux différentes coopératives bénéficiaires ainsi que les informations relatives aux paiements effectués.",
-"A l’en croire, son organisation avait recensé 8 954, 382 tonnes de cacao détenus par des coopératives qui n’auraient pas été achetées. Ces coopératives sont parvenues au port avec ce stock mais n’ont pu décharger.",
-"Dans un courrier adressé le 13 avril 2026 au directeur général du Conseil du café-cacao, le SYNAPCI avait sollicité des mesures pour faciliter le déchargement de ces cargaisons.",
-"Selon Koné Moussa, neuf des coopératives recensées figuraient sur une liste de 78 structures autorisées à bénéficier de l’opération. Il a toutefois contesté la fiabilité du bilan publié par le Conseil, estimant que les volumes communiqués ne reflètent pas la réalité des opérations sur le terrain.",
-"Le président du SYNAPCI a également demandé la publication des copies des chèques signés dans le cadre de cette opération, afin de permettre de vérifier les paiements et de retracer l’utilisation des fonds mobilisés.",
-"Il a, par ailleurs, appelé à la poursuite de la publication des informations relatives aux bénéficiaires, après que le Conseil du café-cacao a annoncé la clôture de la diffusion de la liste définitive.",
-"Le SYNAPCI avait engagé, le 16 septembre, un mouvement de grève pour dénoncer la gestion de la commercialisation intérieure du café et du cacao. Le syndicat avait notamment réclamé le départ du directeur général du Conseil du café-cacao."
-],
-"pTR": [
-"Abidjan, 25 Kasım 2026 (AIP) - Fildişi Sahili'ndeki Ulusal İlerleme Birliği (SYNAPCI), 25 Kasım 2026 Çarşamba günü, Kahve-Kakao Konseyi tarafından sunulan, kalan kakao stoklarını geri satın alma operasyonunun sonuçlarına itiraz ederek, yayınlanan rakamlardaki tutarsızlıkları kınadı ve bu operasyonun yönetimi konusunda daha fazla şeffaflık talep etti.",
-"Abidjan Platosu'nda düzenlenen bir basın toplantısında, ulusal başkan Koné Moussa, özellikle çeşitli yararlanıcı kooperatiflere tahsis edilen miktarları ve yapılan ödemelerle ilgili bilgileri sorguladı.",
-"Ona göre, organizasyonu kooperatiflerin elinde bulunan ve satın alınmayan 8.954.382 ton kakao tespit etmişti. Bu kooperatifler bu stokla limana ulaştı ancak boşaltmayı başaramadı.",
-"SYNAPCI, 13 Nisan 2026'da Kahve ve Kakao Konseyi genel müdürüne gönderdiği mektupta bu kargoların boşaltılmasını kolaylaştıracak önlemler talep etti.",
-"Koné Moussa'ya göre, belirlenen kooperatiflerden dokuzu, operasyondan yararlanmaya yetkili 78 yapının yer aldığı listede yer aldı. Ancak, iletilen bilgilerin sahadaki operasyonların gerçekliğini yansıtmadığına inanarak Konsey tarafından yayınlanan sonuçların güvenilirliğine itiraz etti.",
-"SYNAPCI başkanı ayrıca ödemeleri doğrulamak ve harekete geçirilen fonların kullanımını takip etmek amacıyla bu operasyon kapsamında imzalanan çeklerin kopyalarının yayınlanmasını talep etti.",
-"Ayrıca, Kahve-Kakao Konseyi'nin nihai listenin dağıtımının kapatıldığını duyurmasının ardından, yararlanıcılarla ilgili bilgilerin yayınlanmasının devam etmesi yönünde çağrıda bulundu.",
-"16 Eylül'de SYNAPCI, kahve ve kakaonun yurt içi pazarlama yönetimini kınamak için bir grev başlattı. Sendika özellikle Kahve-Kakao Konseyi genel müdürünün görevden alınmasını talep etmişti."
-]
-},
 "https://www.bakeryandsnacks.com/Article/2026/11/26/how-pladis-rd-chief-develops-christmas-snack-innovation/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS": {
 "p": [
 "Pladis’ Christmas innovation strategy explained",
@@ -611,16 +555,6 @@
 "\"Güven sadece insanlara sorumluluk vermek değil, onlara seslerini kullanma konusunda güven vermektir.\""
 ]
 },
-"https://www.barchart.com/story/news/9006898/cocoa-prices-rebound-as-the-dollar-weakens": {
-"hata": "govde cikarilamadi",
-"p": [],
-"pTR": []
-},
-"https://www.barchart.com/story/news/9008917/dollar-weakness-boosts-cocoa-prices": {
-"hata": "govde cikarilamadi",
-"p": [],
-"pTR": []
-},
 "https://www.barchart.com/story/news/9035031/cocoa-prices-edge-up-to-3-week-highs-on-supply-woes": {
 "hata": "govde cikarilamadi",
 "p": [],
@@ -631,23 +565,15 @@
 "p": [],
 "pTR": []
 },
-"https://www.businessincameroon.com/public-management/2511-17272-cameroon-customs-orders-pre-departure-clearance-to-curb-cocoa-smuggling": {
-"p": [
-"Cameroon Customs will deploy officers at checkpoints to monitor cocoa shipments to Nigeria and enforce a requirement that exporters pay duties and levies before shipments leave their warehouses. The move targets a route the government has identified as a major outlet for undeclared cocoa, reducing the volume of beans traded through official channels.",
-"Customs Director General Fongod Edwin Nuvaga issued the directive on November 23 during the Directorate General of Customs’ weekly management meeting. The commander of the South-West Customs Sector’s active group will oversee checks on shipments bound for Nigeria, with officers stationed at checkpoints to monitor their movement.",
-"The directive reinforces a Ministry of Trade order issued in November 2023. Cocoa buyers must register their businesses and obtain a professional card from the industry body, while exporters need a code issued by the National Cocoa and Coffee Board (NCCB). Cocoa exported by road or river must be cleared at the warehouse before departure. The order also regulates storage and transport to allow officials to verify the quality and origin of the beans.",
-"Cameroon Trade Hub, citing the NCCB, estimates that 70,000 metric tons of cocoa beans were exported illegally to Nigeria during the 2023/24 season, equivalent to about 26% of Cameroon’s marketed production that season. The Ministry of Economy said illegal shipments to Nigeria increased in 2024/25, reducing the volume traded through formal channels. Customs data published by the ministry also show that recorded raw cocoa exports fell 9% to 162,300 metric tons in calendar year 2025, from 178,200 metric tons in 2024.",
-"The NCCB’s latest season review shows that declared cocoa purchases in the South-West fell nearly 20%, from about 62,045 metric tons in 2024/25 to 49,731 metric tons in 2025/26. The board also reported that falling world prices disrupted domestic trade during the latest season, prompting some growers to hold back stocks in hopes of securing better prices.",
-"Legal exports to Nigeria already generate Customs revenue. The South West Manyu Cocoa Farmers Exporters Cooperative reported shipping about 2,200 metric tons to Nigeria in 2025, up from 1,850 metric tons in 2024. Its board chair told Cameroon Tribune that the cooperative paid CFAF 1.03 billion in Customs duties and taxes in 2025, compared with more than CFAF 860 million the previous year. He also said the cooperative gave farmers in Manyu direct access to Nigerian buyers after the regional crisis made it harder for them to sell their beans."
-],
-"pTR": [
-"Kamerun Gümrüğü, Nijerya'ya yapılan kakao sevkiyatlarını izlemek için kontrol noktalarında memurlar görevlendirecek ve ihracatçıların, sevkiyatlar depolarından ayrılmadan önce gümrük vergilerini ve harçları ödemesi zorunluluğunu uygulayacak. Hareket, hükümetin beyan edilmemiş kakao için önemli bir çıkış noktası olarak tanımladığı ve resmi kanallar aracılığıyla ticareti yapılan çekirdeklerin hacmini azaltan bir rotayı hedefliyor.",
-"Gümrük Genel Müdürü Fongod Edwin Nuvaga, 23 Kasım'da Gümrük Genel Müdürlüğü'nün haftalık yönetim toplantısında yönergeyi yayınladı. Güney Batı Gümrük Sektörü'nün aktif grubunun komutanı, Nijerya'ya giden sevkiyatlar üzerindeki kontrolleri denetleyecek ve memurlar da onların hareketlerini izlemek üzere kontrol noktalarında görev yapacak.",
-"Yönerge, Ticaret Bakanlığı'nın Kasım 2023'te yayınladığı emri güçlendiriyor. Kakao alıcılarının işletmelerini kaydettirmesi ve endüstri kuruluşundan profesyonel bir kart alması gerekiyor; ihracatçıların ise Ulusal Kakao ve Kahve Kurulu (NCCB) tarafından verilen bir koda ihtiyacı var. Karayolu veya nehir yoluyla ihraç edilen kakaonun yola çıkmadan önce depoda temizlenmesi gerekir. Emir aynı zamanda yetkililerin çekirdeklerin kalitesini ve menşeini doğrulamasına olanak sağlamak için depolama ve nakliyeyi de düzenliyor.",
-"NCCB'ye atıfta bulunan Kamerun Ticaret Merkezi, 2023/24 sezonunda Nijerya'ya yasa dışı olarak 70.000 metrik ton kakao çekirdeği ihraç edildiğini tahmin ediyor; bu, Kamerun'un o sezon pazarlanan üretiminin yaklaşık %26'sına denk geliyor. Ekonomi Bakanlığı, Nijerya'ya yasadışı sevkiyatların 2024/25'te arttığını ve resmi kanallar aracılığıyla ticaret hacminin azaldığını söyledi. Bakanlık tarafından yayınlanan gümrük verileri ayrıca, kaydedilen ham kakao ihracatının 2024'teki 178.200 mt'dan 2025 takvim yılında %9 düşüşle 162.300 mt'a düştüğünü gösteriyor.",
-"NCCB'nin son sezon incelemesi, Güney Batı'da beyan edilen kakao alımlarının 2024/25'teki yaklaşık 62.045 mt'dan 2025/26'da 49.731 mt'a yaklaşık %20 düştüğünü gösteriyor. Kurul ayrıca, düşen dünya fiyatlarının son sezonda iç ticareti aksattığını, bunun da bazı yetiştiricileri daha iyi fiyatlar elde etme umuduyla stoklarını tutmaya yönelttiğini bildirdi.",
-"Nijerya'ya yapılan yasal ihracat zaten gümrük geliri sağlıyor. Güney Batı Manyu Kakao Çiftçileri İhracatçıları Kooperatifi, Nijerya'ya 2024'te 1.850 metrik ton olan sevkiyatın 2025'te yaklaşık 2.200 metrik ton olduğunu bildirdi. Yönetim kurulu başkanı Cameroon Tribune'a, kooperatifin 2025 yılında Gümrük vergileri ve vergileri olarak CFAF'a 1,03 milyar CFAF ödediğini, önceki yıl ise 860 milyon CFAF'tan fazla ödediğini bildirdi. Ayrıca bölgesel krizin fasulyelerini satmalarını zorlaştırmasının ardından kooperatifin Manyu'daki çiftçilere Nijeryalı alıcılara doğrudan erişim sağladığını söyledi."
-]
+"https://www.barchart.com/story/news/9060585/dollar-strength-spurs-long-liquidation-pressures-in-cocoa": {
+"hata": "govde cikarilamadi",
+"p": [],
+"pTR": []
+},
+"https://www.barchart.com/story/news/9062465/cocoa-prices-retreat-on-dollar-strength-and-ample-supplies": {
+"hata": "govde cikarilamadi",
+"p": [],
+"pTR": []
 },
 "https://www.cighci.org/140-avec-alex-assanvo-secretaire-executif-de-linitiative-cacao-cote-divoire-ghana-10-07-25/": {
 "p": [
@@ -1590,54 +1516,6 @@
 "Kakao tonu 8.000 dolara ulaşsa da ulaşmasa da Vontobel'in tahmini, dalgalanmanın kakao için yeni normal olduğunu ve tedarik zinciri genelinde risk yönetiminin, buna güvenen üreticiler için en önemli öncelik olması gerektiğini hatırlatıyor."
 ]
 },
-"https://www.foodnavigator.com/Article/2026/11/25/five-food-and-drink-trends-emerging-from-glp-1-use/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS": {
-"p": [
-"- From-scratch cooking habits are changing in user households",
-"- Chocolate is losing share, especially larger bars, and is highly exposed to GLP-1 users",
-"- Still drinks spend is rising as consumers move away from fizzy drinks and smoothies",
-"- Winners such as soup, prepared fruit and hot chocolate meet needs for convenience, comfort and tolerability",
-"It’s not news that GLP-1 users are changing the way they eat, drink and shop, but a new report gives a unique insight.",
-"Working together, NielsenIQ and Bramble Intelligence looked at households where someone had started a GLP-1 and tracked what they bought, before and after starting, against nine thousand households where nobody had started a GLP-1.",
-"The analysis tracked grocery purchases from 9,278 households in Great Britain (GB), comparing a 26-week period ending in week 22 of 2025 with the same period in 2026. It focused on 269 households where at least one person began taking a GLP-1 drug between June and November 2025 and remained on treatment through June 2026.",
-"“Nearly one in eight British households now have someone taking these drugs, and we expect that to keep climbing as prices fall, new drugs are launched, and more conditions are licensed,” says Victoria Stevens, partner at Bramble Intelligence.",
-"And those users dominate the buying decisions – NielsenIQ data shows that six in ten GLP-1 users do their household’s main grocery shop and a further two in ten share it, so the changing preferences of these individuals shape the dietary patterns of a further 4.1 million people. Seventy per cent of the main shoppers are women.",
-"With this in mind, here are some of the emerging trends that F&B can tap into...",
-"One of the categories that saw the largest changes in spend was complete scratch cooking ie making meals entirely from scratch. Within that are products such as rice and grains (16% decline), fresh fish (down 15%) and cooking oil (down 15%). On the flip side, food that has been prepared for convenience was a category that saw the largest change in spend the other way. Prepared fresh meat was up 11%, fresh ready meals up 9% and cooking sauces up 8%.",
-"But, interestingly, users haven’t stopped cooking from scratch. In fact 36% of households with a GLP-1 user say they cook from scratch more than they used to. They just want components that are easier to bring together – prepared vegetables are up 16% and prepared salad 5%, while loose veg and salad are slightly down. This reflects the fact that mealtimes are not as regular or predictable, and they need to be easy to throw together when they do happen. Forty per cent of users are having fewer regular meals.",
-"That chocolate has suffered as a category is no surprise. This report finds that chocolate bars are down 17% while bitesize chocolate is down only 3%, so the losses sit in the larger formats. Most data sets agree with these findings and show the drop in spend.",
-"However, what we learn here is that exposure is worse than the fall suggests because households with GLP-1 users in them were once the biggest chocolate spenders. These households spent 37% more on chocolate than everyone else. Now they spend 25% more. Chocolate is therefore over-indexed to GLP-1 users.",
-"An interesting trend was also seen in drinks. Spend was significantly up on plain or still drinks such as tea, water and wine (9%, 9% and 11% respectively), but sparkling wine was down 36%, flavoured carbonates down 21% and fruit juices/smoothies down 11%. In the same way that some users want lighter, plainer foods because of side-effects, so do they want lighter, plainer drinks. This may be because 27% report bloating as a side-effect.",
-"Beverage manufacturers need to take this into account. With the rise in functional drinks and ever more exciting flavours, it would be easy to lose sight of GLP-1 users wanting simple flavour, no fizz and an easy, tolerable texture.",
-"This is not the first data set to identify the rise of hot chocolate and malted drinks. Data from Worldpanel last week also highlighted it, with it being an affordable, accessible, but lightweight treat cited as possible reasons.",
-"Here, we see a 17% rise in hot chocolate and malted drinks, the beverages with the biggest growth behind only water. Manufacturers would be wise to tap into this trend across categories, harnessing the small, tolerable treat that’s also comforting and delicious, but also liquid rather than food.",
-"The sub-categories showing the largest gain among users of GLP-1 drugs are chilled soup (up 43%), prepared fruit (up 25%), fish fingers (up 24%), hard sweets (up 20%) and still water (up 19%). “Almost none of them were designed for this shopper,” says the report. “They are winning by accident.”",
-"Food and beverage manufacturers need to start unpicking what makes these foods and drinks rising stars for GLP-1 users. The report highlights that they all meet at least two of the identified needs: reduced effort, managing side effects, greater value from less (ie nutrient density) and changing indulgence.",
-"At the drawing board for innovation, meeting two, three or even all of these needs will see the ultimate success in supporting users and the time to innovate is now. As the report points out: “Barring a major side effect not yet identified, whatever share of your customers is on these drugs today is the smallest it will ever be.”"
-],
-"pTR": [
-"- Kullanıcıların evlerinde sıfırdan yemek pişirme alışkanlıkları değişiyor",
-"- Çikolata, özellikle de büyük barlar payını kaybediyor ve GLP-1 kullanıcılarına yüksek oranda maruz kalıyor",
-"- Tüketiciler gazlı içeceklerden ve smoothie'lerden uzaklaştıkça gazsız içecek harcamaları artıyor",
-"- Çorba, hazır meyve ve sıcak çikolata gibi kazananlar rahatlık, rahatlık ve tolere edilebilirlik ihtiyaçlarını karşılar",
-"GLP-1 kullanıcılarının yeme, içme ve alışveriş yapma şeklini değiştirdiği yeni bir haber değil ancak yeni bir rapor benzersiz bir fikir veriyor.",
-"NielsenIQ ve Bramble Intelligence birlikte çalışarak birisinin GLP-1 başlattığı haneleri inceledi ve kimsenin GLP-1 başlatmadığı dokuz bin haneye karşı başlamadan önce ve sonra ne satın aldıklarını takip etti.",
-"Analiz, Büyük Britanya'daki (Birleşik Krallık) 9.278 hanedeki market alışverişlerini takip etti ve 2025'in 22. haftasında sona eren 26 haftalık dönemi 2026'nın aynı dönemiyle karşılaştırdı. Analiz, en az bir kişinin Haziran ve Kasım 2025 arasında GLP-1 ilacı almaya başladığı ve Haziran 2026'ya kadar tedaviyi sürdürdüğü 269 haneye odaklandı.",
-"Bramble Intelligence'ın ortağı Victoria Stevens, \"İngiltere'deki neredeyse sekiz haneden birinde artık bu ilaçları kullanan biri var ve fiyatlar düştükçe, yeni ilaçlar piyasaya sürüldükçe ve daha fazla koşul ruhsatlandırıldıkça bu artışın devam etmesini bekliyoruz\" diyor.",
-"Ve bu kullanıcılar satın alma kararlarına hükmediyor - NielsenIQ verileri, on GLP-1 kullanıcısından altısının hanelerinin ana bakkalını yaptığını ve on kişiden ikisinin de bunu paylaştığını gösteriyor; dolayısıyla bu bireylerin değişen tercihleri, diğer 4,1 milyon insanın beslenme kalıplarını şekillendiriyor. Ana alışveriş yapanların yüzde yetmişi kadın.",
-"Bunu akılda tutarak, burada F&B'nin faydalanabileceği yeni ortaya çıkan trendlerden bazıları var...",
-"Harcamalarda en büyük değişikliğin görüldüğü kategorilerden biri tamamen sıfırdan yemek pişirmek, yani yemekleri tamamen sıfırdan yapmak oldu. Bunun içinde pirinç ve tahıllar (%16 düşüş), taze balık (%15 düşüş) ve yemeklik yağ (%15 düşüş) gibi ürünler yer alıyor. Öte yandan, kolaylık sağlamak için hazırlanan yiyecekler, harcamalarda en büyük değişikliğin görüldüğü kategori oldu. Hazırlanmış taze etlerde %11, taze hazır yemeklerde %9 ve yemeklik soslarda %8 artış görüldü.",
-"Ancak ilginçtir ki kullanıcılar sıfırdan yemek pişirmeyi bırakmadı. Aslında GLP-1 kullanıcısı olan hanelerin %36'sı eskisine göre daha fazla sıfırdan yemek pişirdiğini söylüyor. Sadece bir araya getirilmesi daha kolay bileşenler istiyorlar; hazır sebzelerde %16 artış, hazır salatada %5 artış görülürken, açık sebze ve salatada ise biraz düşüş yaşandı. Bu, yemek zamanlarının o kadar düzenli veya öngörülebilir olmadığı ve gerçekleştiğinde bir araya getirilmesinin kolay olması gerektiği gerçeğini yansıtıyor. Kullanıcıların yüzde kırkı daha az düzenli yemek yiyor.",
-"Çikolatanın kategori olarak acı çekmesi sürpriz değil. Bu rapor, çikolata barlarının %17, lokmalık çikolatanın ise yalnızca %3 düştüğünü, dolayısıyla büyük formatlarda kayıpların olduğunu ortaya koyuyor. Çoğu veri seti bu bulgularla aynı fikirde ve harcamalardaki düşüşü gösteriyor.",
-"Ancak burada öğrendiğimiz şey, GLP-1 kullanıcılarının bulunduğu hanelerin bir zamanlar en fazla çikolata harcayanlar olması nedeniyle maruziyetin sonbaharın gösterdiğinden daha kötü olduğudur. Bu haneler çikolataya diğer herkesten %37 daha fazla para harcadı. Artık %25 daha fazla harcıyorlar. Bu nedenle çikolata, GLP-1 kullanıcıları açısından aşırı endekslidir.",
-"İçeceklerde de ilginç bir trend görüldü. Çay, su ve şarap gibi sade veya gazsız içeceklere yapılan harcamalar önemli ölçüde arttı (sırasıyla %9, %9 ve %11), ancak köpüklü şarap %36, aromalı karbonatlar %21 ve meyve suları/smoothie'ler %11 azaldı. Nasıl ki bazı kullanıcılar yan etkileri nedeniyle daha hafif, daha sade yiyecekler istiyorsa, aynı şekilde daha hafif, daha sade içecekler de istiyorlar. Bunun nedeni %27'sinin şişkinliği bir yan etki olarak bildirmesi olabilir.",
-"İçecek üreticilerinin bunu dikkate alması gerekiyor. Fonksiyonel içeceklerin ve her zamankinden daha heyecan verici tatların artmasıyla birlikte, basit bir tat, köpürmeyen ve kolay, tolere edilebilir bir doku isteyen GLP-1 kullanıcılarının gözden kaybolması kolay olacaktır.",
-"Bu, sıcak çikolata ve maltlı içeceklerin yükselişini tanımlayan ilk veri seti değil. Geçen hafta Worldpanel'den elde edilen veriler de bunun altını çizdi; uygun fiyatlı, erişilebilir ancak hafif bir ikram olması olası nedenler olarak gösterildi.",
-"Burada, suyun ardından en büyük büyümeyi gösteren sıcak çikolata ve maltlı içeceklerde %17'lik bir artış görüyoruz. Üreticilerin, aynı zamanda rahatlatıcı ve lezzetli ama aynı zamanda yiyecek yerine sıvı olan küçük, tolere edilebilir ikramlardan yararlanarak kategoriler genelinde bu trendden yararlanmaları akıllıca olacaktır.",
-"GLP-1 uyuşturucu kullanıcıları arasında en büyük kazancı gösteren alt kategoriler, soğutulmuş çorba (%43 artış), hazır meyve (%25 artış), balık kroketleri (%24 artış), sert tatlılar (%20 artış) ve durgun su (%19 artış) oldu. Raporda \"Neredeyse hiçbiri bu alışverişçi için tasarlanmadı\" diyor. \"Kazara kazanıyorlar\"",
-"Yiyecek ve içecek üreticilerinin, bu yiyecek ve içecekleri GLP-1 kullanıcıları için yükselen yıldız haline getiren şeyin ne olduğunu çözmeye başlaması gerekiyor. Rapor, hepsinin belirlenen ihtiyaçlardan en az ikisini karşıladığının altını çiziyor: daha az çaba, yan etkilerin yönetilmesi, daha azından daha fazla değer elde edilmesi (örneğin besin yoğunluğu) ve hoşgörünün değiştirilmesi.",
-"İnovasyon çizim tahtasında bu ihtiyaçların ikisini, üçünü, hatta tamamını karşılamak, kullanıcıları desteklemede nihai başarıyı sağlayacaktır ve şimdi inovasyon zamanıdır. Raporun işaret ettiği gibi: \"Henüz tanımlanmayan büyük bir yan etki dışında, müşterilerinizin bugün bu ilaçları kullanan payı şimdiye kadarki en küçük orandır.\""
-]
-},
 "https://www.icco.org/edmem-1324-announcement-october-2026-meetings/": {
 "p": [
 "This section is for Members only. If you do not have access yet, please register on this page : REGISTER.",
@@ -1754,26 +1632,6 @@
 "Bayan Merlyn Casanova Loor (ANECACAO) Danışma Kurulu Başkanı olarak atandı ve Bay Antonie Fountain (VOICE) Başkan Yardımcısı oldu.",
 "ICCO, görevden ayrılan başkanlara bağlılıkları ve hizmetlerinden dolayı içten şükranlarını sunar: Konseyi yönlendiren Sayın Zoltan Agai (AB); O. Yönetim ve Finans Komitesine rehberlik eden Carole van Eyll (Belçika); ve Danışma Kuruluna başkanlık eden Bay Michiel Hendriksz (Farmstrong).",
 "ICCO, sürdürülebilir ve gelişen bir küresel kakao ekonomisini geliştirmek için yeni ve görevden ayrılan başkanlarla yakın çalışmaya devam etmeyi sabırsızlıkla bekliyor."
-]
-},
-"https://www.icco.org/new-international-cocoa-agreement-2026-enters-into-force-on-1-october/": {
-"p": [
-"Abidjan, 01 October 2026 -The International Cocoa Organization (ICCO) marked a defining moment on the margins of the International Cocoa Council held in Abidjan from 14 to 18 September.",
-"Four signatory countries present in Abidjan, Côte d’Ivoire, the Democratic Republic of Congo, Madagascar and Togo, declared on 15 September the entry into force of the International Cocoa Agreement 2026. Nicaragua, which had already ratified the text, joined the consensus remotely from Managua. The Democratic Republic of Congo further announced the promulgation of the Act authorising ratification by its National Assembly and Senate, completing its domestic procedure.",
-"The 2026 Agreement is the eighth in a series of International Cocoa Agreements negotiated under UN auspices since the ICCO’s creation in 1973. Its predecessor, the International Cocoa Agreement 2010, was negotiated in Geneva and came into force provisionally in October 2012, governing a sector that today represents a market ICCO members estimate at close to 96% of world cocoa production and more than 79 % of global grindings.",
-"The renewal comes at a pivotal moment for the industry. Between 2023 and 2025, cocoa prices surged past $10,000 per tonne, driven by a drop in the production of cocoa in the main producing countries, exposing the structural fragility of a sector on which millions of smallholder farmers depend. Against this backdrop, negotiators built the new Agreement around a clearer link between sustainability and fair remuneration for producers.",
-"According to ICCO, the new Agreement reinforces the commitment of member states to the economic, environmental, and social sustainability of cocoa. Its most notable addition is the explicit recognition of the goal of ensuring a decent income for producers through fair and rewarding prices, formally tying the sector’s price stability objectives to its sustainability agenda.",
-"“Prices and sustainability are two sides of the same coin,” ICCO noted in presenting the Agreement, underlining the intention to move beyond a purely commercial framework toward one that safeguards the livelihoods of the farming communities at the origin of the cocoa value chain.",
-"With entry into force secured, ICCO’s governing bodies are expected to turn to the practical implementation of the Agreement’s provisions, including continued work on market transparency, production and consumption data, and support for producer countries navigating new market requirements such as the European Union’s deforestation-related regulations."
-],
-"pTR": [
-"Abidjan, 01 Ekim 2026 -Uluslararası Kakao Örgütü (ICCO), 14-18 Eylül tarihleri ​​arasında Abidjan'da düzenlenen Uluslararası Kakao Konseyi marjında ​​belirleyici bir an yaşadı.",
-"Abidjan, Fildişi Sahili, Demokratik Kongo Cumhuriyeti, Madagaskar ve Togo'da bulunan dört imzacı ülke, 15 Eylül'de Uluslararası Kakao Anlaşması 2026'nın yürürlüğe girdiğini ilan etti. Metni halihazırda onaylamış olan Nikaragua, konsensüse Managua'dan uzaktan katıldı. Demokratik Kongo Cumhuriyeti ayrıca Ulusal Meclisi ve Senatosu tarafından onaylanmasına izin veren Yasanın yayımlandığını ve iç prosedürünün tamamlandığını duyurdu.",
-"2026 Anlaşması, ICCO'nun 1973'teki kuruluşundan bu yana BM himayesinde müzakere edilen bir dizi Uluslararası Kakao Anlaşmasının sekizincisidir. Bunun selefi olan Uluslararası Kakao Anlaşması 2010, Cenevre'de müzakere edildi ve Ekim 2012'de geçici olarak yürürlüğe girdi; bugün ICCO üyelerinin tahminlerine göre dünya kakao üretiminin %96'sına ve küresel öğütmelerin %79'undan fazlasını temsil eden bir pazarı temsil eden bir sektörü yönetiyor.",
-"Yenilenme sektör için çok önemli bir zamanda geliyor. 2023 ile 2025 yılları arasında kakao fiyatları, ana üretici ülkelerdeki kakao üretimindeki düşüş nedeniyle ton başına 10.000 doların üzerine çıktı ve milyonlarca küçük çiftçinin bağlı olduğu bir sektörün yapısal kırılganlığını ortaya çıkardı. Bu çerçevede, müzakereciler yeni Anlaşmayı sürdürülebilirlik ile üreticiler için adil ücretlendirme arasında daha net bir bağlantı etrafında inşa ettiler.",
-"ICCO'ya göre yeni Anlaşma, üye devletlerin kakaonun ekonomik, çevresel ve sosyal sürdürülebilirliğine yönelik taahhütlerini güçlendiriyor. Bunun en dikkate değer katkısı, sektörün fiyat istikrarı hedeflerini resmi olarak sürdürülebilirlik gündemine bağlayarak, üreticiler için adil ve ödüllendirici fiyatlar yoluyla makul bir gelir sağlama hedefinin açıkça tanınmasıdır.",
-"ICCO, Anlaşmayı sunarken \"Fiyatlar ve sürdürülebilirlik aynı madalyonun iki yüzüdür\" diyerek, tamamen ticari bir çerçevenin ötesine geçerek, kakao değer zincirinin kökenindeki çiftçi topluluklarının geçimini koruyan bir çerçeveye doğru ilerleme niyetinin altını çizdi.",
-"Yürürlüğe girmenin güvence altına alınmasıyla, ICCO'nun yönetim organlarının, pazar şeffaflığı, üretim ve tüketim verileri üzerinde devam eden çalışmalar ve Avrupa Birliği'nin ormansızlaşmayla ilgili düzenlemeleri gibi yeni pazar gereksinimlerini karşılayan üretici ülkelere destek de dahil olmak üzere Anlaşma hükümlerinin pratik uygulamasına yönelmesi bekleniyor."
 ]
 },
 "https://www.myjoyonline.com/assin-central-cocoa-farmers-accuse-govt-of-supplying-expired-fertiliser-overpricing/": {
@@ -2212,6 +2070,52 @@
 "Onun şüpheciliği, makroekonomik konuşmaların kolaylıkla gözden kaçırdığı bir gerçeği yansıtıyor: Tarımsal tedarik tabanımız yanıyor. IMF, saha araştırmacıları ve çiftçi birlikleri, verimli koruların kazıcılar tarafından yutulduğunu, cıvadan zehirlendiğini ve kuraklıktan zarar gördüğünü doğruluyor. Kakao çiftçileri, bu yılın başlarında geniş çapta bildirildiği gibi, aylarca süren ödeme gecikmelerine katlandıklarında, topraklarını yasadışı madencilere teslim etme isteği karşı konulmaz hale geliyor.",
 "Öğütülecek fasulye yoksa hiçbir multimilyon dolarlık işleme anlaşması başarılı olamaz. Sanayi politikası fabrika kapısında başlayıp bitemez; toprağı korumalı, çiftçilere yaşanabilir çiftlik fiyatları üzerinden derhal ödeme yapmalı ve kakao kuşağımızın yok edilmesini ulusal güvenlik acil durumu olarak ele almalıdır.",
 "COCOBOD ve Hükümet İçin Pragmatik Bir Yol Haritası"
+]
+},
+"https://www.myjoyonline.com/govt-must-apologise-to-cocoa-farmers-over-alleged-expired-fertiliser-distribution-minority/": {
+"p": [
+"The Minority in Parliament has demanded an immediate and unqualified public apology from the government and the Ghana Cocoa Board (COCOBOD) to cocoa farmers over allegations that expired and untested fertilisers were distributed to them.",
+"The caucus says the alleged distribution of the agrochemicals puts farmers’ livelihoods and investments at risk and reflects a disregard for their welfare.",
+"Speaking to journalists in Parliament, the Minority Spokesperson on Agriculture and Cocoa Affairs, Dr Isaac Yaw Opoku, said the government and COCOBOD must take responsibility for the situation and apologise to affected farmers.",
+"He argued that cocoa farmers should not be made to bear the consequences of decisions that allegedly exposed their farms to potentially harmful agricultural inputs.",
+"“Government and COCOBOD must render an immediate and unqualified public apology to Ghanaians, to Ghanaian cocoa farmers, for treating them with such disdain and putting their farms and livelihood at risks,” he said.",
+"Dr Opoku’s comments follow COCOBOD’s recall of potentially affected batches of Natural Asontem liquid fertiliser supplied to the Central Region.",
+"The Minority is, however, insisting that the recall should extend beyond the identified batches to cover all Cocoset organic liquid fertiliser, Natural Stroke Neutral Asontem fertilisers and other questionable agrochemicals distributed across the country.",
+"It has also called for an independent investigation into the allegations, arguing that \"COCOBOD should not be allowed to investigate itself when its management is allegedly implicated.\"",
+"The caucus wants anyone found to have authorised or facilitated the rebranding and distribution of expired or untested agrochemicals to be held accountable under the law."
+],
+"pTR": [
+"Parlamentodaki Azınlık, son kullanma tarihi geçmiş ve test edilmemiş gübrelerin kendilerine dağıtıldığı iddiaları nedeniyle hükümetten ve Gana Kakao Kurulundan (COCOBOD) kakao çiftçilerinden derhal ve koşulsuz bir özür talep etti.",
+"Grup, tarım kimyasallarının dağıtıldığı iddiasının çiftçilerin geçim kaynaklarını ve yatırımlarını riske attığını ve onların refahına yönelik bir ihmali yansıttığını söylüyor.",
+"Parlamentoda gazetecilere konuşan Tarım ve Kakao İşlerinden Sorumlu Azınlık Sözcüsü Dr. Isaac Yaw Opoku, hükümetin ve COCOBOD'un durumun sorumluluğunu üstlenmesi ve etkilenen çiftçilerden özür dilemesi gerektiğini söyledi.",
+"Kakao çiftçilerinin, çiftliklerini potansiyel olarak zararlı tarımsal girdilere maruz bıraktığı iddia edilen kararların sonuçlarına katlanmaması gerektiğini savundu.",
+"\"Hükümet ve COCOBOD, Ganalılardan ve Ganalı kakao çiftçilerinden, onlara bu kadar küçümseyici davrandıkları ve çiftliklerini ve geçimlerini riske attıkları için derhal ve koşulsuz bir şekilde kamuoyundan özür dilemelidir\" dedi.",
+"Dr Opoku'nun yorumları, COCOBOD'un Orta Bölgeye tedarik edilen Doğal Asontem sıvı gübrenin potansiyel olarak etkilenmiş partilerini geri çağırmasının ardından geldi.",
+"Ancak Azınlık, geri çağırmanın belirlenen partilerin ötesine geçerek tüm Cocoset organik sıvı gübrelerini, Natural Stroke Neutral Asontem gübrelerini ve ülke genelinde dağıtılan diğer şüpheli zirai kimyasalları kapsaması gerektiğinde ısrar ediyor.",
+"Ayrıca, \"COCOBOD'un yönetiminin olaya karıştığı iddia edildiğinde kendi kendisini soruşturmasına izin verilmemesi gerektiğini\" öne sürerek iddialarla ilgili bağımsız bir soruşturma yapılması çağrısında bulundu.",
+"Grup, son kullanma tarihi geçmiş veya test edilmemiş tarım kimyasallarının yeniden markalanmasına ve dağıtımına izin verdiği veya kolaylaştırdığı tespit edilen herkesin yasa uyarınca sorumlu tutulmasını istiyor."
+]
+},
+"https://www.myjoyonline.com/minority-demands-independent-probe-into-alleged-distribution-of-expired-cocoa-fertilisers/": {
+"p": [
+"The Minority in Parliament is demanding an independent investigation into allegations that expired fertilisers were distributed to cocoa farmers across the country.",
+"Speaking to journalists in Parliament, the Minority Spokesperson on Agriculture and Cocoa Affairs, Dr Isaac Yaw Opoku, said the probe must establish how the allegedly expired and untested agrochemicals were rebranded and supplied to farmers, and ensure that anyone found culpable is dealt with in accordance with the law.",
+"The Minority says an independent investigation is necessary to establish the full extent of the alleged distribution and protect cocoa farmers across the country.",
+"\"Government must institute an independent probe into the scandal and anybody found culpable of having sanctioned or facilitated the rebranding and distribution of the untested and expired agrochemicals be dealt with by the laws of the land. COCOBOD cannot investigate itself in a scandal in which its own management is deeply involved,\" he said.",
+"The demand follows the Ghana Cocoa Board’s (COCOBOD) recall of potentially affected batches of Natural Asontem liquid fertiliser supplied to the Central Region.",
+"According to Mr Yaw Opoku, the recall should not be limited to the identified batches.",
+"He called on COCOBOD to withdraw all Cocoset organic liquid fertiliser, Natural Stroke Neutral Asontem fertilisers and other questionable agrochemicals distributed across districts and communities.",
+"He also demanded an immediate and unqualified public apology from the government and COCOBOD to Ghanaian cocoa farmers, arguing that the alleged distribution exposed their farms and livelihoods to risk."
+],
+"pTR": [
+"Parlamentodaki Azınlık, son kullanma tarihi geçmiş gübrelerin ülke genelindeki kakao çiftçilerine dağıtıldığına ilişkin iddialar hakkında bağımsız bir soruşturma yapılmasını talep ediyor.",
+"Parlamentoda gazetecilere konuşan Tarım ve Kakao İşlerinden Sorumlu Azınlık Sözcüsü Dr. Isaac Yaw Opoku, soruşturmanın, son kullanma tarihi geçmiş ve test edilmemiş olduğu iddia edilen zirai kimyasalların nasıl yeniden markalanıp çiftçilere sağlandığının belirlenmesi ve suçlu bulunan kişilere yasaya uygun şekilde davranılmasının sağlanması gerektiğini söyledi.",
+"Azınlık, iddia edilen dağıtımın tam kapsamını belirlemek ve ülke çapındaki kakao çiftçilerini korumak için bağımsız bir soruşturmanın gerekli olduğunu söylüyor.",
+"\"Hükümet, skandalla ilgili bağımsız bir soruşturma başlatmalı ve test edilmemiş ve son kullanma tarihi geçmiş tarım kimyasallarının yeniden markalanması ve dağıtımına onay verme veya kolaylaştırma konusunda suçlu bulunan herkes, ülke yasalarına göre ele alınmalıdır. COCOBOD, kendi yönetiminin derinden müdahil olduğu bir skandalda kendisini soruşturamaz\" dedi.",
+"Talep, Gana Kakao Kurulu'nun (COCOBOD), Orta Bölgeye tedarik edilen ve potansiyel olarak etkilenen Doğal Asontem sıvı gübre partilerini geri çağırmasının ardından geldi.",
+"Bay Yaw Opoku'ya göre geri çağırmanın belirlenen partilerle sınırlı olmaması gerekiyor.",
+"COCOBOD'a, tüm Cocoset organik sıvı gübrelerini, Doğal İnme Nötr Asontem gübrelerini ve ilçeler ve topluluklar arasında dağıtılan diğer şüpheli zirai kimyasalları geri çekmesi çağrısında bulundu.",
+"Ayrıca, iddia edilen dağıtımın çiftliklerini ve geçim kaynaklarını riske soktuğunu ileri sürerek hükümetten ve COCOBOD'dan Ganalı kakao çiftçilerinden derhal ve niteliksiz bir kamu özürü talep etti."
 ]
 },
 "https://www.myjoyonline.com/miracles-aboagye-accuses-govt-of-worsening-cocoa-farmers-hardship/": {
