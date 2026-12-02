@@ -79,20 +79,6 @@
 "Cadbury, araştırmacıların, kontrollü koşullar altında baklalar üretene kadar kakao yetiştirmelerini istiyordu; bu, yaşam döngüleri çok daha kısa olan tropik mahsullere alışkın bir bilim insanı için dikkate değer bir girişimdi."
 ]
 },
-"https://cocoaradar.com/chocolates-innovation-test-giving-shoppers-a-reason-to-pay-more/": {
-"p": [
-"Chocolate manufacturers have plenty of ideas. The harder task is giving shoppers a convincing reason to pay for them.",
-"That is the commercial challenge behind Barry Callebaut’s Top Chocolate Confectionery Trends 2027 & Beyond report, developed with trend forecaster WGSN. Beneath the trend names and product concepts sits a familiar tension: prices have risen, volumes are under pressure and innovation is competing for a more deliberate consumer’s attention.",
-"According to Nielsen data cited in the release, global chocolate confectionery prices rose 10% in the 12 months to August 2026. Mintel’s Global New Products Database, meanwhile, recorded a 13% increase in new products and new variants launched globally in the category in 2025 against 2024.",
-"More launches demonstrate activity. They do not, by themselves, demonstrate that manufacturers have solved the value equation."
-],
-"pTR": [
-"Çikolata üreticilerinin pek çok fikri var. Daha zor olan görev, alışveriş yapanlara ödeme yapmaları için ikna edici bir neden sunmaktır.",
-"Barry Callebaut'nun trend tahmincisi WGSN ile birlikte geliştirdiği En İyi Çikolata Şekerleme Trendleri 2027 ve Ötesi raporunun ardındaki ticari zorluk budur. Trend isimlerinin ve ürün konseptlerinin altında tanıdık bir gerilim yatıyor: fiyatlar arttı, hacimler baskı altında ve inovasyon, tüketicinin daha bilinçli dikkatini çekmek için yarışıyor.",
-"Açıklamada belirtilen Nielsen verilerine göre, küresel çikolata şekerleme fiyatları Ağustos 2026'ya kadar geçen 12 ayda %10 arttı. Bu arada Mintel'in Küresel Yeni Ürünler Veri Tabanı, 2025 yılında bu kategoride küresel olarak piyasaya sürülen yeni ürünlerde ve yeni varyantlarda 2024'e kıyasla %13'lük bir artış kaydetti.",
-"Daha fazla fırlatma etkinliği gösteriyor. Kendi başlarına üreticilerin değer denklemini çözdüğünü göstermezler."
-]
-},
 "https://cocoaradar.com/climate-cop-out-who-pays-to-keep-cocoa-and-palm-growers-selling-to-europe/": {
 "p": [
 "COP31 ended without agreement on the Antalya Pact. A cocoa co-operative in Côte d’Ivoire might take a closer interest in another unsigned document – next season’s purchase order.",
@@ -135,6 +121,18 @@
 "Güven – Değerlendirme ne kadar güvenilir? Kanıt kalitesi ve eksiksizliği yayınlanan okumayı kısıtlamaktadır. Model güvenirliği kanıt sınırından önce gösterilir. 55 okuması %55'lik bir tahmin olasılığı değildir.",
 "Baskı – Bu rejimde neler oluyor? Anlık piyasa durumu. Aşağı yönlü baskı hafiflediğinde düşüş eğilimi kırılgan istikrarla bir arada var olabilir, ancak toparlanma doğrulanmadı.",
 "Dördünü bir arada okumak: Kakao oldukça stresli ve Ayı yönlü olmaya devam ediyor, ancak daha güçlü eşleştirilmiş bitişler kırılgan stabilizasyonu desteklerken, eksik teknik onarım ve nitelikli fiziksel kanıtlar, onaylanmış bir iyileşme çağrısını engelliyor."
+]
+},
+"https://cocoaradar.com/cocoa-supply-outpaces-demand-as-global-surplus-hits-550-000-tonnes/": {
+"p": [
+"The global cocoa surplus widened to an estimated 550,000 tonnes in 2025-26 from a revised 25,000 tonnes the previous season, the International Cocoa Organization said on Monday. Stronger crops in Côte d’Ivoire and Ghana drove much of the increase in supply, while growth in the volume of beans processed lagged behind.",
+"World production rose by 657,000 tonnes to 5.382 million tonnes in the season ended September. Grindings rose by 125,000 tonnes to 4.778 million tonnes. The ICCO calculates the surplus after adjusting gross production for weight loss.",
+"Stocks ended the season at 1.766 million tonnes, up 45.2% from a year earlier. That was equivalent to 37% of a year’s grindings, up from 26.1%, giving the market a larger buffer against a weaker harvest in 2026/27."
+],
+"pTR": [
+"Uluslararası Kakao Örgütü Pazartesi günü yaptığı açıklamada, küresel kakao fazlasının önceki sezon revize edilen 25.000 tondan 2025-26'da tahmini 550.000 tona yükseldiğini söyledi. Fildişi Sahili ve Gana'da daha güçlü mahsuller arzdaki artışın büyük bir kısmını tetiklerken, işlenen fasulye hacmindeki büyüme geride kaldı.",
+"Eylül ayında sona eren sezonda dünya üretimi 657.000 ton artarak 5.382 milyon tona yükseldi. Öğütme miktarı 125.000 ton artarak 4.778 milyon tona yükseldi. ICCO, brüt üretimi ağırlık kaybına göre ayarladıktan sonra artığı hesaplar.",
+"Stoklar sezonu bir önceki yıla göre %45,2 artışla 1,766 milyon tonla tamamladı. Bu, bir yıldaki öğütmelerin %26,1'inden %37'sine denk geliyordu ve bu da pazara 2026/27'deki zayıf hasada karşı daha büyük bir tampon sağlıyordu."
 ]
 },
 "https://cocoaradar.com/cocoas-fragmented-data-problem/": {
@@ -585,20 +583,40 @@
 "\"Güven sadece insanlara sorumluluk vermek değil, onlara seslerini kullanma konusunda güven vermektir.\""
 ]
 },
-"https://www.barchart.com/story/news/9036457/supply-woes-push-cocoa-prices-to-3-week-highs": {
-"hata": "govde cikarilamadi",
-"p": [],
-"pTR": []
-},
-"https://www.barchart.com/story/news/9060585/dollar-strength-spurs-long-liquidation-pressures-in-cocoa": {
-"hata": "govde cikarilamadi",
-"p": [],
-"pTR": []
-},
 "https://www.barchart.com/story/news/9062465/cocoa-prices-retreat-on-dollar-strength-and-ample-supplies": {
 "hata": "govde cikarilamadi",
 "p": [],
 "pTR": []
+},
+"https://www.barchart.com/story/news/9082736/cocoa-prices-rebound-on-dry-conditions-in-the-ivory-coast": {
+"hata": "govde cikarilamadi",
+"p": [],
+"pTR": []
+},
+"https://www.barchart.com/story/news/9085326/short-covering-emerges-in-cocoa-on-reports-of-dry-conditions-in-the-ivory-coast": {
+"hata": "govde cikarilamadi",
+"p": [],
+"pTR": []
+},
+"https://www.businessincameroon.com/business-environment/0112-17310-douala-one-stop-service-to-link-cocoa-cooperatives-directly-with-buyers": {
+"p": [
+"GEO-CACAO will launch a one-stop service in Douala on December 4 to connect Cameroonian cocoa growers directly with processors and exporters. The producers’ organization says the service will help farmers negotiate sales in a market where five companies accounted for about 70% of declared bean purchases in the 2025/26 season, according to the National Cocoa and Coffee Board.",
+"The service, called the Guichet Unique des Producteurs, will bring farmers, cooperatives and buyers together to organize bulk purchases and handle transactions in one place. GEO-CACAO says growers have little bargaining power and struggle to reach larger markets. Processors and exporters, meanwhile, want more direct contact with suppliers and a clearer picture of how much cocoa is available.",
+"For a cooperative, the service would provide a single point of contact to discuss the volume its members can supply and the terms a buyer is offering. For a processor that needs a larger shipment, a bulk purchase would allow it to source beans from several growers in one transaction.",
+"The launch will also bring growers into contact with banks, insurers and investors. GEO-CACAO identifies limited access to finance as a separate constraint for producers. Its announcement invites financial institutions to take part but gives no details on loan products, lending terms or funding commitments.",
+"The National Cocoa and Coffee Board recorded 250,300 metric tons of declared bean purchases in 2025/26, down 19.7% from 311,728 metric tons the previous season. Of the latest total, 95,764 metric tons were destined for processing and 155,536 metric tons for direct export.",
+"The board said falling global cocoa prices drove down the prices paid to farmers. Some growers held on to their beans in the hope of securing better prices. Producer organizations and exporters also clashed over the fulfillment of supply agreements, while local processors and exporters faced disruptions in deliveries. The Ministry of Trade encouraged producer organizations to arrange more collective sales in response. GEO-CACAO secured the backing of Cameroon’s main employers’ organization, GECAM, ahead of the launch. Following talks on November 26, GEO-CACAO said it had formally joined GECAM, which pledged to support the event and help the group build ties with industrial firms and other businesses.",
+"GEO-CACAO is also working with Star Chocolate Factory SA and MAF Corporation on a proposed outlet for growers in the South Region. Under the 2027–2029 PiTracao project, the partners aim to link cocoa-producing areas in Ambam, Meyomessala and Mvangane to planned processing facilities in Ebolowa and the integrated platform in Kribi. Their next steps include formalizing an agreement with Star Chocolate Factory and bringing together growers from the three production areas."
+],
+"pTR": [
+"GEO-CACAO, Kamerunlu kakao yetiştiricilerini doğrudan işleyiciler ve ihracatçılarla buluşturmak için 4 Aralık'ta Douala'da tek noktadan hizmet başlatacak. Üretici örgütü, Ulusal Kakao ve Kahve Kurulu'na göre, 2025/26 sezonunda beyan edilen fasulye alımlarının yaklaşık %70'ini beş şirketin oluşturduğu bir pazarda hizmetin çiftçilerin satış görüşmesi yapmasına yardımcı olacağını söylüyor.",
+"Guichet Unique des Producteurs adı verilen hizmet, çiftçileri, kooperatifleri ve alıcıları bir araya getirerek toplu alımları organize edecek ve işlemleri tek bir yerden gerçekleştirecek. GEO-CACAO, yetiştiricilerin pazarlık gücünün çok az olduğunu ve daha büyük pazarlara ulaşmakta zorlandıklarını söylüyor. Bu arada işleyiciler ve ihracatçılar, tedarikçilerle daha doğrudan temas kurmak ve ne kadar kakao bulunduğunun daha net bir resmini görmek istiyor.",
+"Bir kooperatif için hizmet, üyelerinin tedarik edebileceği hacmi ve alıcının teklif ettiği koşulları tartışmak için tek bir iletişim noktası sağlayacaktır. Daha büyük bir sevkıyata ihtiyaç duyan bir işleyici için, toplu bir satın alma, tek bir işlemde birden fazla yetiştiriciden fasulye tedarik etmesine olanak tanıyacaktır.",
+"Lansman aynı zamanda yetiştiricileri bankalar, sigortacılar ve yatırımcılarla temasa geçirecek. GEO-CACAO, finansmana sınırlı erişimi üreticiler için ayrı bir kısıtlama olarak tanımlıyor. Duyuru, finansal kurumları katılmaya davet ediyor ancak kredi ürünleri, kredi koşulları veya finansman taahhütleri hakkında hiçbir ayrıntı vermiyor.",
+"Ulusal Kakao ve Kahve Kurulu, 2025/26 döneminde beyan edilen fasulye alımlarının 250.300 mt olduğunu kaydetti. Bu rakam, bir önceki sezondaki 311.728 mt'a göre %19,7 düşüş gösterdi. En son toplamın 95.764 mt'u işlemeye, 155.536 mt'u ise doğrudan ihracata yönelikti.",
+"Kurul, küresel kakao fiyatlarının düşmesinin çiftçilere ödenen fiyatları da düşürdüğünü söyledi. Bazı yetiştiriciler daha iyi fiyatlar elde etme umuduyla fasulyelerini elinde tuttu. Üretici örgütleri ve ihracatçılar da tedarik anlaşmalarının yerine getirilmesi konusunda çatışırken, yerel işleyiciler ve ihracatçılar da teslimatlarda aksamalarla karşılaştı. Ticaret Bakanlığı buna karşılık üretici örgütlerini daha toplu satışlar düzenlemeye teşvik etti. GEO-CACAO, lansman öncesinde Kamerun'un ana işveren örgütü GECAM'ın desteğini aldı. 26 Kasım'daki görüşmelerin ardından GEO-CACAO, etkinliği destekleme ve grubun sanayi firmaları ve diğer işletmelerle bağlar kurmasına yardımcı olma sözü veren GECAM'a resmi olarak katıldığını söyledi.",
+"GEO-CACAO ayrıca Güney Bölgesi'ndeki yetiştiricilere yönelik önerilen bir satış noktası üzerinde Star Chocolate Factory SA ve MAF Corporation ile birlikte çalışıyor. 2027-2029 PiTracao projesi kapsamında ortaklar, Ambam, Meyomessala ve Mvangane'deki kakao üretim alanlarını Ebolowa'daki planlanan işleme tesislerine ve Kribi'deki entegre platforma bağlamayı amaçlıyor. Sonraki adımları arasında Star Çikolata Fabrikası ile bir anlaşmanın resmileştirilmesi ve üç üretim bölgesindeki yetiştiricilerin bir araya getirilmesi yer alıyor."
+]
 },
 "https://www.cighci.org/140-avec-alex-assanvo-secretaire-executif-de-linitiative-cacao-cote-divoire-ghana-10-07-25/": {
 "p": [
@@ -780,6 +798,28 @@
 "Arz rakamları iki eğrinin neden farklı davrandığını açıklamaya yardımcı oluyor. Brezilya, Ekim ayındaki benzer noktaya göre daha fazla Arabica'yı ihracata ayırmıştı ve ICE'nin sertifikalı Arabica stokları bir hafta öncesine göre %40 daha yüksekti. Londra'nın teslim edilebilir Robusta stokları son raporlama haftasında yaklaşık %8 düştü. Vietnam'daki hasat baskısı yerel nakit fiyatlarında görülüyordu, ancak alıcılar yine de Ocak ve Mart ayları için 25$/ton vadeli prim ödedi."
 ]
 },
+"https://www.cocoaintel.com/brazils-centre-south-sugar-output-rises-112-5-in-early-november-1-december-2026/": {
+"p": [
+"March raw sugar opened at 18.70 cents/lb in New York and reached 18.85 early. A second rally stopped at 18.81, and prices fell to 18.26 before settling at 18.30, down 0.38 cent or 2.03%. London March whites opened at $526.70/tonne, dropped to $520.00 and then recovered to a session high of $528.00. The rally gave way to a late low of $515.00. Whites settled at $515.70, down $7.70 or 1.47%. Last trades were 18.27 in New York and $515.40 in London.",
+"Dealers cited recent weakness in Indian domestic sugar prices and the prospect of a larger Brazilian crop next season. Both markets gave back about a quarter of the previous week’s gains between Friday’s settlement and Tuesday’s close. The decline ran through both futures curves, though the heaviest losses in New York were in contracts for delivery in 2027."
+],
+"pTR": [
+"Mart ayı ham şekeri New York'ta 18,70 cent/lb'den açıldı ve erken 18,85'e ulaştı. İkinci yükseliş 18,81'de durdu ve fiyatlar 18,26'ya düştükten sonra 0,38 cent veya %2,03 düşüşle 18,30'a yerleşti. Londra Mart ayı beyazları 526,70 $/tondan açıldı, 520,00 $'a düştü ve ardından toparlanarak 528,00 $'lık seans zirvesine ulaştı. Yükseliş yerini son düşük seviye olan 515,00 dolara bıraktı. Beyazlar 7,70 dolar veya %1,47 düşüşle 515,70 dolara yerleşti. Son işlemler New York'ta 18,27, Londra'da ise 515,40 dolardı.",
+"Bayiler, Hindistan yerel şeker fiyatlarındaki son zamanlardaki zayıflığa ve gelecek sezon Brezilya mahsulünün daha büyük olabileceği beklentisine işaret etti. Her iki piyasa da Cuma günkü kapanış ile Salı günkü kapanış arasında önceki haftanın kazanımlarının yaklaşık dörtte birini geri verdi. Düşüş her iki vadeli işlem eğrisinde de görüldü, ancak New York'taki en ağır kayıplar 2027'deki teslimat sözleşmelerinde yaşandı."
+]
+},
+"https://www.cocoaintel.com/cocoa-merchants-in-three-bahia-towns-suspend-buying-1-december-2026/": {
+"p": [
+"March cocoa futures rose in New York and London on Tuesday, recovering only a small part of Monday’s losses. In New York, March climbed from $5,145 to $5,308 per tonne and last traded at $5,242. ICE’s preliminary settlement was $5,216 per tonne, up just $23 after Monday’s $306 decline. In London, March rose from £4,058 to £4,238 per tonne before giving back exactly half that gain. Its last trade at £4,148 was £43 above Monday’s last trade.",
+"After Monday’s close, Reuters reported that the International Cocoa Organization (ICCO) had estimated a global cocoa surplus of 550,000 tonnes for the 2025/26 season, which ended in September. On 28 October, StoneX had put the surplus for the same period at 494,000 tonnes. The ICCO figure was 56,000 tonnes higher, strengthening the case for lower prices. Even so, traders had had weeks to factor a substantial build-up in stocks into prices. That helps explain why the news did not trigger a second sharp decline after Monday’s sell-off.",
+"For the coming weeks, what matters more is how much cocoa remains in storage. Global production rose 13.9% last season, while grindings increased by 2.7%. Even though processors used more beans, stocks at the end of September were equivalent to 4.4 months of global grindings, up from 3.1 months a year earlier. That cushion gives buyers room to wait for better offers when futures rally. The relative price of earlier delivery also barely changed on Tuesday. In New York, March remained $56 per tonne cheaper than May, compared with $57 on Monday."
+],
+"pTR": [
+"Mart ayı kakao vadeli işlemleri Salı günü New York ve Londra'da yükseldi ve Pazartesi günkü kayıpların yalnızca küçük bir kısmını telafi etti. New York'ta Mart ayında ton başına 5.145 Dolar'dan 5.308 Dolar'a yükseldi ve en son 5.242 Dolar'dan işlem gördü. ICE'nin ön ödemesi, Pazartesi günkü 306 $'lık düşüşün ardından sadece 23 $ artışla ton başına 5.216 $ oldu. Londra'da Mart ayında ton başına 4.058 £'dan 4.238 £'a yükseldi ve bu kazancın tam olarak yarısını geri verdi. 4.148 £ seviyesindeki son işlemi Pazartesi günkü son işleminin 43 £ üzerindeydi.",
+"Pazartesi günkü kapanışın ardından Reuters, Uluslararası Kakao Örgütü'nün (ICCO) Eylül ayında sona eren 2025/26 sezonu için küresel kakao fazlasının 550.000 ton olacağını tahmin ettiğini bildirdi. StoneX, 28 Ekim'de aynı döneme ait fazlalığın 494.000 ton olduğunu açıklamıştı. ICCO rakamı 56.000 ton daha yüksekti ve bu durum daha düşük fiyatlara yönelik durumu güçlendirdi. Buna rağmen trader'ların stoklardaki ciddi artışı fiyatlara yansıtmak için haftaları vardı. Bu, haberin neden Pazartesi günkü satışlardan sonra ikinci bir keskin düşüşü tetiklemediğini açıklamaya yardımcı oluyor.",
+"Önümüzdeki haftalarda daha önemli olan şey depoda ne kadar kakao kaldığı olacak. Geçen sezon küresel üretim %13,9 artarken öğütmelerde %2,7 artış görüldü. İşleyiciler daha fazla fasulye kullansa da Eylül sonu stokları, bir önceki yılın 3,1 ayına kıyasla 4,4 aylık küresel öğütme işlemine eşdeğerdi. Bu yastık, alıcılara vadeli işlemler toparlandığında daha iyi teklifleri bekleme olanağı sağlıyor. Erken teslimatın göreceli fiyatı da Salı günü neredeyse hiç değişmedi. New York'ta Mart ayı, Pazartesi günkü 57$'a kıyasla ton başına mayıs ayına göre 56$ daha ucuz kaldı."
+]
+},
 "https://www.cocoaintel.com/cocoaintel-daily-brief-25-november-2026/": {
 "p": [
 "March Arabica briefly traded below 260¢/lb before settling at 270.00¢, up 2.82%. January Robusta recovered $64/t from its low and still finished 0.53% lower at $2,798/t. London trades on Thursday while New York is closed for Thanksgiving. Coffee C reopens Friday. Traders attributed",
@@ -792,14 +832,6 @@
 "Mart ayı kakaosu, 25 Kasım Çarşamba günü toparlanmadan önce her iki piyasada da Salı günkü kazanımları kısa süreliğine sildi. New York'ta Mart ayında 193 dolar yükselerek 5.256 dolardan 5.449 dolara yükseldi ve 21 dolar artışla ton başına 5.434 dolara yerleşti. Londra, Salı gününü geride bırakarak 4.094 £'dan 4.230 £'a yükseldi",
 "Mart ayı dünya ham şekeri New York'ta 17,65 cent/lb'den açıldı, 17,51'e geriledi ve 18 cent artışla 18,47'ye yükseldi. 0,68 cent veya %3,85 artışla 18,34'e yerleşti ve en son 18,42'de işlem gördü. Londra Mart ayı beyazları 495,90$'dan toparlandı",
 "Mart Arabica Salı günü 5,15 sent veya %1,92 düşüşle 262,60 sent/lb seviyesinde gerçekleşti. Ocak ayı Robusta'sı %1,44 düşüşle 41 $ düşüşle 2.813 $/tona geriledi. Daha anlamlı hareket New York'un teslimat aylarında geldi. Pazartesi günü Mart ayı değerini Mayıs ayına göre daha iyi korumuştu. Açık"
-]
-},
-"https://www.cocoaintel.com/cote-divoires-weekly-cocoa-arrivals-trail-last-year-by-47-23-november-2026/": {
-"p": [
-"March cocoa settled higher in both markets on Monday, 23 November, with London holding more of its gains into the close. In New York, March fell from an early high of $5,356 per tonne to $5,174, then rebounded to $5,340. It settled $29 higher at $5,299 but last traded at $5,281, down $13 from Friday’s last trade. In London, March traded as low as £4,036 before settling £48 higher at £4,142 per tonne. Its last trade at £4,147 was just £20 below the session high."
-],
-"pTR": [
-"Mart kakaosu 23 Kasım Pazartesi günü her iki piyasada da yükseliş kaydederken, Londra kapanışa kadar kazanımlarının çoğunu elinde tuttu. New York'ta Mart ayında ton başına 5.356 $'lık erken zirveden 5.174 $'a düştü, ardından toparlanarak 5.340 $'a yükseldi. 29 dolar artışla 5.299 dolardan işlem gördü ancak en son Cuma günkü son ticarete göre 13 dolar düşüşle 5.281 dolardan işlem gördü. Londra'da Mart ayında 4.036 £ gibi düşük bir seviyede işlem gördü ve 48 £ artışla ton başına 4.142 £'a yerleşti. 4.147 £ seviyesindeki son işlemi seansın en yüksek seviyesinin sadece 20 £ altındaydı."
 ]
 },
 "https://www.cocoaintel.com/ecuador-extends-heavy-rain-warning-across-its-cocoa-belt-through-friday-24-november-2026/": {
@@ -830,16 +862,6 @@
 "Yatırımcılar Cuma günü Londra'da dört haftanın en yüksek seviyesinden sonra kar elde etti ve güçlü dolar New York'ta baskıyı artırdı. Reuters, yağmurun Fildişi Sahili'ndeki genç kapsüllere yardım ettiğini bildirdiğinde, New York Mart ayı zaten açılış fiyatının yaklaşık 125$ altındaydı. Reuters, her iki vadeli işlem piyasasının kapanmasının ardından ICCO'nun geçen sezonun küresel fazlasına ilişkin tahminini taşıdı."
 ]
 },
-"https://www.cocoaintel.com/green-pool-sees-thai-sugar-crop-down-11-24-november-2026/": {
-"p": [
-"March sugar futures recovered from early lows on Tuesday. New York raws opened at 17.61 cents/lb, fell to 17.36 and rallied to 17.87 before settling at 17.66, up 0.05 cent or 0.28%. London whites opened at $502.60/tonne, fell to $496.50 and reached $508.50 before settling at $501.00, down $1.40 or 0.28%. Last trades were 17.70 cents and $502.40.",
-"The small changes in outright prices concealed a $4.80/tonne swing in London. On Monday, buyers paid a $3.30 premium for March delivery over August. By Tuesday’s settlement, March was $1.50 cheaper. In New York, March still commanded a premium over July."
-],
-"pTR": [
-"Mart ayı şeker vadeli işlemleri Salı günü ilk düşük seviyelerinden toparlandı. New York ham petrolleri 17,61 cent/lb'den açıldı, 17,36'ya düştü ve 17,87'ye yükseldikten sonra 0,05 cent veya %0,28 artışla 17,66'ya yerleşti. Londra beyazları 502,60 $/tondan açıldı, 496,50 $'a düştü ve 508,50 $'a ulaştıktan sonra 1,40 $ veya %0,28 düşüşle 501,00 $'a yerleşti. Son işlemler 17,70 sent ve 502,40 dolardı.",
-"Kesin fiyatlardaki küçük değişiklikler Londra'da 4,80$/tonluk bir dalgalanmayı gizledi. Pazartesi günü, alıcılar mart ayı teslimatı için ağustos ayına kıyasla 3,30 dolar prim ödedi. Salı günkü anlaşmaya göre Mart ayı 1,50 dolar daha ucuzdu. New York'ta Mart ayı hâlâ Temmuz ayına göre primli seyrediyor."
-]
-},
 "https://www.cocoaintel.com/green-pool-widens-crop-year-sugar-deficit-to-6-91m-tonnes-27-november-2026/": {
 "p": [
 "March raw sugar reopened in New York at 18.74 cents/lb after Thanksgiving, reached a one-month high of 19.10 and retreated to 18.68. It settled at 18.77, up 0.43 cent or 2.34%, and last traded at 18.81. London March whites opened at $531.20/tonne, touched $534.40 and fell to $522.30 before recovering. They settled at $525.40, up $3.00 or 0.57% from Thursday, and last traded at $526.80.",
@@ -858,6 +880,16 @@
 "pTR": [
 "Mart ayında Arabica, satıcılar Cuma günkü kazancını silmeden önce New York'ta 279,05¢/lb'ye ulaştı. Pazartesi gününün en düşük seviyesinin sadece 1,15¢ üzerinde, 7,35¢ veya %2,67 düşüşle 268,20¢'ye yerleşti. Londra'da Ocak ayı Robusta'sı 3.001 $/ton'a kadar işlem gördü ve 36 $ veya %1.22 artışla 2.982 $'a yerleşti. Son ticareti 2.972 dolardı.",
 "Bölünme, yakın teslimat için kahvede en keskin olanıydı. Londra'da, Mayıs ayından itibaren fiyatlar düşerken alıcılar Ocak ayı Robusta'sını güvence altına almak için daha fazla para ödedi. New York'ta Mart ayındaki Arabica, Mayıs ayına göre daha fazla kayıp yaşadı ve bu da erken teslimatın düzeltilmesinin maliyetini azalttı. Her iki pazar da gerilemede kaldı ve yakınlardaki kahve hâlâ premium durumda."
+]
+},
+"https://www.cocoaintel.com/ice-rejects-60-of-brazilian-coffee-graded-in-antwerp-as-arabica-falls-1-december-2026/": {
+"p": [
+"ICE graders in Antwerp rejected 16,350 of the 27,129 Brazilian bags they assessed on Tuesday. Enough coffee passed for the exchange’s total certified Arabica stocks to rise by 4,487 bags to 298,370. The failure rate was 59.0% on Friday, 57.1% on Monday and 60.3% on Tuesday. The sample covers only coffee submitted for exchange certification in Antwerp.",
+"March Arabica settled at 263.45¢/lb, down 4.75¢ or 1.77%. January Robusta lost $55, or 1.84%, to $2,927/t. Both markets gave back some of the premium for nearby delivery, with the larger move in London. Meanwhile, new reports from Vietnam and Peru pointed to a larger crop in Đắk Lắk and fewer Peruvian beans available for export this year."
+],
+"pTR": [
+"Anvers'teki ICE sınıflandırıcıları Salı günü değerlendirdikleri 27.129 Brezilya çantasından 16.350'sini reddetti. Borsanın toplam sertifikalı Arabica stoklarının 4.487 torba artarak 298.370'e yükselmesine yetecek kadar kahve geçti. Başarısızlık oranı Cuma günü %59,0, Pazartesi günü %57,1 ve Salı günü %60,3 idi. Örnek yalnızca Anvers'te değişim sertifikasyonu için gönderilen kahveyi kapsamaktadır.",
+"Mart ayında Arabica 4,75¢ yani %1,77 düşüşle 263,45¢/lb'ye yerleşti. Ocak ayında Robusta 55 $ veya %1,84 kayıpla 2.927 $/ton'a geriledi. Londra'daki daha büyük hamleyle birlikte, her iki pazar da yakındaki teslimatlar için primin bir kısmını geri verdi. Bu arada, Vietnam ve Peru'dan gelen yeni raporlar, Đắk Lắk'te daha fazla mahsulün olduğuna ve bu yıl ihracat için daha az Peru fasulyesinin mevcut olduğuna işaret etti."
 ]
 },
 "https://www.cocoaintel.com/perus-cocoa-bean-export-earnings-set-to-halve-as-prices-fall-25-november-2026/": {
@@ -1342,6 +1374,54 @@
 "Ayrıca Hükümetin, çiftçilerin yüksek öğrenimini desteklemek için Gana Üçüncül Kakao Çiftçileri Burs Programının uygulamaya konulmasına yönelik süreçleri yakında başlatacağını da belirtti."
 ]
 },
+"https://www.eurococoa.com/events/the-empco-directive-new-rules-on-environmental-claims-and-sustainability-labels/": {
+"p": [
+"The EmpCo Directive: New Rules on Environmental Claims and Sustainability Labels",
+"Words like “sustainable cocoa,” “responsibly sourced” and “deforestation-free” are getting much closer scrutiny. The EU’s EmpCo Directive (2024/825) sets new rules for environmental claims and sustainability labels, and it affects more than the brands that talk to consumers.",
+"If your company trades, sources or passes information that ends up in someone else’s marketing, this concerns you too.",
+"We’re pleased to invite you to a webinar organised by our member ECOCERT, in partnership with ECA: “The EmpCo Directive: New Rules on Environmental Claims and Sustainability Labels.” It’s a practical overview built for the cocoa supply chain, and it will cover:",
+"- Where the biggest risks are for cocoa and chocolate",
+"- Why documentation, traceability and evidence matter",
+"Please note that by registering you agree to share your email with the organizers and you accept that the webinar will be recorded."
+],
+"pTR": [
+"EmpCo Direktifi: Çevresel İddialar ve Sürdürülebilirlik Etiketlerine İlişkin Yeni Kurallar",
+"\"Sürdürülebilir kakao\", \"sorumlu bir şekilde elde edilmiş\" ve \"ormansızlaşmadan arındırılmış\" gibi kelimeler giderek daha yakından inceleniyor. AB'nin EmpCo Direktifi (2024/825), çevresel iddialar ve sürdürülebilirlik etiketleri için yeni kurallar getiriyor ve tüketicilerle konuşan markalardan daha fazlasını etkiliyor.",
+"Şirketiniz başka birinin pazarlamasında yer alacak bilgilerin ticaretini yapıyor, kaynak sağlıyor veya aktarıyorsa bu sizi de ilgilendiriyor.",
+"Sizi üyemiz ECOCERT'in ECA ortaklığıyla düzenlediği \"EmpCo Direktifi: Çevresel İddialar ve Sürdürülebilirlik Etiketlerine İlişkin Yeni Kurallar\" web seminerine davet etmekten mutluluk duyuyoruz. Kakao tedarik zinciri için oluşturulmuş pratik bir genel bakıştır ve aşağıdakileri kapsayacaktır:",
+"- En büyük risklerin kakao ve çikolata olduğu yerler",
+"- Dokümantasyon, izlenebilirlik ve kanıt neden önemlidir?",
+"Kayıt olarak e-posta adresinizi organizatörlerle paylaşmayı ve web seminerinin kaydedilmesini kabul ettiğinizi lütfen unutmayın."
+]
+},
+"https://www.foodmanufacture.co.uk/Article/2026/12/01/hotel-chocolate-pulls-christmas-boxes-over-potential-salmonella/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS": {
+"p": [
+"Hotel Chocolat has recalled several of its Christmas selection boxes as a precautionary measure due to the possible presence of Salmonella associated with a pistachio paste ingredient.",
+"The recall includes its Christmas Classic Chocolate Box 9-Piece, Christmas Classic Chocolate Box 18-Piece, Christmas Classic Chocolate Box 24-Piece and Christmas Classic Chocolate Box 48-Piece.",
+"In total, 17 different batch codes are affected. However, customers should note that only the pistachio-containing products within these specific selection boxes are potentially affected.",
+"Customers can view exactly which batch codes are affected on the Food Standards Agency website.",
+"Symptoms caused by Salmonella usually include fever, diarrhoea and abdominal cramps.",
+"The Food Standards Agency (FSA) advises affected customers experiencing these symptoms to stay away from work, school or nursery until they have been symptom-free for at least 48 hours to avoid passing the infection on to others.",
+"In a customer notice, a Hotel Chocolat spokesperson said: “Salmonella has not been detected in any finished Hotel Chocolat products.",
+"“However, following notification within our ingredient supply chain that raw pistachios used in the manufacture of the pistachio paste may be linked to a Salmonella contamination incident, we have taken the decision to initiate this precautionary recall.”",
+"They added: “Customer safety is our highest priority and we take food safety extremely seriously. Although Salmonella has not been detected in the finished products, we are taking this action as a precaution due to the potential risk associated with an ingredient used in manufacture.",
+"“We apologise for the inconvenience caused and thank customers for their understanding.”",
+"Affected customers should return any of the products listed to a Hotel Chocolat store with proof of purchase for a replacement or a refund."
+],
+"pTR": [
+"Hotel Chocolat, fıstık ezmesi içeriğinde Salmonella bulunması ihtimali nedeniyle önlem olarak Noel seçim kutularından birkaçını geri çağırdı.",
+"Geri çağırma, Noel Klasik Çikolata Kutusu 9 Parçalı, Noel Klasik Çikolata Kutusu 18 Parçalı, Noel Klasik Çikolata Kutusu 24 Parçalı ve Noel Klasik Çikolata Kutusu 48 Parçalı ürünleri içeriyor.",
+"Toplamda 17 farklı parti kodu etkilendi. Ancak müşteriler, yalnızca bu özel seçim kutularındaki fıstık içeren ürünlerin potansiyel olarak etkilendiğini unutmamalıdır.",
+"Müşteriler, Gıda Standartları Ajansı web sitesinden tam olarak hangi parti kodlarının etkilendiğini görebilir.",
+"Salmonella'nın neden olduğu semptomlar genellikle ateş, ishal ve karın kramplarını içerir.",
+"Gıda Standartları Ajansı (FSA), bu semptomları yaşayan etkilenen müşterilere, enfeksiyonu başkalarına bulaştırmamak için en az 48 saat boyunca semptomsuz olana kadar işten, okuldan veya kreşten uzak durmalarını tavsiye ediyor.",
+"Bir müşteri bildiriminde Hotel Chocolat sözcüsü şunları söyledi: \"Hiçbir bitmiş Hotel Chocolat ürününde Salmonella tespit edilmedi.",
+"\"Ancak, içerik tedarik zincirimizde fıstık ezmesi üretiminde kullanılan ham fıstıkların Salmonella kontaminasyonu vakasıyla bağlantılı olabileceği yönündeki bildirimin ardından, bu ihtiyati geri çağırma işlemini başlatma kararı aldık.\"",
+"Şunları eklediler: \"Müşteri güvenliği bizim en büyük önceliğimizdir ve gıda güvenliğini son derece ciddiye alıyoruz. Her ne kadar bitmiş ürünlerde Salmonella tespit edilmemiş olsa da, üretimde kullanılan bir içerik maddesinin potansiyel riskinden dolayı bu önlemi tedbir olarak alıyoruz.\"",
+"\"Verdiğimiz rahatsızlıktan dolayı özür dileriz ve müşterilerimize anlayışları için teşekkür ederiz.\"",
+"Etkilenen müşterilerin, listelenen ürünlerden herhangi birini değiştirme veya para iadesi için satın alma belgesiyle birlikte Hotel Chocolat mağazasına iade etmesi gerekmektedir."
+]
+},
 "https://www.foodnavigator.com/Article/2026/11/20/the-viral-food-economy-is-reshaping-food-innovation/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS": {
 "p": [
 "- Social media reveals food trends months before retail sales",
@@ -1672,6 +1752,36 @@
 "COCOBOD iddialarla ilgili soruşturmaların devam ettiğini söyledi."
 ]
 },
+"https://www.myjoyonline.com/asunafo-north-farmers-union-hands-over-wash-facilities-to-five-schools-to-curb-period-absenteeism/": {
+"p": [
+"The Asunafo North Municipal Cooperative Cocoa Farmers and Marketing Union, alongside Delica Switzerland and Adom Cocoa Buying Company Limited, has modern Water, Sanitation, and Hygiene (WASH) facilities equipped with secure, private changing rooms to combat menstruation-induced absenteeism among schoolgirls.",
+"Beneficiary communities include Dominase, Dotom, Ampenkro, and Anyimaye.",
+"Speaking at the commissioning ceremony held at Dominase Community Junior High School, the Union's Monitoring and Remediation Agent, Isaac Zakaria, noted that while the government distributes free sanitary products nationwide, schools largely lack decent, private, and hygienic spaces for girls to change during school hours.",
+"\"With these facilities in place, girls in school can visit there to change their pads, clean themselves, dress well again comfortably, and rejoin their peers in the classroom without staining themselves and avoiding teasing from colleagues,\" Mr. Zakaria stated.",
+"He expressed confidence that the core objectives of the intervention would be fully realised across the beneficiary communities.",
+"The Union President, Emmanuel Sarpong, reaffirmed the farmer-based organization's commitment to safeguarding the health, dignity, and education of young girls both inside and outside the classroom.",
+"Citing Vice President Prof. Jane Naana Opoku-Agyemang as a model of how educational support empowers girls to rise into impactful national leaders, Mr. Sarpong emphasized that providing tangible infrastructure to keep rural adolescent girls in school is non-negotiable.",
+"Receiving the facilities on behalf of the Ghana Education Service (GES), the Asunafo North Municipal Training Officer, Gideon Brefo, welcomed the initiative, describing it as a major step toward retaining female students in the municipality.",
+"\"With safe, private, and hygienic spaces now available on campus, female students in these rural communities can manage their periods with dignity and focus on their studies,\" Mr. Brefo said, expressing optimism that menstruation-related absenteeism will drop significantly.",
+"The intervention directly addresses critical barriers highlighted by global development agencies.",
+"Data from UNESCO and UNICEF show that in rural Ghanaian schools, over 60 percent of girls stay home during their periods due to a lack of private changing spaces, while more than 70 percent stay away out of fear of staining their uniforms or facing teasing from peers.",
+"According to UNESCO and UNICEF research, inadequate WASH infrastructure in schools across Ghana and sub-Saharan Africa remains a primary driver of absenteeism, poor academic performance, and school dropouts among adolescent girls."
+],
+"pTR": [
+"Asunafo Kuzey Belediye Kooperatifi Kakao Çiftçileri ve Pazarlama Birliği, Delica Switzerland ve Adom Cocoa Buying Company Limited ile birlikte, kız öğrenciler arasında regl döneminden kaynaklanan devamsızlıklarla mücadele etmek için güvenli, özel soyunma odaları ile donatılmış modern Su, Sanitasyon ve Hijyen (WASH) tesislerine sahiptir.",
+"Yararlanıcı topluluklar arasında Dominase, Dotom, Ampenkro ve Anyimaye bulunmaktadır.",
+"Birliğin İzleme ve İyileştirme Temsilcisi Isaac Zakaria, Dominase Community Ortaokulunda düzenlenen hizmete alma töreninde yaptığı konuşmada, hükümetin ülke çapında ücretsiz hijyen ürünleri dağıtmasına rağmen okullarda kızların okul saatleri içinde üstlerini değiştirmeleri için uygun, özel ve hijyenik alanların büyük ölçüde bulunmadığını kaydetti.",
+"Bay Zakaria, \"Bu tesislerin devreye girmesiyle, okuldaki kızlar pedlerini değiştirmek, kendilerini temizlemek, tekrar rahat bir şekilde güzel giyinmek ve kendilerini lekelemeden ve meslektaşları tarafından alay edilmeden sınıfta akranlarıyla yeniden bir araya gelmek için orayı ziyaret edebilirler\" dedi.",
+"Müdahalenin temel hedeflerinin yararlanıcı topluluklar genelinde tam olarak gerçekleştirileceğine olan güvenini dile getirdi.",
+"Birlik Başkanı Emmanuel Sarpong, çiftçi temelli örgütün genç kızların sağlığını, onurunu ve eğitimini hem sınıf içinde hem de sınıf dışında korumaya yönelik kararlılığını yeniden doğruladı.",
+"Başkan Yardımcısı Prof. Jane Naana Opoku-Agyemang'ı, eğitim desteğinin kızları etkili ulusal liderlere dönüştürme konusunda nasıl güçlendirdiğine dair bir model olarak gösteren Bay Sarpong, kırsal kesimdeki ergen kızları okulda tutmak için somut bir altyapı sağlamanın tartışılamaz olduğunu vurguladı.",
+"Tesisleri Gana Eğitim Hizmeti (GES) adına alan Asunafo Kuzey Belediye Eğitim Memuru Gideon Brefo, girişimi memnuniyetle karşıladı ve bunu kız öğrencilerin belediyede tutulmasına yönelik büyük bir adım olarak nitelendirdi.",
+"Bay Brefo, \"Kampüste artık mevcut olan güvenli, özel ve hijyenik alanlar sayesinde, bu kırsal topluluklardaki kız öğrenciler regl dönemlerini onurlu bir şekilde yönetebilir ve çalışmalarına odaklanabilirler\" dedi ve regl döneminden kaynaklanan devamsızlığın önemli ölçüde azalacağı yönündeki iyimserliğini dile getirdi.",
+"Müdahale, küresel kalkınma ajanslarının vurguladığı kritik engelleri doğrudan ele alıyor.",
+"UNESCO ve UNICEF'ten elde edilen veriler, Gana'nın kırsal kesimlerindeki okullarda kızların yüzde 60'ından fazlasının, özel soyunma alanlarının olmaması nedeniyle regl döneminde evde kaldığını, yüzde 70'ten fazlasının ise üniformalarının lekelenmesi veya akranları tarafından alay edilme korkusu nedeniyle okuldan uzak durduğunu gösteriyor.",
+"UNESCO ve UNICEF araştırmalarına göre, Gana ve Sahra Altı Afrika'daki okullardaki yetersiz WASH altyapısı, ergen kızlar arasında devamsızlığın, zayıf akademik performansın ve okulu bırakmanın başlıca nedeni olmaya devam ediyor."
+]
+},
 "https://www.myjoyonline.com/beyond-compliance-turning-cocoa-traceability-into-a-global-competitive-advantage-for-ghana/": {
 "p": [
 "For decades, Ghana's cocoa has enjoyed international recognition for its quality, consistency and reliability. These attributes have sustained our commercial relationships and earned Ghanaian cocoa a respected place in the world's chocolate and confectionery industries.",
@@ -1984,98 +2094,6 @@
 "Konferans, Birliğin operasyonel alanlarından delegeleri, çiftçileri, yönetimi ve paydaşları bir araya getirerek performansını gözden geçirdi, kakao çiftçilerinin karşılaştığı zorlukları tartıştı ve sürdürülebilir kakao üretimi için ileriye dönük bir yol haritası çizdi."
 ]
 },
-"https://www.myjoyonline.com/ghana-boundary-commission-rehabilitates-school-at-elubo/": {
-"p": [
-"The Ghana Boundary Commission has commissioned and handed over a six-unit classroom block and accompanying facilities to the people of Cocoa Town, a border community in the Elubo general area of the Jomoro Municipality, Western Region.",
-"The project, fully funded by the ECOWAS Commission at a total cost of US$100,000, follows a human security needs assessment the Commission conducted as part of its operations in communities along Ghana’s International Boundaries.",
-"The project comprises a fully furnished six-unit classroom block, a two-unit kindergarten block, a staff common room, a headmaster's office, a 5-seater toilet facility, a library, a computer lab, a kitchen, and a playground.",
-"Speaking at the commissioning and handing-over ceremony, the Commissioner General of the Ghana Boundary Commission, Major General Anthony Ntem, noted that facilitating developments in border communities directly fulfils a critical aspect of the Commission's statutory mandate.",
-"\"It directly fulfils a critical aspect of [the] statutory mandate [of the Commission], which recognises that territorial integrity and national security are rooted in human security.\"",
-"Major General Ntem stressed the critical importance of education and an educated population to building resilient communities, especially those along Ghana’s international boundaries. As such, he urged Cocoa Town residents to take collective ownership of the facility.",
-"\"For children in border communities such as Cocoa Town, access to a safe, supportive learning environment is not merely a social necessity. It is a vital investment in their future and in the long-term stability of our borders,” he said.",
-"“This facility is yours, and thus, it is your responsibility to maintain it so that it can serve future generations. Your commitment from the outset has been commendable, and I trust that it will continue to ensure the structure is well maintained”, Major General Ntem added.",
-"The Commissioner General further expressed appreciation to the ECOWAS Commission for funding the project, noting that it is the second project the Commission has facilitated in partnership with the Ghana Boundary Commission.",
-"The Deputy Minister for Transport and Member of Parliament for the area, Dorcas Affo-Toffey, who was also the Guest of Honour at the event, thanked the Commissioner General and the Ghana Boundary Commission for consistently engaging border communities within the Municipality.",
-"Ms Affo-Toffey noted that this is the second human security-centred project the Commission has facilitated in the Municipality in the past year.",
-"Aside from the new International Boundary Pillars along the International Boundaries, one of which was commissioned in September 2026.",
-"She entreated the Commission to extend more of such projects to the many deprived border communities along Ghana’s international boundaries.",
-"Other dignitaries present at the ceremony included the Municipal Chief Executive for the Jomoro Municipality, the Municipal Director of Education, Sector Commanders of Border Security Agencies within the Elubo sector command, and representatives of the Western Nzema Traditional Council.",
-"The 48 Engineer Regiment of the Ghana Armed Forces completed the US$100,000 GhBC rehabilitated project within 4 months of the start date."
-],
-"pTR": [
-"Gana Sınır Komisyonu, altı üniteli bir sınıf bloğunu ve beraberindeki tesisleri Batı Bölgesi, Jomoro Belediyesi'nin Elubo genel bölgesindeki bir sınır topluluğu olan Cocoa Kasabası halkına devretti ve devretti.",
-"Tamamen ECOWAS Komisyonu tarafından toplam 100.000 ABD Doları tutarında bir maliyetle finanse edilen proje, Komisyon'un Gana'nın Uluslararası Sınırları boyunca uzanan topluluklardaki operasyonlarının bir parçası olarak yürüttüğü insan güvenliği ihtiyaçları değerlendirmesini takip ediyor.",
-"Proje, tam donanımlı altı üniteli derslik bloğu, iki üniteli anaokulu bloğu, personel ortak odası, müdür odası, 5 kişilik tuvalet, kütüphane, bilgisayar laboratuvarı, mutfak ve oyun alanından oluşmaktadır.",
-"Hizmete alma ve teslim töreninde konuşan Gana Sınır Komisyonu Genel Komiseri Tümgeneral Anthony Ntem, sınır topluluklarındaki gelişmeleri kolaylaştırmanın Komisyon'un yasal görevinin kritik bir yönünü doğrudan yerine getirdiğini kaydetti.",
-"\"Bu, toprak bütünlüğünün ve ulusal güvenliğin insan güvenliğinden kaynaklandığını kabul eden [Komisyonun] yasal yetkisinin kritik bir yönünü doğrudan yerine getiriyor.\"",
-"Tümgeneral Ntem, özellikle Gana'nın uluslararası sınırları boyunca dirençli topluluklar oluşturmak için eğitimin ve eğitimli bir nüfusun kritik önemini vurguladı. Bu nedenle Cocoa Kasabası sakinlerini tesisin ortak mülkiyetini almaya çağırdı.",
-"\"Cocoa Town gibi sınır topluluklarında yaşayan çocuklar için güvenli, destekleyici bir öğrenme ortamına erişim yalnızca sosyal bir gereklilik değildir. Bu, onların geleceklerine ve sınırlarımızın uzun vadeli istikrarına hayati bir yatırımdır\" dedi.",
-"Tümgeneral Ntem, \"Bu tesis sizindir ve bu nedenle gelecek nesillere hizmet verebilmesi için onu korumak sizin sorumluluğunuzdur. En başından beri bağlılığınız övgüye değerdir ve yapının iyi korunmasını sağlamaya devam edeceğine güveniyorum\" dedi.",
-"Genel Komiser ayrıca, projeyi finanse ettiği için ECOWAS Komisyonuna takdirlerini ifade ederek, bunun Komisyon'un Gana Sınır Komisyonu ile ortaklık içinde kolaylaştırdığı ikinci proje olduğunu belirtti.",
-"Aynı zamanda etkinliğin Onur Konuğu olan Ulaştırma Bakan Yardımcısı ve bölgenin Parlamento Üyesi Dorcas Affo-Toffey, Belediye içindeki sınır topluluklarının sürekli katılımından dolayı Genel Komiser ve Gana Sınır Komisyonu'na teşekkür etti.",
-"Bayan Affo-Toffey, bunun Komisyonun geçtiğimiz yıl Belediyede gerçekleştirdiği ikinci insan güvenliği merkezli proje olduğunu belirtti.",
-"Biri Eylül 2026'da hizmete giren Uluslararası Sınırlar boyunca yeni Uluslararası Sınır Sütunları dışında.",
-"Komisyona, bu tür projelerin daha fazlasını Gana'nın uluslararası sınırları boyunca yer alan çok sayıda yoksun sınır topluluğuna genişletmesi için ricada bulundu.",
-"Törende hazır bulunan diğer ileri gelenler arasında Jomoro Belediyesi Belediye İcra Kurulu Başkanı, Belediye Eğitim Müdürü, Elubo sektör komutanlığındaki Sınır Güvenliği Teşkilatlarının Sektör Komutanları ve Batı Nzema Geleneksel Konseyi temsilcileri yer aldı.",
-"Gana Silahlı Kuvvetlerinin 48. Mühendis Alayı, 100.000 ABD Doları değerindeki GhBC rehabilitasyon projesini başlangıç ​​tarihinden itibaren 4 ay içinde tamamladı."
-]
-},
-"https://www.myjoyonline.com/ghana-must-democratise-its-cocoa-processing-future/": {
-"p": [
-"Every Ghanaian agrees on the core premise: we ought to process our cocoa at home. For over a century, our farmers have cleared the bush, nursed the pods, and shouldered the volatility of international commodity markets, only for foreign trading houses and European confectioners to reap the real rewards of finished chocolate. Yet that long-standing national dream of local value addition will fail to deliver if access to beans, project finance, and state patronage is concentrated in the hands of a single conglomerate, while domestic factories sit half-empty and homegrown entrepreneurs hit brick walls.",
-"The government’s proposed engagement with Aliko Dangote demands urgent, rigorous public scrutiny.",
-"Following reporting on Finance Minister Dr. Cassiel Ato Forson’s November 12 interview, discussions are underway concerning a proposal for the Dangote Group to process 500,000 metric tonnes of cocoa locally. While officials note that no final contract has been inked, commercial terms of this magnitude are not casual talking points. Scrutiny matters precisely now—before closed-door commitments calcify into sovereign obligations that future administrations, tax-paying citizens, struggling processors, and unpaid farmers are forced to live with.",
-"The Ministry of Finance must unpack what that headline number actually entails. Is 500,000 metric tonnes an aspirational processing capacity, a firm annual bean allocation, or a multi-year phased target? Does the investor plan to build greenfield facilities, acquire struggling local grinders, or enter contract-manufacturing agreements with existing mills? More critically, what sovereign supply guarantees, tax holidays, subsidized utilities, or public balance-sheet commitments would accompany such a deal?",
-"Until these questions are answered transparently on the floor of Parliament, rolling out the red carpet is dangerously premature. Ghana’s overarching policy goal should be to cultivate a competitive, diversified industrial ecosystem where dozens of enterprises can thrive, generate durable jobs, and pioneer niche consumer markets. A mega-deal cannot be celebrated in isolation; its real economic cost must be weighed against the domestic private capital it risks displacing.",
-"The Factories Already Exist: An Overcapacity Crisis",
-"The public narrative often implies that Ghana lacks the physical infrastructure to grind its crop. That is simply false. Sector assessments, including estimates from the USDA and the Ecorys/Netherlands Enterprise Agency study, put Ghana’s domestic processing capacity at well over 500,000 metric tonnes. Yet, these plants consistently operate at 40% to 50% capacity. Machines are idling across our Free Zones in Tema, Takoradi, and Kumasi, not because our engineers lack skill, but because factories cannot secure an adequate, affordable, and predictable supply of raw beans.",
-"Fresh foreign capital can inject advanced technology and access to new markets. However, before offering sweeping concessions to a new entrant, the state must publish a clear, independent audit of our existing industrial base: what are our plants’ real capacity bottlenecks, why are they starved of working capital, and what is preventing them from operating at full tilt?",
-"Without addressing these root problems, Ghana is merely inviting new capital into a system designed to strand previous investments.",
-"Consider the math. With national harvests recently squeezed between 600,000 and 650,000 tonnes by climate shocks, disease, and illegal mining, an allocation of 500,000 tonnes represents nearly 80% of our entire harvest. While capacity is not identical to guaranteed allocation, any deal giving a single player priority access to such a staggering share of a shrinking crop will trigger an industrial famine for everyone else. An initiative promoted as national industrialization would end up cannibalizing existing domestic processors.",
-"The Institutional Maze Facing Domestic Entrepreneurs",
-"I write this not merely as an outside commentator, but from direct, frustrating experience trying to build local manufacturing capacity.",
-"For over a year, I worked to structure an international partnership with an American chocolate manufacturer to outsource their production directly to Ghana. The business logic was rock-solid: bring manufacturing right to origin, build technical tempering and packaging skills among young Ghanaians, and export finished, retail-ready chocolate to an established overseas market.",
-"When I approached the Tree Crops Development Authority (TCDA) for guidance on matching grant support, I was told that cocoa remains the exclusive, jealously guarded fiefdom of the Ghana Cocoa Board (COCOBOD). In February 2025, I submitted a detailed project proposal to COCOBOD. The response was a masterclass in bureaucratic deflection. Officials explained that severe liquidity problems and financial stress constrained their ability to back new processors. I was told that grant-making was outside COCOBOD’s statutory purview, and that fiscal authorities disfavored providing matching grants to private agribusinesses.",
-"These conversations reflect a troubling disconnect between public announcements and operational realities.",
-"In June 2023, the World Bank approved a US$200 million IDA facility for the Ghana Tree Crop Diversification Project (TCDP), explicitly designed to co-invest in private agribusiness SMEs, strengthen local processing, and open up export channels. TCDA implemented its matching grant window for cashew, rubber, and coconut, successfully shortlisting processing firms to expand capacity. Meanwhile, COCOBOD publicized a US$51.35 million Project Grants Facility in late 2025 aimed at cooperatives and agribusinesses under that same project.",
-"Why, then, are serious Ghanaian entrepreneurs told at the door that funds are unavailable and that grant-making is not COCOBOD's mandate? COCOBOD and the Ministry of Finance must publish a full reconciliation of the cocoa processing grant window: what was approved, how much was disbursed, and whether funds were quietly redirected to plug operational deficits. A development program cannot claim to support private enterprise when domestic founders have no clear, accountable way to access it.",
-"For decades, COCOBOD rationalized its practice of exporting whole beans rather than feeding local factories by pointing to the annual offshore syndicated loan. Pledging forward contracts of raw beans to international bank syndicates was the primary mechanism to draw down foreign currency for the central bank. Local processors were treated as an afterthought.",
-"With the government now pivoting to domestic cedi-denominated bonds to finance crop purchases, that offshore dollar excuse no longer holds water. If the state is borrowing at home in local currency, there is zero contractual obligation to ship our best beans overseas or prioritize offshore trading giants.",
-"Yet on the ground, COCOBOD still insists on selling raw beans to local factories in US dollars, demanding heavy letters of credit that domestic banks cannot support. Foreign-owned multinational grinders rely on their overseas parent balance sheets to meet these terms. Ghanaian SMEs, already burdened by punishing local borrowing costs and utility tariffs, are shut out from buying their own national crop. Exiting foreign syndicated debt should have liberated our domestic industry; instead, we risk replacing an offshore bank syndicate with an offshore corporate monopoly.",
-"Protect the Farms Before Promising the Harvest",
-"After Ghana’s game against Croatia at this year’s FIFA World Cup tournament in Philadelphia, I run into an influential Ghanaian business mogul who has deep ties to the political leadership in Accra at the hotel where I stayed. I discussed our cocoa manufacturing plans with him to seek his counsel and investment. His reaction was startlingly frank: he saw no viable future in the sector right now because illegal gold mining (galamsey) is ravaging cocoa farmlands, farmers are selling off their acreage, and distressed processing plant owners were constantly approaching him trying to offload their factories.",
-"His skepticism reflects a reality that macroeconomic speeches conveniently overlook: our agricultural supply base is burning. The IMF, field researchers, and farmer unions all confirm that fertile groves are being swallowed by excavators, poisoned by mercury, and battered by drought. When cocoa farmers endure months of payment arrears—as widely reported earlier this year—the temptation to surrender land to illegal miners becomes irresistible.",
-"No multi-million-dollar processing agreement will succeed if there are no beans to grind. Industrial policy cannot begin and end at the factory gate; it must safeguard the soil, pay farmers promptly at living farmgate prices, and treat the destruction of our cocoa belt as the national security emergency that it is.",
-"A Pragmatic Roadmap for COCOBOD and Government"
-],
-"pTR": [
-"Her Ganalı temel önerme üzerinde hemfikirdir: Kakaomuzu evde işlememiz gerekir. Bir asırdan fazla bir süredir çiftçilerimiz çalıları temizlediler, baklaları beslediler ve uluslararası emtia piyasalarındaki değişkenliği omuzladılar; ancak yabancı ticaret şirketleri ve Avrupalı ​​şekerlemeciler bitmiş çikolatanın gerçek ödüllerini elde edebildiler. Ancak, yerli fabrikalar yarı boş dururken ve yerel girişimciler tuğla duvarlara çarparken, yerel değer katmaya yönelik uzun süredir devam eden ulusal rüya, fasulyeye, proje finansmanına ve devlet himayesine erişim tek bir holdingin elinde yoğunlaşırsa gerçekleşmeyecek.",
-"Hükümetin Aliko Dangote ile önerdiği anlaşma acil ve sıkı bir kamu incelemesi gerektiriyor.",
-"Maliye Bakanı Dr. Cassiel Ato Forson'un 12 Kasım'daki röportajına ilişkin haberin ardından, Dangote Grubu'nun yerel olarak 500.000 metrik ton kakao işlemesine yönelik bir teklifle ilgili tartışmalar sürüyor. Yetkililer nihai bir sözleşmenin imzalanmadığını belirtirken, bu büyüklükteki ticari şartlar gündelik konuşma konuları değil. Kapalı kapı taahhütleri gelecekteki yönetimlerin, vergi ödeyen vatandaşların, zor durumdaki işleyicilerin ve ücretsiz çiftçilerin birlikte yaşamak zorunda kalacağı egemen yükümlülüklere dönüşmeden önce, inceleme tam da şimdi önem taşıyor.",
-"Maliye Bakanlığı bu başlık numarasının aslında ne anlama geldiğini açıklamalı. 500.000 metrik ton, arzu edilen bir işleme kapasitesi mi, kesin bir yıllık çekirdek tahsisi mi, yoksa çok yıllı aşamalı bir hedef mi? Yatırımcı sıfırdan tesisler inşa etmeyi, zor durumdaki yerel öğütücüleri satın almayı veya mevcut değirmenlerle sözleşmeli üretim anlaşmaları yapmayı planlıyor mu? Daha da önemlisi, böyle bir anlaşmaya hangi devlet tedarik garantileri, vergi tatilleri, sübvansiyonlu kamu hizmetleri veya kamu bilanço taahhütleri eşlik edecek?",
-"Bu sorular Meclis'te şeffaf bir şekilde yanıtlanıncaya kadar kırmızı halının serilmesi tehlikeli derecede erken. Gana'nın genel politika hedefi, düzinelerce işletmenin gelişebileceği, kalıcı işler yaratabileceği ve niş tüketici pazarlarına öncülük edebileceği rekabetçi, çeşitlendirilmiş bir endüstriyel ekosistem geliştirmek olmalıdır. Bir mega anlaşma tek başına kutlanamaz; gerçek ekonomik maliyeti, yerinden etme riskiyle karşı karşıya olduğu yerli özel sermayeye göre tartılmalıdır.",
-"Fabrikalar Zaten Var: Kapasite Fazlası Krizi",
-"Kamuoyunun anlatısı genellikle Gana'nın mahsulünü öğütmek için fiziksel altyapıya sahip olmadığını ima ediyor. Bu tamamen yanlıştır. USDA ve Ecorys/Netherlands Enterprise Agency araştırmasından elde edilen tahminler de dahil olmak üzere sektör değerlendirmeleri, Gana'nın yurt içi işleme kapasitesinin 500.000 metrik tonun çok üzerinde olduğunu gösteriyor. Ancak bu tesisler sürekli olarak %40 ila %50 kapasiteyle çalışmaktadır. Tema, Takoradi ve Kumasi'deki Serbest Bölgelerimizde makineler boşta çalışıyor, bunun nedeni mühendislerimizin beceri eksikliği değil, fabrikaların yeterli, uygun fiyatlı ve öngörülebilir ham fasulye tedarikini sağlayamaması.",
-"Taze yabancı sermaye ileri teknolojiyi enjekte edebilir ve yeni pazarlara erişim sağlayabilir. Bununla birlikte, yeni giren bir firmaya kapsamlı tavizler vermeden önce devlet, mevcut sanayi tabanımızın net ve bağımsız bir denetimini yayınlamalıdır: tesislerimizin gerçek kapasite darboğazları nelerdir, neden işletme sermayesi sıkıntısı çekiyorlar ve onları tam kapasiteyle çalıştırmaktan alıkoyan şey nedir?",
-"Gana, bu temel sorunlara değinmeden, yalnızca önceki yatırımları boşa çıkarmak için tasarlanmış bir sisteme yeni sermayeyi davet ediyor.",
-"Matematiği düşünün. Son zamanlarda iklim şokları, hastalıklar ve yasa dışı madencilik nedeniyle ulusal hasadın 600.000 ila 650.000 ton arasına sıkıştığı göz önüne alındığında, 500.000 tonluk tahsis tüm hasadımızın neredeyse %80'ini temsil ediyor. Kapasite, garantili tahsis ile aynı olmasa da, tek bir oyuncuya, azalan mahsulün bu kadar şaşırtıcı bir payına öncelikli erişim hakkı tanıyan herhangi bir anlaşma, diğer herkes için endüstriyel bir kıtlığı tetikleyecektir. Ulusal sanayileşme olarak desteklenen bir girişim, mevcut yerli işleyicilerin yamyamlaştırılmasıyla sonuçlanacaktır.",
-"Yerli Girişimcilerin Karşı Karşıya Olduğu Kurumsal Labirent",
-"Bunu yalnızca dışarıdan bir yorumcu olarak değil, aynı zamanda yerel üretim kapasitesi oluşturmaya çalışırken doğrudan, sinir bozucu deneyimlere dayanarak yazıyorum.",
-"Bir yılı aşkın bir süre, Amerikalı bir çikolata üreticisiyle, üretimlerini doğrudan Gana'ya yaptırmak üzere uluslararası bir ortaklık kurmak için çalıştım. İş mantığı çok sağlamdı: Üretimi doğrudan menşeine getirin, genç Ganalılar arasında teknik tavlama ve paketleme becerileri geliştirin ve bitmiş, perakende satışa hazır çikolatayı yerleşik bir denizaşırı pazara ihraç edin.",
-"Hibe desteğinin eşleştirilmesi konusunda rehberlik almak için Ağaç Bitkileri Geliştirme Kurumuna (TCDA) başvurduğumda, bana kakaonun Gana Kakao Kurulunun (COCOBOD) ayrıcalıklı, kıskançlıkla korunan derebeyliği olmaya devam ettiği söylendi. Şubat 2025'te COCOBOD'a detaylı proje teklifi sundum. Yanıt, bürokratik sapma konusunda bir ustalık sınıfıydı. Yetkililer, ciddi likidite sorunlarının ve finansal stresin yeni işlemcileri destekleme yeteneklerini kısıtladığını açıkladı. Hibe vermenin COCOBOD'un yasal yetki alanı dışında olduğu ve mali otoritelerin özel tarım işletmelerine eşleşen hibeler sağlanmasından hoşlanmadığı söylendi.",
-"Bu konuşmalar, kamu duyuruları ile operasyonel gerçekler arasındaki rahatsız edici kopukluğu yansıtıyor.",
-"Haziran 2023'te Dünya Bankası, özel tarımsal KOBİ'lere ortak yatırım yapmak, yerel işlemeyi güçlendirmek ve ihracat kanallarını açmak için açıkça tasarlanan Gana Ağaç Mahsul Çeşitlendirme Projesi (TCDP) için 200 milyon ABD Doları tutarında bir IDA tesisini onayladı. TCDA, kaju, kauçuk ve hindistancevizi için eşleştirme hibe penceresini uygulamaya koydu ve kapasiteyi artırmak için işleme firmalarını başarılı bir şekilde kısa listeye aldı. Bu arada COCOBOD, 2025'in sonlarında aynı proje kapsamında kooperatiflere ve tarım işletmelerine yönelik 51,35 milyon ABD Doları tutarında bir Proje Hibe Tesisi'nin duyurusunu yaptı.",
-"O halde neden ciddi Ganalı girişimcilere kapıda fonların mevcut olmadığı ve hibe vermenin COCOBOD'un görevi olmadığı söyleniyor? COCOBOD ve Maliye Bakanlığı, kakao işleme hibe penceresinin tam bir mutabakatını yayınlamalı: Neyin onaylandığı, ne kadar ödeme yapıldığı ve fonların sessizce operasyonel açıkları kapatmak için yönlendirilip yönlendirilmediği. Yerli kurucuların açık ve hesap verebilir bir erişim yolu olmadığında, bir kalkınma programı özel girişimi desteklediğini iddia edemez.",
-"Onlarca yıldır COCOBOD, yerel fabrikaları beslemek yerine bütün çekirdekleri ihraç etme uygulamasını, yıllık offshore sendikasyon kredisine işaret ederek rasyonelleştirdi. Ham fasulyenin vadeli sözleşmelerinin uluslararası banka sendikalarına taahhüt edilmesi, merkez bankası için döviz çekmenin temel mekanizmasıydı. Yerel işlemcilere sonradan akla gelen bir düşünce olarak davranıldı.",
-"Hükümetin artık mahsul alımlarını finanse etmek için yerli sedi cinsinden tahvillere yönelmesiyle birlikte, offshore dolar bahanesi artık geçerliliğini yitiriyor. Eğer devlet yurtiçinde yerel para birimi cinsinden borçlanıyorsa, en iyi çekirdeklerimizi yurt dışına gönderme veya offshore ticaret devlerine öncelik verme konusunda sözleşmeden doğan hiçbir yükümlülük yoktur.",
-"Ancak sahada COCOBOD hâlâ ham fasulyeyi yerel fabrikalara ABD doları cinsinden satmakta ısrar ediyor ve yerel bankaların destekleyemeyeceği ağır kredi mektupları talep ediyor. Yabancıların sahip olduğu çokuluslu öğütücüler bu şartları karşılamak için yurtdışındaki ana şirketlerinin bilançolarına güveniyorlar. Halihazırda yerel borçlanma maliyetlerinin ve kamu hizmetleri tarifelerinin cezai yükü altında ezilen Ganalı KOBİ'lerin kendi ulusal ürünlerini satın almaları engelleniyor. Dış sendikasyon borçlarından çıkmak yerli sanayimizi özgürleştirmeliydi; bunun yerine, offshore banka sendikasını offshore kurumsal tekel ile değiştirme riskiyle karşı karşıyayız.",
-"Hasat Sözü Vermeden Önce Çiftlikleri Koruyun",
-"Bu yıl Philadelphia'da düzenlenen FIFA Dünya Kupası turnuvasında Gana'nın Hırvatistan'a karşı oynadığı maçın ardından, kaldığım otelde Accra'daki siyasi liderlikle derin bağları olan Ganalı, etkili bir iş adamıyla karşılaştım. Onun tavsiyesini ve yatırımını almak için kakao üretim planlarımızı onunla tartıştım. Tepkisi şaşırtıcı derecede açık sözlüydü: Şu anda sektörde yaşanabilir bir gelecek görmüyordu çünkü yasadışı altın madenciliği (galamsey) kakao tarım alanlarını tahrip ediyor, çiftçiler arazilerini satıyor ve sıkıntılı işleme tesisi sahipleri fabrikalarını boşaltmak için sürekli ona yaklaşıyordu.",
-"Onun şüpheciliği, makroekonomik konuşmaların kolaylıkla gözden kaçırdığı bir gerçeği yansıtıyor: Tarımsal tedarik tabanımız yanıyor. IMF, saha araştırmacıları ve çiftçi birlikleri, verimli koruların kazıcılar tarafından yutulduğunu, cıvadan zehirlendiğini ve kuraklıktan zarar gördüğünü doğruluyor. Kakao çiftçileri, bu yılın başlarında geniş çapta bildirildiği gibi, aylarca süren ödeme gecikmelerine katlandıklarında, topraklarını yasadışı madencilere teslim etme isteği karşı konulmaz hale geliyor.",
-"Öğütülecek fasulye yoksa hiçbir multimilyon dolarlık işleme anlaşması başarılı olamaz. Sanayi politikası fabrika kapısında başlayıp bitemez; toprağı korumalı, çiftçilere yaşanabilir çiftlik fiyatları üzerinden derhal ödeme yapmalı ve kakao kuşağımızın yok edilmesini ulusal güvenlik acil durumu olarak ele almalıdır.",
-"COCOBOD ve Hükümet İçin Pragmatik Bir Yol Haritası"
-]
-},
 "https://www.myjoyonline.com/govt-must-apologise-to-cocoa-farmers-over-alleged-expired-fertiliser-distribution-minority/": {
 "p": [
 "The Minority in Parliament has demanded an immediate and unqualified public apology from the government and the Ghana Cocoa Board (COCOBOD) to cocoa farmers over allegations that expired and untested fertilisers were distributed to them.",
@@ -2184,6 +2202,46 @@
 "Kurul, o zamandan beri kanıt toplamak ve tedarikçiyi tutarsızlıklar konusunda ikna etmek için Orta Bölgedeki çift etiketli şişelerin geri çekilmesini emretti.",
 "Tartışma, özellikle Gana'nın kakao endüstrisinin üretim, çiftçi refahı ve tarımsal kaynakların verimli dağıtımı konusunda daha geniş endişelerle karşı karşıya olduğu bir dönemde, kakao sektörü girdilerinin yönetiminde hesap verebilirlik konusundaki tartışmayı yeniledi.",
 "Bay Poku'ya göre mevcut yönetim, kendi gözetimi altında meydana gelen kararların ve gelişmelerin sorumluluğunu kabul etmelidir."
+]
+},
+"https://www.myjoyonline.com/new-apl-policy-paper-saving-ghanas-cocoa-warns-of-crisis-calls-for-urgent-rescue/": {
+"p": [
+"A new policy paper by policy think tank Africa Policy Lens (APL), titled “Saving Ghana’s Cocoa,” says Ghana’s cocoa sector - once the backbone of the economy - is in crisis, despite a recovery in output in the 2025/26 season.",
+"The paper notes that production rose to 771,000 tonnes in 2025/26, up from 432,000 tonnes two seasons earlier. But it warns that the recovery is fragile and built on shaky finances, disease, and a broken price system.",
+"The paper made six findings it said are severely affecting the cocoa industry, which must be urgently addressed to avoid a crisis. Below is gow they put it:",
+"Output is volatile: Ghana averaged 861,000 tonnes in the 2010s, but only 629,000",
+"tonnes on average in the last five seasons, after the 1.05 million-tonne record in 2020/21.",
+"×Disease is outrunning the response:* About 590,000 hectares of cocoa land are infected with swollen shoot disease, while only about 40,000 hectares have been rehabilitated and handed back to farmers.",
+"Price shock hit farmers: The farm gate price was set at GH¢51,660, raised to GH¢58,000, then cut by 28.6% to GH¢41,392 in February 2026 after world prices fell from around US$7,800 to below US$4,000.",
+"*COCOBOD remains in debt:o COCOBOD’s debt stood at GH¢30.6 billion as of August 2026. A new domestic financing arrangement raised only GH¢3.39 billion in its first issue, against GH¢27.6 billion needed to pay farmers for a 650,000-tonne crop.",
+"Cocoa losing ground to gold: Gold accounted for 69.9% of exports from January to September 2026, while cocoa accounted for only 10.5% - yet cocoa remains the biggest earner that reaches rural households directly.",
+"The paper proposes five urgent priorities:",
+"- Secure season financing and clear arrears to farmers and Licensed Buying Companies.",
+"- Introduce a published price rule and a stabilization fund to protect farmers from sudden price cuts.",
+"- Multiply farm rehabilitation with income support for affected farmers.",
+"- Enforce the ban on mining in cocoa land and give farmers secure tenure.",
+"- Sequence the 50% local processing target to what factories can actually finance and sell.l",
+"The paper also notes the passage of the Ghana Cocoa Board Act in August 2026, which guarantees farmers 70% of the export price and requires 50% local processing but says farmers’ groups and the Minority argue the reforms were rushed.",
+"“Cocoa cannot replace gold, but it is the crop that feeds millions of rural families. Saving it is not optional - it is urgent,” the paper concludes."
+],
+"pTR": [
+"Politika düşünce kuruluşu Africa Policy Lens (APL) tarafından hazırlanan \"Gana'nın Kakaosunu Kurtarmak\" başlıklı yeni politika belgesinde, bir zamanlar ekonominin omurgası olan Gana'nın kakao sektörünün, 2025/26 sezonunda üretimdeki toparlanmaya rağmen krizde olduğu belirtiliyor.",
+"Rapor, üretimin iki sezon önceki 432.000 tondan 2025/26'da 771.000 tona yükseldiğini belirtiyor. Ancak toparlanmanın kırılgan olduğu ve zayıf mali durum, hastalık ve bozuk fiyat sistemi üzerine inşa edildiği konusunda uyarıda bulunuyor.",
+"Gazete, kakao endüstrisini ciddi şekilde etkilediğini ve bir krizi önlemek için acilen ele alınması gereken altı bulguya yer verdi. Aşağıda şunu söylüyorlar:",
+"Üretim değişkendir: Gana 2010'larda ortalama 861.000 ton iken yalnızca 629.000 tondur.",
+"2020/21'deki 1,05 milyon tonluk rekorun ardından son beş sezonda ortalama ton.",
+"×Hastalık, müdahaleyi geride bırakıyor:* Yaklaşık 590.000 hektarlık kakao arazisi, şişmiş sürgün hastalığıyla enfekte olurken, yalnızca yaklaşık 40.000 hektarlık alan rehabilite edildi ve çiftçilere geri verildi.",
+"Fiyat şoku çiftçileri vurdu: Çiftlik kapısı fiyatı 51.660 GH¢ olarak belirlendi, 58.000 GH¢'ye yükseltildi, ardından dünya fiyatlarının 7.800 ABD dolarından 4.000 ABD dolarının altına düşmesinin ardından Şubat 2026'da %28,6 düşerek 41.392 GH¢'ye düştü.",
+"*COCOBOD borçlu kalmaya devam ediyor:o COCOBOD'un borcu Ağustos 2026 itibarıyla 30,6 milyar GH¢ seviyesinde bulunuyordu. Yeni bir yurt içi finansman düzenlemesi, çiftçilere 650.000 tonluk mahsul için ödeme yapılması gereken 27,6 milyar GH¢'ye karşılık, ilk ihracında yalnızca 3,39 milyar GH¢ topladı.",
+"Kakao altın karşısında geriliyor: Ocak-Eylül 2026 döneminde altın ihracatın %69,9'unu oluştururken, kakao yalnızca %10,5'ini oluşturdu; ancak kakao, kırsal hanelere doğrudan ulaşan en büyük gelir kaynağı olmaya devam ediyor.",
+"Makale beş acil öncelik önermektedir:",
+"- Sezon finansmanını güvence altına alın ve çiftçilere ve Lisanslı Satın Alma Şirketlerine borçları silin.",
+"- Çiftçileri ani fiyat kesintilerinden korumak için yayınlanmış bir fiyat kuralı ve bir istikrar fonu uygulamaya konulmalıdır.",
+"- Etkilenen çiftçiler için çiftlik rehabilitasyonunu gelir desteğiyle çoğaltın.",
+"- Kakao topraklarında madencilik yasağının uygulanması ve çiftçilere güvenli kullanım hakkı verilmesi.",
+"- %50 yerel işleme hedefini, fabrikaların gerçekte neleri finanse edip satabileceğine göre sıralayın.l",
+"Makale ayrıca, çiftçilere ihracat fiyatının yüzde 70'ini garanti eden ve yüzde 50'sinin yerel işlenmesini gerektiren Gana Kakao Kurulu Yasası'nın Ağustos 2026'da kabul edildiğine dikkat çekiyor, ancak çiftçi grupları ve Azınlığın reformların aceleye getirildiğini iddia ettiğini belirtiyor.",
+"Makale şu sonuca varıyor: \"Kakao altının yerini alamaz, ancak milyonlarca kırsal aileyi besleyen üründür. Tasarruf etmek isteğe bağlı değil, acildir.\""
 ]
 },
 "https://www.myjoyonline.com/parliaments-select-committee-on-agriculture-and-cocoa-affairs-holds-engagement-on-sustainable-fisheries/": {
@@ -2342,6 +2400,56 @@
 "\"Bütçeyi sunma sürecindeydik ve kasım ayında düzeltemedik; ham petrol fiyatları 45 dolara düştü\" diye hatırladı.",
 "Sayın Terkper, ekonomik koşullar değişmiş olsa da hükümetlerin iç ve dış şoklara karşı savunmasız kaldığını belirtti.",
 "Onun müdahalesi, hükümetin rekabet halindeki harcama taleplerini, devralınan mali yükümlülükleri ve mali disiplini koruma ihtiyacını dengelemek gibi zor bir görevle karşı karşıya olduğu bir dönemde geldi."
+]
+},
+"https://www.myjoyonline.com/wacli-fosters-sustainable-cocoa-production-offers-viable-livelihood-alternative-to-galamsey-in-wassa-amenfi/": {
+"p": [
+"The multi-year sustainability project is underway in the Wassa Amenfi West District of the Western Region seeking to provide a viable alternative to illegal mining, popularly known as galamsey, through sustainable cocoa production.",
+"The Wassa Amenfi Cocoa Landscape Initiative (WACLI), which is expected to be extended to other districts, aims at tackling deforestation, declining cocoa yields, illegal mining (galamsey) and farmer poverty.",
+"Initiated by Preferred by Nature, Solidaridad West Africa, Rikolto Ghana, and the International Institute of Tropical Agriculture, with support from Danida Green Business Partnerships (DGBP) under the Ministry of Foreign Affairs of Denmark and the Ferrero Group, the initiative is connecting farmers, local authorities and supply-chain actors to promote responsible cocoa sourcing.",
+"Speaking at a high-level stakeholder engagement on the project at Asankragua, the Deputy Head of Mission at the Danish Embassy in Ghana, Stine Svejborg, emphasised the importance of cocoa to Ghana and the global economy.",
+"She noted that cocoa remains a key pillar of Ghana's economy and livelihoods, supporting millions of farmers and contributing significantly to national exports, while also playing a vital role in global supply chains.",
+"She, however, stressed that the sector continue to face mounting threats, including deforestation, declining yields, illegal mining and climate change, which require coordinated and decisive policy responses.",
+"\"The cocoa sector is a strategically important sector for Ghana as a whole and, by extension, for the global [economy]. Field visits like this are very important because they move us from strategies and programmes on paper into action. They allow us to see what development cooperation can do in practice for farmers, their families, their communities and, in this case, also for the environment,\" Ms Svejborg said.",
+"According to her, under the Wassa Amenfi Cocoa Landscape Initiative, farmers will earn a decent living from cocoa production while also protecting the environment from illegal mining.",
+"\"So, we would like, through this project, to also engage and show that cocoa farming can actually be a viable way. It can be a livelihood for the farmers, their families and their communities. And I think this is exactly what this project does, bringing together those different agendas and hopefully providing an alternative to galamsey, not just as a job, but also as something that preserves the environment rather than destroying it,\" she added.",
+"On the threat climate change poses to farming, Ms Svejborg noted that the phenomenon is a global reality which required innovative methods to mitigate its impact.",
+"She explained that environmental sustainability and economic sustainability must go hand in hand, adding that production must become more resilient to climate change, protect forests and biodiversity, and reduce pressure on natural resources.",
+"The Deputy Head of Mission at the Danish Embassy is therefore urging stakeholders to embrace green transition, highlighting that it should be seen as an economic opportunity and not an obstacle.",
+"\"It is very important to say that we have to get on board with the green transition. We need to make sure that we see the green transition, for example within the cocoa sector, as an economic opportunity and not an obstacle,\" she said.",
+"Ferrero Group, a partner on the project and one of the world's leading chocolate manufacturers, sources cocoa from over 200,000 farmers, mainly smallholders, globally with a significant number of those farmers in Ghana, particularly in the Western Region.",
+"A Senior Sustainability Strategist at the Ferrero Group, Anders Saxbol, acknowledged that Ghana's cocoa sector faces major challenges, with farmers, especially in Wassa Amenfi, grappling with environmental change.",
+"He noted that farmers continue to work under the impacts of illegal mining, which destroys cocoa farms, climate change, ageing plantations and swollen shoot disease.",
+"He explained that the Wassa Amenfi Cocoa Landscape Initiative was designed to go beyond short-term interventions and address the root causes of cocoa production challenges in the area.",
+"Municipal Chief Executive of Wassa Amenfi West, Priscilla Yorke, said the Assembly was honoured by the engagement, describing it as a clear demonstration of the partners' commitment to the development of the people and the protection of the environment.",
+"Mrs Yorke therefore expressed gratitude to the Government of Denmark, through Danida and Preferred by Nature, for supporting the Wassa Amenfi Cocoa Landscape Initiative (WACLI) to help address the challenges confronting the sector and boost cocoa production in the Municipality.",
+"She disclosed that the Municipal Assembly has included the WACLI stakeholder platform in its 2026-2030 Medium-Term Development Plan to ensure that the benefits of the project are sustained.",
+"The engagement brought together traditional authorities, state and municipal officials, NGOs, private sector players, local communities and the media.",
+"The traditional authorities also pledged their support for the initiative, assuring the Danish Embassy, Ferrero Group and other development partners of their commitment to ensuring the successful implementation of the Wassa Amenfi Cocoa Landscape Initiative in the Municipality."
+],
+"pTR": [
+"Sürdürülebilir kakao üretimi yoluyla, halk arasında Galamsey olarak bilinen yasadışı madenciliğe uygulanabilir bir alternatif sağlamayı amaçlayan Batı Bölgesinin Wassa Amenfi Batı Bölgesi'nde çok yıllı sürdürülebilirlik projesi devam ediyor.",
+"Diğer bölgelere de yayılması beklenen Wassa Amenfi Kakao Peyzaj Girişimi (WACLI), ormansızlaşma, azalan kakao verimi, yasadışı madencilik (galamsey) ve çiftçi yoksulluğuyla mücadele etmeyi amaçlıyor.",
+"Preferred by Nature, Solidaridad Batı Afrika, Rikolto Gana ve Uluslararası Tropikal Tarım Enstitüsü tarafından, Danimarka Dışişleri Bakanlığı ve Ferrero Grubu bünyesindeki Danida Green Business Partnerships'in (DGBP) desteğiyle başlatılan girişim, sorumlu kakao tedarikini teşvik etmek için çiftçileri, yerel yetkilileri ve tedarik zinciri aktörlerini birbirine bağlıyor.",
+"Asankragua'daki projeyle ilgili üst düzey paydaş katılımında konuşan Gana'daki Danimarka Büyükelçiliği Misyon Başkan Yardımcısı Stine Svejborg, kakaonun Gana ve küresel ekonomi için önemini vurguladı.",
+"Kendisi, kakaonun Gana ekonomisinin ve geçim kaynaklarının temel direği olmaya devam ettiğini, milyonlarca çiftçiyi desteklediğini ve ulusal ihracata önemli ölçüde katkıda bulunduğunu, aynı zamanda küresel tedarik zincirlerinde hayati bir rol oynadığını belirtti.",
+"Ancak kendisi, sektörün ormansızlaşma, azalan verim, yasa dışı madencilik ve iklim değişikliği gibi koordineli ve kararlı politika tepkileri gerektiren artan tehditlerle karşı karşıya kalmaya devam ettiğini vurguladı.",
+"Bayan Svejborg, \"Kakao sektörü bir bütün olarak Gana ve buna bağlı olarak küresel ekonomi için stratejik açıdan önemli bir sektördür. Bunun gibi saha ziyaretleri çok önemlidir çünkü bizi kâğıt üzerindeki strateji ve programlardan eyleme geçirir. Kalkınma işbirliğinin çiftçiler, aileleri, toplulukları ve bu durumda çevre için pratikte neler yapabileceğini görmemize olanak tanır.\" dedi.",
+"Ona göre, Wassa Amenfi Kakao Peyzaj Girişimi kapsamında çiftçiler kakao üretiminden makul bir yaşam elde edecek ve aynı zamanda çevreyi yasadışı madencilikten koruyacak.",
+"\"Dolayısıyla, bu proje aracılığıyla, kakao çiftçiliğinin gerçekten uygulanabilir bir yol olabileceğini de göstermek istiyoruz. Çiftçiler, aileleri ve toplulukları için bir geçim kaynağı olabilir. Bence bu projenin yaptığı da tam olarak bu, bu farklı gündemleri bir araya getiriyor ve galamsey'e sadece bir iş olarak değil, aynı zamanda onu yok etmek yerine çevreyi koruyan bir şey olarak bir alternatif sunmayı umuyorum\" diye ekledi.",
+"İklim değişikliğinin tarım için oluşturduğu tehdit konusunda Bayan Svejborg, bu olgunun küresel bir gerçeklik olduğunu ve etkisini azaltmak için yenilikçi yöntemler gerektirdiğini belirtti.",
+"Çevresel sürdürülebilirlik ile ekonomik sürdürülebilirliğin el ele gitmesi gerektiğini belirterek, üretimin iklim değişikliğine karşı daha dayanıklı hale getirilmesi, ormanların ve biyolojik çeşitliliğin korunması ve doğal kaynaklar üzerindeki baskının azaltılması gerektiğini sözlerine ekledi.",
+"Danimarka Büyükelçiliği Misyon Başkan Yardımcısı bu nedenle paydaşları yeşil geçişi benimsemeye çağırıyor ve bunun bir engel değil ekonomik bir fırsat olarak görülmesi gerektiğinin altını çiziyor.",
+"\"Yeşil geçişe katılmamız gerektiğini söylemek çok önemli. Yeşil geçişi, örneğin kakao sektöründe, bir engel olarak değil, ekonomik bir fırsat olarak gördüğümüzden emin olmalıyız\" dedi.",
+"Projenin ortağı ve dünyanın önde gelen çikolata üreticilerinden biri olan Ferrero Group, dünya çapında çoğunlukla küçük çiftçiler olmak üzere 200.000'den fazla çiftçiden kakao tedarik ediyor ve bu çiftçilerin önemli bir kısmı Gana'da, özellikle Batı Bölgesi'nde bulunuyor.",
+"Ferrero Grubu Kıdemli Sürdürülebilirlik Stratejisti Anders Saxbol, Gana'nın kakao sektörünün büyük zorluklarla karşı karşıya olduğunu, özellikle Wassa Amenfi'deki çiftçilerin çevresel değişimle boğuştuğunu kabul etti.",
+"Çiftçilerin, kakao çiftliklerini yok eden yasa dışı madencilik, iklim değişikliği, yaşlanan tarlalar ve şişmiş sürgün hastalıklarının etkileri altında çalışmaya devam ettiğini belirtti.",
+"Wassa Amenfi Kakao Peyzaj Girişiminin kısa vadeli müdahalelerin ötesine geçmek ve bölgedeki kakao üretimi zorluklarının temel nedenlerini ele almak üzere tasarlandığını açıkladı.",
+"Wassa Amenfi West Belediye İcra Kurulu Başkanı Priscilla Yorke, Meclisin bu nişandan onur duyduğunu belirterek, bunu ortakların halkın kalkınmasına ve çevrenin korunmasına olan bağlılıklarının açık bir göstergesi olarak tanımladı.",
+"Bu nedenle Bayan Yorke, Danida ve Preferred by Nature aracılığıyla, sektörün karşı karşıya olduğu zorlukların üstesinden gelmeye ve Belediyedeki kakao üretimini artırmaya yardımcı olmak amacıyla Wassa Amenfi Kakao Peyzaj Girişimi'ni (WACLI) desteklediği için Danimarka Hükümetine şükranlarını sundu.",
+"Projenin faydalarının sürdürülmesini sağlamak amacıyla Belediye Meclisinin 2026-2030 Orta Vadeli Kalkınma Planına WACLI paydaş platformunu dahil ettiğini açıkladı.",
+"Katılım geleneksel otoriteleri, devlet ve belediye yetkililerini, STK'ları, özel sektör oyuncularını, yerel toplulukları ve medyayı bir araya getirdi.",
+"Geleneksel yetkililer ayrıca girişime destek sözü vererek Danimarka Büyükelçiliği, Ferrero Grubu ve diğer kalkınma ortaklarına Wassa Amenfi Kakao Peyzaj Girişiminin Belediyede başarılı bir şekilde uygulanmasını sağlama konusundaki kararlılıklarına dair güvence verdi."
 ]
 }
 }
