@@ -1,10 +1,75 @@
 {
- "uretim": "2026-12-04T08:24:09.591862+00:00",
+ "uretim": "2026-12-04T17:25:23.339534+00:00",
  "kaynakSayisi": 27,
- "calisanKaynak": 18,
- "haberSayisi": 99,
+ "calisanKaynak": 17,
+ "haberSayisi": 97,
  "cevirili": true,
  "haberler": [
+  {
+   "baslik": "Ivory Coast Cocoa Crop Concerns Boost Cocoa Prices",
+   "link": "https://www.barchart.com/story/news/9144149/ivory-coast-cocoa-crop-concerns-boost-cocoa-prices",
+   "tarih": "2026-12-04T17:05:23+00:00",
+   "ozet": "March ICE NY cocoa (CCH27 ) is up +93 (+1.73%) today, and March ICE London cocoa #7 (CAH27 ) is up +83 (+1.91%). Cocoa prices are climbing today, with London cocoa posting a 5-week high. Ivory Coast crop concerns and below-average cocoa shipments are underpinn",
+   "kaynak": "Barchart · Softs",
+   "grup": "Barchart · Softs",
+   "alan": "barchart.com",
+   "w": 1.0,
+   "kaynakUyari": "",
+   "baslikTR": "Fildişi Sahili Kakao Mahsul Kaygıları Kakao Fiyatlarını Artırıyor",
+   "okunur": false
+  },
+  {
+   "baslik": "Sélection d’un·e illustrateur·trice ou d’un studio spécialisé en illustration pédagogique",
+   "link": "https://www.cocoainitiative.org/about-us/careers-ici/consultancies/selection-dune-illustrateurtrice-ou-dun-studio-specialise-en",
+   "tarih": "2026-12-04T14:48:04+00:00",
+   "ozet": "",
+   "kaynak": "Intl Cocoa Initiative",
+   "grup": "Intl Cocoa Initiative",
+   "alan": "cocoainitiative.org",
+   "w": 0.9,
+   "kaynakUyari": "",
+   "baslikTR": "Eğitici illüstrasyon konusunda uzmanlaşmış bir illüstratör veya stüdyo seçimi",
+   "okunur": true
+  },
+  {
+   "baslik": "Illustration services for awareness-raising and training materials",
+   "link": "https://www.cocoainitiative.org/about-us/careers-ici/consultancies/illustration-services-awareness-raising-and-training-materials",
+   "tarih": "2026-12-04T14:39:39+00:00",
+   "ozet": "",
+   "kaynak": "Intl Cocoa Initiative",
+   "grup": "Intl Cocoa Initiative",
+   "alan": "cocoainitiative.org",
+   "w": 0.9,
+   "kaynakUyari": "",
+   "baslikTR": "Bilinçlendirme ve eğitim materyalleri için illüstrasyon hizmetleri",
+   "okunur": true
+  },
+  {
+   "baslik": "This Season, Chocolate Brown Comes By The Cup",
+   "link": "https://cocoaradar.com/this-season-chocolate-brown-comes-by-the-cup-2/",
+   "tarih": "2026-12-04T13:07:00+00:00",
+   "ozet": "EXCLUSIVE: It’s not just leaves turning brown this winter. Fashion has acquired a taste for cacao and ganache colours, leaving the door open this Christmas for some of the UK’s premium hot chocolate makers to give consumers more ways to drink the colours they ",
+   "kaynak": "CocoaRadar",
+   "grup": "CocoaRadar",
+   "alan": "cocoaradar.com",
+   "w": 1.2,
+   "kaynakUyari": "CocoaRadar — ConfectioneryNews eski editoru Anthony Myers tarafindan kuruldu. Haberlerin bir kismi ucretsiz, \"Pro Intelligence Brief\" gibi derin analizler ucretli abonelik gerektirir.",
+   "baslikTR": "Bu Sezon Kupaya Çikolatalı Kahve Geliyor",
+   "okunur": true
+  },
+  {
+   "baslik": "Côte d’Ivoire-AIP/San Pedro : l’ABEP-CI réclame 15 milliards de FCFA pour du cacao non déchargé au terme de la campagne 2025-2026",
+   "link": "https://www.aip.ci/cote-divoire-aip-san-pedro-labep-ci-reclame-15-milliards-de-fcfa-pour-du-cacao-non-decharge-au-terme-de-la-campagne-2025-2026/?utm_source=rss&utm_medium=rss&utm_campaign=cote-divoire-aip-san-pedro-labep-ci-reclame-15-milliards-de-fcfa-pour-du-cacao-non-decharge-au-terme-de-la-campagne-2025-2026",
+   "tarih": "2026-12-04T10:29:51+00:00",
+   "ozet": "",
+   "kaynak": "AIP · CI resmî ajans",
+   "grup": "AIP · CI resmî ajans",
+   "alan": "aip.ci",
+   "w": 1.0,
+   "kaynakUyari": "",
+   "baslikTR": "Fildişi Sahili-AIP/San Pedro: ABEP-CI, 2025-2026 kampanyasının sonunda boşaltılmayan kakao için 15 milyar FCFA talep ediyor",
+   "okunur": true
+  },
   {
    "baslik": "Pakistan Opens Its 416,000-Tonne Sugar Export Quota as London Whites Lead the Rebound (3 December 2026)",
    "link": "https://www.cocoaintel.com/pakistan-opens-its-416-000-tonne-sugar-export-quota-as-london-whites-lead-the-rebound-3-december-2026/",
@@ -930,13 +995,13 @@
   },
   {
    "baslik": "Beyond compliance: Turning cocoa traceability into a global competitive advantage for Ghana",
-   "link": "https://www.myjoyonline.com/beyond-compliance-turning-cocoa-traceability-into-a-global-competitive-advantage-for-ghana/",
-   "tarih": "2026-11-24T12:26:55+00:00",
-   "ozet": "For decades, Ghana's cocoa has enjoyed international recognition for its quality, consistency and reliability. These attributes have sustained our commercial relationships and earned Ghanaian cocoa a respected place in the world's chocolate and confectionery i",
-   "kaynak": "MyJoyOnline · GH",
-   "grup": "MyJoyOnline · GH",
-   "alan": "myjoyonline.com",
-   "w": 0.9,
+   "link": "https://3news.com/opinion/beyond-compliance-turning-cocoa-traceability-global",
+   "tarih": "2026-11-24T12:27:20+00:00",
+   "ozet": "CMC says cocoa traceability is more than EUDR compliance: verified origin data can build buyer confidence and give Ghana a competitive edge in global markets.",
+   "kaynak": "3News · GH",
+   "grup": "3News · GH",
+   "alan": "3news.com",
+   "w": 0.8,
    "kaynakUyari": "",
    "baslikTR": "Uyumluluğun ötesinde: Kakao izlenebilirliğini Gana için küresel bir rekabet avantajına dönüştürmek",
    "okunur": true
@@ -1020,32 +1085,6 @@
    "okunur": true
   },
   {
-   "baslik": "Supporting young people in cocoa-growing communities to learn a trade",
-   "link": "https://www.cocoainitiative.org/news/latest-videos/supporting-young-people-cocoa-growing-communities-learn-trade",
-   "tarih": "2026-11-23T14:16:40+00:00",
-   "ozet": "",
-   "kaynak": "Intl Cocoa Initiative",
-   "grup": "Intl Cocoa Initiative",
-   "alan": "cocoainitiative.org",
-   "w": 0.9,
-   "kaynakUyari": "",
-   "baslikTR": "Kakao yetiştiren topluluklardaki gençlerin bir ticaret öğrenmesini destekliyoruz",
-   "okunur": true
-  },
-  {
-   "baslik": "How working together helps tackle child labour - the Landscape and Referral project in Ghana",
-   "link": "https://www.cocoainitiative.org/news/latest-videos/how-working-together-helps-tackle-child-labour-landscape-and-referral-project-0",
-   "tarih": "2026-11-23T14:15:21+00:00",
-   "ozet": "",
-   "kaynak": "Intl Cocoa Initiative",
-   "grup": "Intl Cocoa Initiative",
-   "alan": "cocoainitiative.org",
-   "w": 0.9,
-   "kaynakUyari": "",
-   "baslikTR": "Birlikte çalışmak çocuk işçiliğiyle mücadeleye nasıl yardımcı olur - Gana'daki Manzara ve Yönlendirme projesi",
-   "okunur": true
-  },
-  {
    "baslik": "Chocolate’s Future: Who Pays to Keep Cocoa Growing?",
    "link": "https://cocoaradar.com/chocolates-future-who-pays-to-keep-cocoa-growing/",
    "tarih": "2026-11-20T13:33:00+00:00",
@@ -1121,19 +1160,6 @@
    "w": 0.8,
    "kaynakUyari": "",
    "baslikTR": "Gana hükümeti ham kakao ihracatını 2030 yılına kadar yasaklamayı teklif ediyor",
-   "okunur": true
-  },
-  {
-   "baslik": "UK Opens Cocoa Deforestation Consultation as Farmers Warn Over Costs",
-   "link": "https://cocoaradar.com/uk-opens-cocoa-deforestation-consultation-as-farmers-warn-over-costs/",
-   "tarih": "2026-11-16T15:29:00+00:00",
-   "ozet": "The proposed rules would require businesses in Great Britain to trace cocoa and certain chocolate products to their origins. Fairtrade and producer groups say buyers should share compliance costs",
-   "kaynak": "CocoaRadar",
-   "grup": "CocoaRadar",
-   "alan": "cocoaradar.com",
-   "w": 1.2,
-   "kaynakUyari": "CocoaRadar — ConfectioneryNews eski editoru Anthony Myers tarafindan kuruldu. Haberlerin bir kismi ucretsiz, \"Pro Intelligence Brief\" gibi derin analizler ucretli abonelik gerektirir.",
-   "baslikTR": "Çiftçiler Maliyetler Konusunda Uyarırken Birleşik Krallık Kakao Ormansızlaştırma Danışma Toplantısını Başlattı",
    "okunur": true
   },
   {
@@ -1228,58 +1254,6 @@
    "okunur": true
   },
   {
-   "baslik": "140 avec Alex ASSANVO, Secrétaire Exécutif de l’Initiative Cacao Côte d’Ivoire",
-   "link": "https://www.cighci.org/140-avec-alex-assanvo-secretaire-executif-de-linitiative-cacao-cote-divoire-ghana-10-07-25/",
-   "tarih": "2026-10-05T16:51:25+00:00",
-   "ozet": "",
-   "kaynak": "CIGHCI · Fildişi-Gana",
-   "grup": "CIGHCI · Fildişi-Gana",
-   "alan": "cighci.org",
-   "w": 1.3,
-   "kaynakUyari": "",
-   "baslikTR": "140 Fildişi Sahili Kakao Girişimi Genel Sekreteri Alex ASSANVO ile",
-   "okunur": true
-  },
-  {
-   "baslik": "REPORTAGE de la RTI du 16/06/26 – L’INITIATIVE UN MODELE DE COOPERATION AU SERVICE DES PRODUCTEURS",
-   "link": "https://www.cighci.org/reportage-de-la-rti-du-16-06-26-linitiative-un-modele-de-cooperation-au-service-des-producteurs/",
-   "tarih": "2026-10-05T16:40:34+00:00",
-   "ozet": "",
-   "kaynak": "CIGHCI · Fildişi-Gana",
-   "grup": "CIGHCI · Fildişi-Gana",
-   "alan": "cighci.org",
-   "w": 1.3,
-   "kaynakUyari": "",
-   "baslikTR": "16.06.26 tarihli RTI RAPORU – ÜRETİCİLERİN HİZMETİNDE BİR İŞBİRLİĞİ MODELİ GİRİŞİMİ",
-   "okunur": true
-  },
-  {
-   "baslik": "ED(MEM) 1325",
-   "link": "https://www.icco.org/edmem-1325-entry-into-force-ica-2026/",
-   "tarih": "2026-10-05T11:59:27+00:00",
-   "ozet": "",
-   "kaynak": "ICCO",
-   "grup": "ICCO",
-   "alan": "icco.org",
-   "w": 1.3,
-   "kaynakUyari": "ICCO — haber sayfasi acik, ancak istatistik yayinlari (Quarterly Bulletin, aylik piyasa raporu) ucretli ICCO e-Shop uyeligi gerektirir.",
-   "baslikTR": "ED(MEM) 1325",
-   "okunur": true
-  },
-  {
-   "baslik": "New appointments to ICCO’s Council and Subsidiary Bodies",
-   "link": "https://www.icco.org/new-appointments-to-iccos-council-and-subsidiary-bodies/",
-   "tarih": "2026-10-05T11:46:41+00:00",
-   "ozet": "Abidjan, 01 October 2026 – The International Cocoa Organization is pleased to announce the renewal of the Chairs of its Council and Subsidiary Bodies, effective 1 October 2026. The appointments were made during the 114th session of the International Cocoa Coun",
-   "kaynak": "ICCO",
-   "grup": "ICCO",
-   "alan": "icco.org",
-   "w": 1.3,
-   "kaynakUyari": "ICCO — haber sayfasi acik, ancak istatistik yayinlari (Quarterly Bulletin, aylik piyasa raporu) ucretli ICCO e-Shop uyeligi gerektirir.",
-   "baslikTR": "ICCO Konseyi ve Yardımcı Organlarına yeni atamalar",
-   "okunur": true
-  },
-  {
    "baslik": "El mercado del cacao después de la tormenta: Lecciones de la más grande crisis global.",
    "link": "https://anecacao.com/el-mercado-del-cacao-despues-de-la-tormenta-lecciones-de-la-mas-grande-crisis-global/",
    "tarih": "2026-09-01T19:41:25+00:00",
@@ -1296,26 +1270,26 @@
  "rapor": [
   [
    "ICCO",
-   "9 haber",
-   1037,
+   "7 haber",
+   713,
    "https://www.icco.org/wp-json/wp/v2/posts?per_page=20&orderby=date&order=desc&_fields=title,link,date,excerpt",
    "dogrudan",
    null,
-   11
+   13
   ],
   [
    "CIGHCI · Fildişi-Gana",
-   "2 haber",
-   1499,
-   "https://www.cighci.org/wp-json/wp/v2/posts?per_page=20&orderby=date&order=desc&_fields=title,link,date,excerpt",
-   "dogrudan",
+   "10 kayit var ama hepsi 60 gunden eski",
+   7322,
+   "",
+   "",
    null,
-   18
+   0
   ],
   [
    "ECA · Avrupa öğütme",
    "2 haber",
-   2863,
+   2195,
    "https://www.eurococoa.com/?s=cocoa&feed=rss2",
    "dogrudan",
    null,
@@ -1324,7 +1298,7 @@
   [
    "CAOBISCO · AB sanayi",
    "konuya uyan haber yok (20 kayit tarandi)",
-   59902,
+   58047,
    "",
    "",
    null,
@@ -1333,7 +1307,7 @@
   [
    "CocoaRadar",
    "15 haber",
-   359,
+   149,
    "https://cocoaradar.com/archive/rss/",
    "dogrudan",
    null,
@@ -1342,7 +1316,7 @@
   [
    "World Cocoa Foundation",
    "1 haber",
-   618,
+   509,
    "https://worldcocoafoundation.org/news-and-resources/resources-feed.xml",
    "onbellek",
    null,
@@ -1351,7 +1325,7 @@
   [
    "The Cocoa Post",
    "25 kayit var ama hepsi 60 gunden eski",
-   11591,
+   9114,
    "",
    "",
    null,
@@ -1360,7 +1334,7 @@
   [
    "CocoaIntel",
    "15 haber",
-   591,
+   164,
    "https://www.cocoaintel.com/feed/",
    "dogrudan",
    null,
@@ -1369,7 +1343,7 @@
   [
    "Panamir",
    "besleme tanimsiz (988 bayt, vekil)",
-   43551,
+   41767,
    "",
    "",
    null,
@@ -1377,8 +1351,8 @@
   ],
   [
    "Barchart · Softs",
-   "4 haber",
-   212,
+   "5 haber",
+   177,
    "https://www.barchart.com/news/rss/commodities/softs",
    "dogrudan",
    null,
@@ -1387,7 +1361,7 @@
   [
    "ConfectioneryNews",
    "5 haber",
-   783,
+   238,
    "https://www.confectionerynews.com/arc/outboundfeeds/rss/",
    "dogrudan",
    null,
@@ -1395,17 +1369,17 @@
   ],
   [
    "FoodNavigator",
-   "1 haber",
-   456,
-   "https://www.foodnavigator.com/arc/outboundfeeds/rss/",
-   "dogrudan",
+   "konuya uyan haber yok (20 kayit tarandi)",
+   6658,
+   "",
+   "",
    null,
    0
   ],
   [
    "Food Manufacture",
    "1 haber",
-   605,
+   325,
    "https://www.foodmanufacture.co.uk/arc/outboundfeeds/rss/",
    "dogrudan",
    null,
@@ -1414,7 +1388,7 @@
   [
    "Bakery & Snacks",
    "1 haber",
-   817,
+   177,
    "https://www.bakeryandsnacks.com/arc/outboundfeeds/rss/",
    "dogrudan",
    null,
@@ -1423,7 +1397,7 @@
   [
    "Confectionery Production",
    "9 haber",
-   2253,
+   1699,
    "https://www.confectioneryproduction.com/?s=cocoa&feed=rss2",
    "dogrudan",
    null,
@@ -1431,8 +1405,8 @@
   ],
   [
    "MyJoyOnline · GH",
-   "24 haber",
-   443,
+   "23 haber",
+   17869,
    "https://www.myjoyonline.com/?s=cocoa&feed=rss2",
    "dogrudan",
    null,
@@ -1440,17 +1414,17 @@
   ],
   [
    "AIP · CI resmî ajans",
-   "konuya uyan haber yok (10 kayit tarandi)",
-   72491,
-   "",
-   "",
+   "1 haber",
+   19107,
+   "https://www.aip.ci/?s=cacao&feed=rss2",
+   "dogrudan",
    null,
    0
   ],
   [
    "Sika Finance · CI",
    "1 haber",
-   939,
+   79,
    "https://www.sikafinance.com/rss/actualites_bourse_brvm",
    "onbellek",
    null,
@@ -1459,7 +1433,7 @@
   [
    "Business in Cameroon",
    "2 haber",
-   686,
+   1457,
    "https://www.businessincameroon.com/index.php/component/obrss/fullrss",
    "onbellek",
    null,
@@ -1467,8 +1441,8 @@
   ],
   [
    "Investir au Cameroun",
-   "worker: HTTP Error 500: Internal Server Err | allorigins: The read ope",
-   35949,
+   "besleme tanimsiz (5 bayt, vekil)",
+   10717,
    "",
    "",
    null,
@@ -1476,8 +1450,8 @@
   ],
   [
    "BusinessDay · NG",
-   "besleme tanimsiz (88722 bayt, vekil)",
-   24684,
+   "besleme tanimsiz (88721 bayt, vekil)",
+   36150,
    "",
    "",
    null,
@@ -1486,7 +1460,7 @@
   [
    "Anecacao · EC",
    "1 haber",
-   2058,
+   2172,
    "https://www.anecacao.com/feed/",
    "dogrudan",
    null,
@@ -1495,7 +1469,7 @@
   [
    "Intl Cocoa Initiative",
    "8 haber",
-   608,
+   570,
    "https://www.cocoainitiative.org/rss.xml",
    "onbellek",
    null,
@@ -1504,7 +1478,7 @@
   [
    "Bank of Ghana",
    "konuya uyan haber yok (10 kayit tarandi)",
-   39893,
+   30779,
    "",
    "",
    null,
@@ -1513,7 +1487,7 @@
   [
    "3News · GH",
    "3 haber",
-   2438,
+   2444,
    "https://3news.com/tag/cocoa/feed/",
    "dogrudan",
    null,
@@ -1521,8 +1495,8 @@
   ],
   [
    "Asaase Radio · GH",
-   "worker: HTTP Error 403: Forbidden | allorigins: The read operation tim",
-   61588,
+   "besleme tanimsiz (5605 bayt, vekil)",
+   32999,
    "",
    "",
    null,
@@ -1531,7 +1505,7 @@
   [
    "Ghanaian Times",
    "konuya uyan haber yok (10 kayit tarandi)",
-   9044,
+   7197,
    "",
    "",
    null,
