@@ -655,16 +655,6 @@
 "\"Güven sadece insanlara sorumluluk vermek değil, onlara seslerini kullanma konusunda güven vermektir.\""
 ]
 },
-"https://www.barchart.com/story/news/9104678/cocoa-prices-rally-on-crop-concerns-and-reduced-ivory-coast-shipments": {
-"hata": "govde cikarilamadi",
-"p": [],
-"pTR": []
-},
-"https://www.barchart.com/story/news/9106741/cocoa-prices-jump-on-ivory-coast-crop-and-supply-concerns": {
-"hata": "govde cikarilamadi",
-"p": [],
-"pTR": []
-},
 "https://www.barchart.com/story/news/9124932/dollar-strength-pushes-cocoa-prices-lower": {
 "hata": "govde cikarilamadi",
 "p": [],
@@ -676,6 +666,11 @@
 "pTR": []
 },
 "https://www.barchart.com/story/news/9144149/ivory-coast-cocoa-crop-concerns-boost-cocoa-prices": {
+"hata": "govde cikarilamadi",
+"p": [],
+"pTR": []
+},
+"https://www.barchart.com/story/news/9146157/cocoa-prices-climb-on-ivory-coast-weather-woes": {
 "hata": "govde cikarilamadi",
 "p": [],
 "pTR": []
@@ -1366,22 +1361,6 @@
 "Ayrıca etkinlik, dünyanın dört bir yanından birinci sınıf şekerleme alanındaki en yeni ve en harika kreasyonların sergilendiği, halka açık bir merkez niteliğindeki ünlü çikolata festivaliyle sona eriyor."
 ]
 },
-"https://www.confectioneryproduction.com/feature/60201/exclusive-angus-thirlwell-hotel-chocolat-interview/": {
-"p": [
-"Exclusive: Angus Thirlwell Hotel Chocolat interview",
-"Angus Thirlwell, co-founder of Hotel Chocolat, is undertaking a task to drive its US operations. Pic: Hotel Chocolat",
-"As the co-founder of Hotel Chocolat, Angus Thirlwell has seen the business evolve into a truly global enterprise. The premium chocolate business is continuing to thrive under the ownership of US snacking giant, Mars, as editor Neill Barston discovers in our exclusive interview",
-"This feature article is restricted to logged-in paid subscribers.",
-"Login or subscribe now to view this exclusive content."
-],
-"pTR": [
-"Özel: Angus Thirlwell Hotel Chocolat röportajı",
-"Hotel Chocolat'ın kurucu ortağı Angus Thirlwell, ABD operasyonlarını yönlendirmek için bir görev üstleniyor. Resim: Hotel Chocolat",
-"Hotel Chocolat'ın kurucu ortağı Angus Thirlwell, işletmenin gerçek anlamda küresel bir kuruluşa dönüştüğünü gördü. Editör Neill Barston'ın özel röportajımızda keşfettiği gibi, kaliteli çikolata işi ABD'li atıştırmalık devi Mars'ın mülkiyetinde gelişmeye devam ediyor",
-"Bu özellik makalesi, giriş yapmış ücretli abonelerle sınırlıdır.",
-"Bu özel içeriği görüntülemek için şimdi giriş yapın veya abone olun."
-]
-},
 "https://www.confectioneryproduction.com/feature/60281/chocolate-processing-forging-ahead-despite-global-tests/": {
 "p": [
 "Chocolate processing forging ahead despite global tests",
@@ -1572,6 +1551,52 @@
 "Firmanın da belirttiği gibi, Philippe Huet (aşağıda) kakao, emtia ve gıda bileşeni pazarlarında uluslararası uzmanlığını getiriyor.",
 "Kariyeri, Cargill'de geçirdiği 20 yılı kapsıyor; burada kakao ve çikolata işinde on yılı aşkın bir süre ve Cocoa Genel Müdürü olarak üst düzey liderlik pozisyonlarında bulundu. O zamandan bu yana, aralarında COFCO ve Tereos'un da bulunduğu çok sayıda uluslararası şirkette üst düzey yöneticilik görevlerinde bulundu ve son olarak Fuchs & Hoffmann'ın Genel Müdürü olarak görev yaptı. strateji, risk yönetimi ve yüksek performanslı ekiplere liderlik etme konularında geniş deneyim getiriyor.",
 "Barry Callebaut CEO'su Hein Schumacher şunları söyledi: \"Philippe Huet'i Barry Callebaut'ta görmekten büyük mutluluk duyuyorum. Kakao ve emtialar konusundaki kapsamlı deneyimi, Küresel Kakao işimizde halihazırda sahip olduğumuz derin bilgi ve yetenekleri tamamlayacak. Philippe'in bize katılmasıyla ve Alain Freymond'un yeni sorumluluklarını üstlenmesiyle, bugün sahip olduğumuz güçlü temelleri geliştirerek, tartışmasız küresel pazar lideri konumumuzu daha da güçlendireceğimizden eminim."
+]
+},
+"https://www.confectioneryproduction.com/news/60550/fairtrade-international-launches-fairer-futures-scheme-assisting-cocoa-communities/": {
+"p": [
+"Fairtrade International launches Fairer Futures scheme assisting cocoa communities",
+"pic: Fairtrade..cocoa farming operations in West Africa are critical to supply chains",
+"Fairtrade International has forged a key initiative with European retailers, Lidl and Coop, enabling them to direct greater investment supporting cocoa farming communities, reports Neill Barston.",
+"As the social justice movement noted, the move has been developed to help bolster supply chain resilience – in the wake of significant ongoing challenges in core supplier countries in Ghana and Ivory Coast, which provide around two thirds of the confectionery industry’s crops.",
+"Notably, the programme has begun with Lidl and Coop in Switzerland, with the Fairer Futures initiative reportedly based upon a decade of existing projects in West Africa, targeting strengthening of producer organisations.",
+"This includes evolving living income initiatives, driving towards improving farm productivity, and access to markets and financial services, which are all significant factors affecting farmers – especially in light of governments in the region instituting a pay cut for ‘farm gate’ cocoa prices within the past year in response to a global downturn in commodities prices for the key crop.",
+"Marike Runneboom de Peña, Fairtrade International’s Interim CEO, welcomed the venture: “Some of the world’s favourite products are at risk if farmers can’t earn a decent living, adapt to climate change, and have safe, healthy communities where young people see a future,”",
+"“Our new Fairer Futures programme is for companies that want to invest more in strengthening the main areas necessary for farmers and communities to thrive: incomes, climate adaptation, and respect for human rights, all supported by strong cooperatives.”",
+"As Fairtrade noted, its certification measures are at the heart of its effort to deliver improved circumstances for many cocoa communities, in which farmers have suffered below poverty level wages, with many smallholder farms being unable to afford adult labourers – meaning that child labour remains a major issue within the region.",
+"Consequently, the organisation’s approach has aimed to provide access to minimum prices and an extra Premium for investment, along with technical support to understand and comply with Fairtrade Standards that span social, economic, and environmental requirements, among other benefits.",
+"As Fairtrade noted, certification alone does not guarantee a pathway out of poverty for many farmers struggling with aging trees, climate-change-driven productivity loss, and limited resources if only a fraction of their crop is sold on Fairtrade terms.",
+"According to Fairtrade, its Fairer Futures initiative includes requirements that every participating company must adopt, plus customisable additional components depending on supply chain partners’ priorities.",
+"Companies must commit to the programme for a certain number of years and source cocoa from Fairtrade certified cooperatives. For West African cocoa, each company also pays Fairtrade’s Living Income Reference Price, the origin-specific benchmark price for what farmers need in order to earn a living income given certain farm parameters.",
+"In addition to the cost of the Fairtrade cocoa, companies pay a fee per tonne that supports the relevant programme trainings and initiatives for participating cooperatives.",
+"Programme modules include strengthening cooperatives to better support farmers’ progress toward better incomes, climate adaptation, and human rights. For the latter, the programme starts with activities related to child wellbeing for West African cocoa. Some activities are covered by the core programme fee, with additional components available as add-ons for companies wanting to go even further.",
+"Two European retailers have already signed on to Fairer Futures: Lidl (in Austria, Belgium, Germany, Luxembourg and the Netherlands), and Coop in Switzerland. Backed by an add-on standard, independently verified, with a label clear for consumers",
+"The Fairer Futures programme has its own add-on Fairtrade Standard that sets out requirements and is audited by a third-party such as FLOCERT. It is used in conjunction with other relevant standards, such as for small-scale producer organisations and cocoa.",
+"As with all Fairtrade Standards, it is transparent and subject to periodic review and public consultation, ultimately decided on by a committee comprised equally of producers and commercial representatives. Annual measurement of key performance indicators provides concrete data on progress.",
+"Furthermore, Fairtrade added that even more retailers and brands have signed agreements or signalled commitments. Fairtrade welcomes the engagement of these partners in the months to come: Migros (Switzerland), PLUS, Dirk, the other Superunie-members, Lidl, Jumbo and Aldi Nord Group (launching in the Netherlands).",
+"“Coop has been committed for many years to closing the gap to living incomes for farming families across various growing regions and raw material supply chains. Through our own projects on the ground, we are already playing a pioneering role and demonstrating what is possible. With the Fairer Futures programme, we are now taking the next step together with Fairtrade to advance living incomes and further strengthen our contribution to a fairer cocoa supply chain.” — Daniel Böni, Head of Purchasing for Basic Food and Cleaning Products at Coop."
+],
+"pTR": [
+"Fairtrade International, kakao topluluklarına yardımcı olan Daha Adil Vadeli İşlemler programını başlattı",
+"resim: Adil Ticaret.. Batı Afrika'daki kakao yetiştirme operasyonları tedarik zincirleri için kritik öneme sahiptir",
+"Neill Barston'a göre Fairtrade International, Avrupalı perakendeciler Lidl ve Coop ile önemli bir girişim oluşturarak onların kakao çiftçiliği topluluklarını destekleyen daha büyük yatırımları yönlendirmelerine olanak sağladı.",
+"Sosyal adalet hareketinin belirttiği gibi bu hareket, şekerleme endüstrisinin mahsulünün yaklaşık üçte ikisini sağlayan Gana ve Fildişi Sahili'ndeki ana tedarikçi ülkelerde devam eden önemli zorlukların ardından, tedarik zincirinin dayanıklılığını artırmaya yardımcı olmak için geliştirildi.",
+"Program, özellikle İsviçre'deki Lidl ve Coop ile başlamış olup, bildirildiğine göre Batı Afrika'da on yıllık mevcut projelere dayanan ve üretici örgütlerinin güçlendirilmesini hedefleyen Fairer Futures girişimi ile başlamıştır.",
+"Bu, geçim geliri girişimlerini geliştirmeyi, çiftlik üretkenliğini artırmaya yönelik yönlendirmeyi ve pazarlara ve finansal hizmetlere erişimi içermektedir; bunların tümü çiftçileri etkileyen önemli faktörlerdir; özellikle de bölgedeki hükümetlerin, temel mahsul için emtia fiyatlarındaki küresel düşüşe yanıt olarak geçen yıl 'çiftlik kapısı' kakao fiyatları için maaş kesintisi uygulaması ışığında.",
+"Fairtrade International'ın Geçici CEO'su Marike Runneboom de Peña, girişimi memnuniyetle karşıladı: \"Çiftçilerin iyi bir hayat kazanamaması, iklim değişikliğine uyum sağlayamaması ve gençlerin bir gelecek gördüğü güvenli, sağlıklı topluluklara sahip olmaması durumunda dünyanın en sevilen ürünlerinden bazıları risk altında demektir.\"",
+"\"Yeni Adil Gelecekler programımız, çiftçilerin ve toplulukların gelişmesi için gerekli olan temel alanların güçlendirilmesine daha fazla yatırım yapmak isteyen şirketlere yöneliktir: tamamı güçlü kooperatifler tarafından desteklenen gelirler, iklim uyumu ve insan haklarına saygı.\"",
+"Fairtrade'in belirttiği gibi, sertifikasyon tedbirleri, çiftçilerin yoksulluk seviyesinin altında ücretler çektiği ve birçok küçük ölçekli çiftliğin yetişkin işçileri karşılayamadığı pek çok kakao topluluğu için daha iyi koşullar sunma çabasının merkezinde yer alıyor; bu da çocuk işçiliğinin bölgede önemli bir sorun olmaya devam ettiği anlamına geliyor.",
+"Sonuç olarak kuruluşun yaklaşımı, diğer faydaların yanı sıra sosyal, ekonomik ve çevresel gereksinimleri kapsayan Adil Ticaret Standartlarını anlamak ve bunlara uymak için teknik desteğin yanı sıra minimum fiyatlara erişim ve yatırım için ekstra Prim sağlamayı amaçladı.",
+"Adil Ticaret'in belirttiği gibi, sertifikasyon tek başına ağaçların yaşlanmasıyla, iklim değişikliğinin neden olduğu üretkenlik kaybıyla ve mahsullerinin sadece bir kısmının Adil Ticaret şartlarına göre satılması durumunda sınırlı kaynaklarla mücadele eden birçok çiftçi için yoksulluktan kurtulma yolunu garanti etmez.",
+"Fairtrade'e göre, Fairer Futures girişimi, her katılımcı şirketin benimsemesi gereken gereklilikleri ve ayrıca tedarik zinciri ortaklarının önceliklerine bağlı olarak özelleştirilebilir ek bileşenleri içeriyor.",
+"Şirketlerin belirli bir süre boyunca programa katılması ve kakaoyu Adil Ticaret sertifikalı kooperatiflerden temin etmesi gerekiyor. Batı Afrika kakaosu için her şirket aynı zamanda çiftçilerin belirli çiftlik parametreleri göz önüne alındığında geçimini sağlayacak bir gelir elde etmek için ihtiyaç duydukları menşee özgü karşılaştırma fiyatı olan Fairtrade'in Geçim Geliri Referans Fiyatını da ödüyor.",
+"Adil Ticaret kakaosunun maliyetine ek olarak şirketler, katılımcı kooperatifler için ilgili program eğitimlerini ve girişimlerini destekleyen ton başına bir ücret ödüyor.",
+"Program modülleri, çiftçilerin daha iyi gelirler, iklim uyumu ve insan haklarına yönelik ilerlemelerini daha iyi desteklemek için kooperatiflerin güçlendirilmesini içeriyor. İkincisi için program, Batı Afrika kakaosuna yönelik çocuk sağlığına ilişkin faaliyetlerle başlıyor. Bazı faaliyetler temel program ücretinin kapsamındadır ve daha da ileri gitmek isteyen şirketler için eklenti olarak ek bileşenler mevcuttur.",
+"İki Avrupalı ​​perakendeci halihazırda Fairer Futures'a imza attı: Lidl (Avusturya, Belçika, Almanya, Lüksemburg ve Hollanda'da) ve İsviçre'de Coop. Tüketiciler için anlaşılır bir etikete sahip, bağımsız olarak doğrulanmış bir eklenti standardı ile desteklenir",
+"Adil Vadeli İşlemler programının, gereksinimleri belirleyen ve FLOCERT gibi bir üçüncü taraf tarafından denetlenen kendi Adil Ticaret Standardı eklentisi vardır. Küçük ölçekli üretici örgütleri ve kakao gibi diğer ilgili standartlarla birlikte kullanılır.",
+"Tüm Adil Ticaret Standartlarında olduğu gibi, şeffaftır ve periyodik incelemeye ve kamuoyunun katılımına tabidir ve sonuçta eşit olarak üreticilerden ve ticari temsilcilerden oluşan bir komite tarafından karara bağlanır. Temel performans göstergelerinin yıllık ölçümü, ilerlemeye ilişkin somut veriler sağlar.",
+"Ayrıca Fairtrade, daha da fazla perakendeci ve markanın anlaşma imzaladığını veya taahhüt sinyali verdiğini ekledi. Fairtrade, önümüzdeki aylarda şu ortakların katılımını memnuniyetle karşılamaktadır: Migros (İsviçre), PLUS, Dirk, diğer Superunie üyeleri, Lidl, Jumbo ve Aldi Nord Group (Hollanda'da piyasaya sürülüyor).",
+"\"Coop, uzun yıllardır çeşitli büyüyen bölgelerde ve hammadde tedarik zincirlerinde çiftçi ailelerinin geçim geliri açığını kapatmaya kendini adamıştır. Sahadaki kendi projelerimiz aracılığıyla zaten öncü bir rol oynuyoruz ve neyin mümkün olduğunu gösteriyoruz. Fairer Futures programıyla, artık geçim gelirlerini artırmak ve daha adil bir kakao tedarik zincirine olan katkımızı daha da güçlendirmek için Fairtrade ile birlikte bir sonraki adımı atıyoruz.\" — Daniel Böni, Coop'ta Temel Gıda ve Temizlik Ürünleri Satın Alma Müdürü."
 ]
 },
 "https://www.eurococoa.com/events/the-empco-directive-new-rules-on-environmental-claims-and-sustainability-labels/": {
@@ -1934,6 +1959,80 @@
 "Bay Sam, herhangi bir kararın tedarikçiler veya üreticilerden ziyade kakao çiftçilerinin çıkarlarına göre yönlendirileceğini ekledi.",
 "Onun yorumları, Orta Bölge'nin bazı bölgelerindeki kakao çiftçilerinin, son kullanma tarihi geçmiş sıvı gübre tedarik edildiği iddiasıyla ilgili şikayetlerinin ardından geldi; bazıları, ürünün ücretsiz dağıtım amaçlı olmasına rağmen şişe başına GH¢5 ücret alındığını iddia etti.",
 "Endişeler, bazı şişelerdeki orijinal son kullanma tarihi etiketlerinin yedek etiketlerle gizlendiğini iddia eden Assin Central Milletvekili Rahip John Ntim Fordjour tarafından kamuoyuna duyuruldu."
+]
+},
+"https://www.myjoyonline.com/cocobod-commends-wacli-for-boosting-cocoa-production-in-wassa-amenfi-districts/": {
+"p": [
+"The Ghana Cocoa Board (COCOBOD) has commended Preferred by Nature and its consortium partners for supporting cocoa farmers in the Wassa Amenfi West Municipality of the Western Region through the implementation of the Community-Based Adaptation to Climate Change and Advocacy in Wassa Amenfi West, Ghana (CCAM), and the Wassa Amenfi Cocoa Landscape Initiative (WACLI) projects.",
+"Cocoa-dependent communities in Wassa Amenfi West remain highly vulnerable to climate change and illegal mining, while also facing increasing market exclusion due to new deforestation regulations.",
+"The situation has eroded farmer confidence in cocoa production, with many abandoning their farms, a trend that has contributed to Ghana's unprecedented low cocoa output in recent years.",
+"To improve livelihoods and retain farmers in cocoa production, Preferred by Nature and its consortium partners have rolled out a CCAM project for cocoa farmers and other agricultural producers in 10 cocoa-growing communities in the WACLI landscape.",
+"It targets 2500 people and offers climate adaptation training, Village Savings and Loans Associations (VSLAs), livelihood diversification, Youth in Cocoa Services, community-based forest monitoring, and advocacy with local authorities and private-sector actors.",
+"To ensure the successful implementation of both the CCAM and WACLI interventions, representatives from the Ghana Cocoa Board (COCOBOD) joined a delegation from the initiative's implementing partners, Preferred by Nature, Solidaridad West Africa, Rikolto Ghana, and the International Institute of Tropical Agriculture (IITA), on a field visit to the operational communities.",
+"The delegation, which included representatives from supporting partners, the Danish Ministry of Foreign Affairs and the Ferrero Group, and led by Ms. Stine Svejborg, Deputy Head of Mission at the Danish Embassy in Ghana, undertook the tour to assess the impact of the initiative's interventions on the ground and engage directly with beneficiaries.",
+"The WACLI and CCAM initiatives, launched in mid-2023 and 2024 respectively and running until 2027, is already delivering results.",
+"During a field visit by the project's partners to Yirase and Attobrakrom in Wassa Amenfi West, farmers could not hide their joy as they spoke about how the interventions have transformed their livelihoods.",
+"For the communities where many farmers once considered selling their land to illegal miners, the story is changing. Farmers say they now have a reason to stay on their farms, invest in them, and plan for the future.",
+"For many of them, the change is not just about higher yields. It is about dignity, stability and renewed belief in farming.",
+"According to the farmers, interventions championed by Preferred by Nature and Rikolto Ghana, particularly the Village Savings and Loans Associations (VSLAs) and livelihood diversification, have been a game changer in their lives.",
+"The VSLAs have given the farmers what the formal banking system could not: timely, affordable and accessible credit, on terms they understand and control. Members meet weekly, contribute small amounts, and lend to each other to invest in their farms, support their households and start small businesses.",
+"This intervention has boosted their financial stability and restored their confidence in agriculture as a viable livelihood.",
+"\"A lot of us were losing hope in the cocoa industry and agriculture as a whole, looking at the low income from it,\" a beneficiary of VSLAs at Yirase said. \"When we went for loans from the banks, there were a lot of obstacles, which included the cost of loans. But through the establishment of the VSLAs, we, the farmers, have been supporting ourselves in so many ways to boost our livelihoods.\"",
+"As part of the livelihood diversification effort, farmers in beneficiary communities in the WACLI landscape have received a commercial mechanised borehole, corn mill facilities, tricycles, and other income-generating ventures.",
+"Income from these commercial ventures goes to the farmers, partly through the Village Savings and Loans Associations (VSLAs).",
+"\"Livelihood diversification has made us self-reliant. Beyond what we earn from farming, it gives us extra income, so we can still survive even outside the cocoa season,\" an excited farmer in Attobrakrom says.",
+"In an interview on these two projects, Mr. Alhassan Issahaku, the Programme Manager of Rikolto Ghana, said that the projects were designed to develop a common support strategy for cocoa smallholders in Ghana and an action plan to secure funding for landscape-level interventions.",
+"He believes that access to finance is a major challenge to farmers in the agriculture sector, which discourages farmers and those who have an interest in agriculture.",
+"He revealed that beneficiaries of the VSLAs previously relied on 'two-by-four' lenders who charged double on repayment, making loans unattractive and difficult to access.",
+"\"The project worked with the community to form VSLAs, where members meet weekly to save small amounts and access timely loans on favourable terms. Now the groups have reduced their dependence on exploitative lenders and the need to travel to city banks in search of loans,\" Mr. Abdulahi said.",
+"He said the expectation is that within the next three to four years, the groups will replicate similar investments on their own without project support.",
+"The model, currently tested in 35 communities out of over a hundred cocoa-producing districts, is intended for replication in other cocoa landscapes to reverse the trend of farmers selling land to illegal miners.",
+"Alfred Fosu, Programme Manager at Solidaridad West Africa and Lead for the Cocoa Agroforestry component under the West Africa Cocoa Landscape Initiative (WACLI), explained that the project trains farmers in climate-smart cocoa production.",
+"This is done by supplying the farmers with improved cocoa seedlings, shade tree seedlings, and multi-purpose tree seedlings for integration into their existing farms.",
+"\"Climate change is a reality. To make farmers more resilient and able to withstand the pressures that come with climate change, they need to integrate more trees into their farms. This will enhance shade, improve soil fertility, and preserve soil moisture, ultimately leading to increased cocoa productivity,\" he added.",
+"Following the assessment, the COCOBOD delegation expressed great satisfaction with the project's impact on farmers, describing it as a timely and relevant intervention to address the pressing challenges facing cocoa-dependent communities in the area.",
+"Eric Dickson Amengor, Deputy Director of Research in charge of Monitoring and Evaluation at COCOBOD, noted that the initiative aligns perfectly with national efforts aimed at improving farmer livelihoods and boosting productivity across the cocoa sector.",
+"\"Cocoa continues to be the backbone of the country, and we need farmers to improve their yield, which will automatically improve their livelihoods. This project has come on board at the right time and we warmly welcome it,\" he said.",
+"Mr. Amengor further observed that securing farmers' livelihoods is key to protecting the forest, as farmers who earn a decent income are less likely to engage in deforestation or illegal mining.",
+"\"When farmers get their livelihoods in line, they wouldn't enter the forest. They wouldn't engage in illegal activities, including illegal mining,\" he stressed.",
+"He also emphasised the need for stronger collaboration between COCOBOD and private sector actors working in cocoa-producing landscapes to achieve greater impact.",
+"He therefore called on other districts to replicate what WACLI is currently doing, and pledged COCOBOD's full support for the initiative."
+],
+"pTR": [
+"Gana Kakao Kurulu (COCOBOD), Wassa Amenfi West, Gana'da (CCAM) ve Wassa Amenfi Kakao Peyzaj Girişimi (WACLI) projelerinin uygulanması yoluyla İklim Değişikliğine Toplum Temelli Uyum ve Savunuculuk yoluyla Batı Bölgesinin Wassa Amenfi Batı Belediyesindeki kakao çiftçilerini destekleyen Preferred by Nature ve konsorsiyum ortaklarını övdü.",
+"Wassa Amenfi West'teki kakaoya bağımlı topluluklar iklim değişikliğine ve yasadışı madenciliğe karşı oldukça savunmasız olmaya devam ederken, aynı zamanda yeni ormansızlaştırma düzenlemeleri nedeniyle artan pazar dışlanmalarıyla da karşı karşıya kalıyor.",
+"Bu durum, çiftçilerin kakao üretimine olan güvenini aşındırdı ve birçoğu çiftliklerini terk etti; bu eğilim, Gana'nın son yıllarda benzeri görülmemiş düşük kakao üretimine katkıda bulundu.",
+"Geçim kaynaklarını iyileştirmek ve çiftçileri kakao üretiminde tutmak için Preferred by Nature ve konsorsiyum ortakları, WACLI bölgesinde kakao yetiştiren 10 topluluktaki kakao çiftçileri ve diğer tarım üreticileri için bir CCAM projesi başlattı.",
+"2500 kişiyi hedefliyor ve iklime uyum eğitimi, Köy Tasarruf ve Kredi Dernekleri (VSLA'lar), geçim kaynağı çeşitlendirmesi, Kakao Hizmetlerinde Gençlik, toplum temelli orman izleme ve yerel yetkililer ve özel sektör aktörleriyle savunuculuk sunuyor.",
+"Hem CCAM hem de WACLI müdahalelerinin başarılı bir şekilde uygulanmasını sağlamak için, Gana Kakao Kurulu'ndan (COCOBOD) temsilciler, girişimin uygulama ortakları olan Preferred by Nature, Solidaridad Batı Afrika, Rikolto Gana ve Uluslararası Tropikal Tarım Enstitüsü'nden (IITA) oluşan bir heyete operasyonel topluluklara bir saha ziyaretinde katıldı.",
+"Destekleyici ortaklardan, Danimarka Dışişleri Bakanlığından ve Ferrero Grubundan temsilcilerin yer aldığı ve Gana'daki Danimarka Büyükelçiliği Misyon Başkan Yardımcısı Bayan Stine Svejborg liderliğindeki heyet, girişimin müdahalelerinin sahadaki etkisini değerlendirmek ve yararlanıcılarla doğrudan iletişim kurmak için turu gerçekleştirdi.",
+"Sırasıyla 2023'ün ortalarında ve 2024'ün ortasında başlatılan ve 2027'ye kadar devam edecek olan WACLI ve CCAM girişimleri şimdiden sonuçlar vermeye başladı.",
+"Proje ortaklarının Wassa Amenfi Batı'daki Yirase ve Attobrakrom'a yaptığı saha ziyareti sırasında çiftçiler, müdahalelerin geçim kaynaklarını nasıl dönüştürdüğünü anlatırken sevinçlerini gizleyemediler.",
+"Bir zamanlar birçok çiftçinin topraklarını yasadışı madencilere satmayı düşündüğü topluluklar için hikaye değişiyor. Çiftçiler artık çiftliklerinde kalmak, yatırım yapmak ve gelecek için plan yapmak için bir nedenleri olduğunu söylüyor.",
+"Birçoğu için değişim sadece daha yüksek getirilerle ilgili değil. Bu, haysiyet, istikrar ve çiftçiliğe olan inancın yenilenmesiyle ilgilidir.",
+"Çiftçilere göre, Preferred by Nature ve Rikolto Gana'nın desteklediği müdahaleler, özellikle de Köy Tasarruf ve Kredi Birlikleri (VSLA'lar) ve geçim kaynaklarının çeşitlendirilmesi, hayatlarında ezber bozan bir şey oldu.",
+"VSLA'lar çiftçilere resmi bankacılık sisteminin veremediği şeyi verdi: onların anladığı ve kontrol ettiği şartlarda zamanında, uygun fiyatlı ve erişilebilir kredi. Üyeler haftalık olarak toplanır, küçük miktarlarda katkıda bulunur ve çiftliklerine yatırım yapmak, evlerini desteklemek ve küçük işletmeler kurmak için birbirlerine borç verirler.",
+"Bu müdahale onların mali istikrarını artırdı ve tarıma yaşanabilir bir geçim kaynağı olarak olan güvenlerini yeniden sağladı.",
+"Yirase'deki VSLA'lardan yararlanan bir kişi, \"Birçoğumuz, kakao endüstrisinden ve bir bütün olarak tarımdan elde edilen düşük gelir nedeniyle umudumuzu kaybediyorduk\" dedi. \"Bankalardan kredi almak için gittiğimizde, kredi maliyeti de dahil olmak üzere birçok engelle karşılaştık. Ancak VSLA'ların kurulması yoluyla biz çiftçiler, geçim kaynaklarımızı artırmak için birçok yönden kendimizi destekliyoruz.\"",
+"Geçim kaynaklarını çeşitlendirme çabasının bir parçası olarak, WACLI bölgesindeki yararlanıcı topluluklardaki çiftçiler ticari bir mekanize sondaj kuyusu, mısır değirmeni tesisleri, üç tekerlekli bisikletler ve diğer gelir getirici girişimlerden yararlandı.",
+"Bu ticari girişimlerden elde edilen gelirler, kısmen Köy Tasarruf ve Kredi Birlikleri (VSLA'lar) aracılığıyla çiftçilere gidiyor.",
+"Attobrakrom'daki heyecanlı bir çiftçi, \"Geçim kaynaklarının çeşitlendirilmesi bizi kendi kendimize yetebilir hale getirdi. Çiftçilikten kazandığımızın ötesinde, bize ekstra gelir sağlıyor, böylece kakao mevsimi dışında da hayatta kalabiliyoruz\" diyor.",
+"Rikolto Gana'nın Program Yöneticisi Bay Alhassan Issahaku, bu iki projeyle ilgili bir röportajda, projelerin Gana'daki küçük kakao sahipleri için ortak bir destek stratejisi ve peyzaj düzeyindeki müdahaleler için finansman sağlamaya yönelik bir eylem planı geliştirmek üzere tasarlandığını söyledi.",
+"Finansa erişimin tarım sektöründeki çiftçiler için büyük bir zorluk olduğuna, bunun da çiftçileri ve tarımla ilgilenenleri caydırdığına inanıyor.",
+"VSLA'lardan yararlananların daha önce geri ödemede iki kat ücret alan 'ikiye dört' kredi verenlere güvendiğini, bunun da kredileri çekici olmaktan çıkardığını ve erişimi zorlaştırdığını açıkladı.",
+"Bay Abdulahi, \"Proje, üyelerin küçük miktarlarda tasarruf etmek ve uygun şartlarda zamanında kredilere erişmek için haftalık olarak buluştuğu VSLA'ları oluşturmak için toplulukla birlikte çalıştı. Artık gruplar sömürücü kredi verenlere bağımlılıklarını ve kredi bulmak için şehir bankalarına gitme ihtiyacını azalttı\" dedi.",
+"Beklentinin önümüzdeki üç ila dört yıl içinde grupların benzer yatırımları proje desteği olmadan kendi başlarına çoğaltmaları yönünde olduğunu söyledi.",
+"Şu anda yüzden fazla kakao üreten bölgeden 35 toplulukta test edilen modelin, çiftçilerin yasadışı madencilere arazi satma eğilimini tersine çevirmek için diğer kakao alanlarında da kopyalanması amaçlanıyor.",
+"Solidaridad Batı Afrika Program Yöneticisi ve Batı Afrika Kakao Peyzaj Girişimi (WACLI) kapsamında Kakao Tarımsal Ormancılık bileşeni Lideri Alfred Fosu, projenin çiftçileri iklim dostu kakao üretimi konusunda eğittiğini açıkladı.",
+"Bu, çiftçilere mevcut çiftliklerine entegrasyon için geliştirilmiş kakao fideleri, gölge ağacı fideleri ve çok amaçlı ağaç fideleri sağlanarak yapılıyor.",
+"\"İklim değişikliği bir gerçek. Çiftçileri daha dirençli ve iklim değişikliğinin getirdiği baskılara dayanabilir hale getirmek için çiftliklerine daha fazla ağaç entegre etmeleri gerekiyor. Bu, gölgeyi artıracak, toprak verimliliğini artıracak ve toprak nemini koruyacak ve sonuçta kakao verimliliğinin artmasına yol açacak\" diye ekledi.",
+"Değerlendirmenin ardından COCOBOD delegasyonu, projenin çiftçiler üzerindeki etkisinden büyük memnuniyet duyduğunu ifade ederek, bunu bölgedeki kakaoya bağımlı toplulukların karşı karşıya olduğu acil zorluklara çözüm bulmak için zamanında ve yerinde bir müdahale olarak tanımladı.",
+"COCOBOD İzleme ve Değerlendirmeden sorumlu Araştırma Direktör Yardımcısı Eric Dickson Amengor, girişimin, çiftçilerin geçimini iyileştirmeyi ve kakao sektöründe verimliliği artırmayı amaçlayan ulusal çabalarla mükemmel bir şekilde uyum sağladığını belirtti.",
+"\"Kakao ülkenin omurgası olmaya devam ediyor ve çiftçilerin verimlerini artırmalarına ihtiyacımız var, bu da otomatik olarak geçim kaynaklarını iyileştirecektir. Bu proje doğru zamanda devreye girdi ve onu sıcak bir şekilde karşılıyoruz\" dedi.",
+"Bay Amengor ayrıca çiftçilerin geçimini güvence altına almanın ormanı korumanın anahtarı olduğunu, çünkü iyi bir gelir elde eden çiftçilerin ormansızlaştırma veya yasadışı madencilikle uğraşma olasılıklarının daha düşük olduğunu gözlemledi.",
+"\"Çiftçiler geçimlerini düzelttiklerinde ormana girmeyecekler. Yasadışı madencilik de dahil olmak üzere yasa dışı faaliyetlere girişmeyecekler\" diye vurguladı.",
+"Ayrıca daha büyük bir etki elde etmek için COCOBOD ile kakao üreten bölgelerde çalışan özel sektör aktörleri arasında daha güçlü bir işbirliğinin gerekliliğini de vurguladı.",
+"Bu nedenle diğer bölgeleri WACLI'nin şu anda yaptıklarını tekrarlamaya çağırdı ve COCOBOD'un girişime tam destek sözü verdi."
 ]
 },
 "https://www.myjoyonline.com/cocobod-recalls-potentially-affected-natural-asontem-fertiliser-products-in-central-region/": {
