@@ -1,10 +1,49 @@
 {
- "uretim": "2026-12-05T07:34:31.901173+00:00",
+ "uretim": "2026-12-05T16:35:40.136543+00:00",
  "kaynakSayisi": 27,
  "calisanKaynak": 17,
- "haberSayisi": 94,
+ "haberSayisi": 96,
  "cevirili": true,
  "haberler": [
+  {
+   "baslik": "Côte d’Ivoire-AIP/ Gestion des stocks résiduels cacao : le président du conseil national des sages de l’ONPPC appelle à l’apaisement",
+   "link": "https://www.aip.ci/cote-divoire-aip-gestion-des-stocks-residuels-cacao-le-president-du-conseil-national-des-sages-de-lonppc-appelle-a-lapaisement/?utm_source=rss&utm_medium=rss&utm_campaign=cote-divoire-aip-gestion-des-stocks-residuels-cacao-le-president-du-conseil-national-des-sages-de-lonppc-appelle-a-lapaisement",
+   "tarih": "2026-12-05T14:48:47+00:00",
+   "ozet": "",
+   "kaynak": "AIP · CI resmî ajans",
+   "grup": "AIP · CI resmî ajans",
+   "alan": "aip.ci",
+   "w": 1.0,
+   "kaynakUyari": "",
+   "baslikTR": "Fildişi Sahili-AIP/ Kalan kakao stoklarının yönetimi: ONPPC'nin bilge adamlarından oluşan ulusal konsey başkanı, yatıştırma çağrısında bulunuyor",
+   "okunur": true
+  },
+  {
+   "baslik": "BoG started Heritage currency process on wrong note, must correct errors",
+   "link": "https://www.myjoyonline.com/bog-started-heritage-currency-process-on-wrong-note-must-correct-errors-fiifi-boafo/",
+   "tarih": "2026-12-05T11:47:46+00:00",
+   "ozet": "Former Head of Public Affairs at the Ghana Cocoa Board (COCOBOD), Fiifi Boafo, says the Bank of Ghana (BoG) mishandled aspects of the process leading to the introduction of the new Heritage Series banknotes, insisting that the Central Bank must take responsibi",
+   "kaynak": "MyJoyOnline · GH",
+   "grup": "MyJoyOnline · GH",
+   "alan": "myjoyonline.com",
+   "w": 0.9,
+   "kaynakUyari": "",
+   "baslikTR": "BoG, Heritage para birimi sürecini yanlış notla başlattı, hataları düzeltmeli",
+   "okunur": true
+  },
+  {
+   "baslik": "AIP/La plateforme ivoirienne pour le cacao durable signale des difficultés durant la campagne 2026-2027",
+   "link": "https://www.aip.ci/aip-la-plateforme-ivoirienne-pour-le-cacao-durable-signale-des-difficultes-durant-la-campagne-2026-2027/?utm_source=rss&utm_medium=rss&utm_campaign=aip-la-plateforme-ivoirienne-pour-le-cacao-durable-signale-des-difficultes-durant-la-campagne-2026-2027",
+   "tarih": "2026-12-05T09:29:54+00:00",
+   "ozet": "",
+   "kaynak": "AIP · CI resmî ajans",
+   "grup": "AIP · CI resmî ajans",
+   "alan": "aip.ci",
+   "w": 1.0,
+   "kaynakUyari": "",
+   "baslikTR": "Sürdürülebilir kakao için AIP/Fildişi Sahili platformu, 2026-2027 kampanyası sırasında zorluklar bildirdi",
+   "okunur": true
+  },
   {
    "baslik": "EU buyers must prove cocoa plots are deforestation-free from December 30",
    "link": "https://3news.com/business/agribusiness/eu-deforestation-rule-cocoa-december-30",
@@ -851,19 +890,6 @@
    "okunur": true
   },
   {
-   "baslik": "PBC workers face 2027 wait for over 20 months’ salary arrears",
-   "link": "https://www.myjoyonline.com/pbc-workers-face-2027-wait-for-over-20-months-salary-arrears/",
-   "tarih": "2026-11-26T06:00:17+00:00",
-   "ozet": "Workers of the Produce Buying Company (PBC) Limited may have to endure several more months without their outstanding salaries, with management targeting 2027 to begin paying the arrears in instalments as the struggling cocoa buyer battles to restore its operat",
-   "kaynak": "MyJoyOnline · GH",
-   "grup": "MyJoyOnline · GH",
-   "alan": "myjoyonline.com",
-   "w": 0.9,
-   "kaynakUyari": "",
-   "baslikTR": "PBC çalışanları 2027'de 20 aydan fazla maaş gecikmesiyle karşı karşıya kalacak",
-   "okunur": true
-  },
-  {
    "baslik": "What’s Eating Brad Reese",
    "link": "https://cocoaradar.com/whats-eating-brad-reese/",
    "tarih": "2026-11-25T16:20:00+00:00",
@@ -1232,7 +1258,7 @@
   [
    "ICCO",
    "7 haber",
-   1008,
+   1067,
    "https://www.icco.org/wp-json/wp/v2/posts?per_page=20&orderby=date&order=desc&_fields=title,link,date,excerpt",
    "dogrudan",
    null,
@@ -1241,7 +1267,7 @@
   [
    "CIGHCI · Fildişi-Gana",
    "10 kayit var ama hepsi 60 gunden eski",
-   8094,
+   7937,
    "",
    "",
    null,
@@ -1250,7 +1276,7 @@
   [
    "ECA · Avrupa öğütme",
    "2 haber",
-   2539,
+   2797,
    "https://www.eurococoa.com/?s=cocoa&feed=rss2",
    "dogrudan",
    null,
@@ -1259,7 +1285,7 @@
   [
    "CAOBISCO · AB sanayi",
    "konuya uyan haber yok (20 kayit tarandi)",
-   59398,
+   59795,
    "",
    "",
    null,
@@ -1268,7 +1294,7 @@
   [
    "CocoaRadar",
    "15 haber",
-   254,
+   127,
    "https://cocoaradar.com/archive/rss/",
    "dogrudan",
    null,
@@ -1277,7 +1303,7 @@
   [
    "World Cocoa Foundation",
    "1 haber",
-   509,
+   561,
    "https://worldcocoafoundation.org/news-and-resources/resources-feed.xml",
    "onbellek",
    null,
@@ -1286,7 +1312,7 @@
   [
    "The Cocoa Post",
    "25 kayit var ama hepsi 60 gunden eski",
-   9516,
+   7642,
    "",
    "",
    null,
@@ -1295,7 +1321,7 @@
   [
    "CocoaIntel",
    "15 haber",
-   419,
+   239,
    "https://www.cocoaintel.com/feed/",
    "dogrudan",
    null,
@@ -1304,7 +1330,7 @@
   [
    "Panamir",
    "besleme tanimsiz (988 bayt, vekil)",
-   42301,
+   36183,
    "",
    "",
    null,
@@ -1313,7 +1339,7 @@
   [
    "Barchart · Softs",
    "4 haber",
-   101,
+   129,
    "https://www.barchart.com/news/rss/commodities/softs",
    "dogrudan",
    null,
@@ -1322,7 +1348,7 @@
   [
    "ConfectioneryNews",
    "5 haber",
-   812,
+   395,
    "https://www.confectionerynews.com/arc/outboundfeeds/rss/",
    "dogrudan",
    null,
@@ -1331,7 +1357,7 @@
   [
    "FoodNavigator",
    "konuya uyan haber yok (20 kayit tarandi)",
-   5489,
+   9455,
    "",
    "",
    null,
@@ -1340,7 +1366,7 @@
   [
    "Food Manufacture",
    "1 haber",
-   194,
+   220,
    "https://www.foodmanufacture.co.uk/arc/outboundfeeds/rss/",
    "dogrudan",
    null,
@@ -1349,7 +1375,7 @@
   [
    "Bakery & Snacks",
    "1 haber",
-   750,
+   300,
    "https://www.bakeryandsnacks.com/arc/outboundfeeds/rss/",
    "dogrudan",
    null,
@@ -1358,7 +1384,7 @@
   [
    "Confectionery Production",
    "9 haber",
-   2192,
+   2153,
    "https://www.confectioneryproduction.com/?s=cocoa&feed=rss2",
    "dogrudan",
    null,
@@ -1367,7 +1393,7 @@
   [
    "MyJoyOnline · GH",
    "20 haber",
-   485,
+   2106,
    "https://www.myjoyonline.com/?s=cocoa&feed=rss2",
    "dogrudan",
    null,
@@ -1375,8 +1401,8 @@
   ],
   [
    "AIP · CI resmî ajans",
-   "1 haber",
-   13897,
+   "3 haber",
+   49905,
    "https://www.aip.ci/?s=cacao&feed=rss2",
    "dogrudan",
    null,
@@ -1385,7 +1411,7 @@
   [
    "Sika Finance · CI",
    "1 haber",
-   126,
+   862,
    "https://www.sikafinance.com/rss/actualites_bourse_brvm",
    "onbellek",
    null,
@@ -1394,7 +1420,7 @@
   [
    "Business in Cameroon",
    "2 haber",
-   712,
+   901,
    "https://www.businessincameroon.com/index.php/component/obrss/fullrss",
    "onbellek",
    null,
@@ -1402,8 +1428,8 @@
   ],
   [
    "Investir au Cameroun",
-   "worker: HTTP Error 500: Internal Server Err | allorigins: The read ope",
-   35206,
+   "besleme tanimsiz (5 bayt, vekil)",
+   10701,
    "",
    "",
    null,
@@ -1412,7 +1438,7 @@
   [
    "BusinessDay · NG",
    "besleme tanimsiz (87447 bayt, vekil)",
-   24339,
+   22904,
    "",
    "",
    null,
@@ -1421,7 +1447,7 @@
   [
    "Anecacao · EC",
    "1 haber",
-   3181,
+   2377,
    "https://www.anecacao.com/feed/",
    "dogrudan",
    null,
@@ -1430,7 +1456,7 @@
   [
    "Intl Cocoa Initiative",
    "8 haber",
-   869,
+   818,
    "https://www.cocoainitiative.org/rss.xml",
    "onbellek",
    null,
@@ -1439,7 +1465,7 @@
   [
    "Bank of Ghana",
    "konuya uyan haber yok (10 kayit tarandi)",
-   38625,
+   40046,
    "",
    "",
    null,
@@ -1448,7 +1474,7 @@
   [
    "3News · GH",
    "4 haber",
-   2241,
+   1652,
    "https://3news.com/tag/cocoa/feed/",
    "dogrudan",
    null,
@@ -1456,8 +1482,8 @@
   ],
   [
    "Asaase Radio · GH",
-   "besleme tanimsiz (5608 bayt, vekil)",
-   6418,
+   "worker: HTTP Error 403: Forbidden | allorigins: The read operation tim",
+   61406,
    "",
    "",
    null,
@@ -1466,7 +1492,7 @@
   [
    "Ghanaian Times",
    "konuya uyan haber yok (10 kayit tarandi)",
-   6808,
+   8762,
    "",
    "",
    null,
