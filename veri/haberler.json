@@ -1,10 +1,36 @@
 {
- "uretim": "2026-12-06T13:19:32.620915+00:00",
+ "uretim": "2026-12-06T21:29:28.020768+00:00",
  "kaynakSayisi": 27,
  "calisanKaynak": 17,
- "haberSayisi": 99,
+ "haberSayisi": 100,
  "cevirili": true,
  "haberler": [
+  {
+   "baslik": "Labour Minister urges Russia to invest in local processing of gold, cocoa and bauxite",
+   "link": "https://www.myjoyonline.com/labour-minister-urges-russia-to-invest-in-local-processing-of-gold-cocoa-and-bauxite/",
+   "tarih": "2026-12-06T19:18:44+00:00",
+   "ozet": "Labour, Employment and Relations Minister Emmanuel Kwadwo Agyekum has urged Russia to invest in local processing of gold, cocoa and bauxite, saying the country must move beyond exporting raw materials to build its industrial capacity. Speaking on the sidelines",
+   "kaynak": "MyJoyOnline · GH",
+   "grup": "MyJoyOnline · GH",
+   "alan": "myjoyonline.com",
+   "w": 0.9,
+   "kaynakUyari": "",
+   "baslikTR": "Çalışma Bakanı Rusya'yı altın, kakao ve boksitin yerel işlenmesine yatırım yapmaya çağırdı",
+   "okunur": true
+  },
+  {
+   "baslik": "Cocoa Processing Company says it inherited a US$39m loan, has not borrowed since",
+   "link": "https://3news.com/business/cocoa-processing-company-15-month-turnaround",
+   "tarih": "2026-12-06T14:18:12+00:00",
+   "ozet": "The GoldenTree maker says it is still losing money and has asked the government to help restructure the debts it has not cleared.",
+   "kaynak": "3News · GH",
+   "grup": "3News · GH",
+   "alan": "3news.com",
+   "w": 0.8,
+   "kaynakUyari": "",
+   "baslikTR": "Cocoa Processing Company, kendisine 39 milyon ABD doları tutarında bir kredi miras kaldığını ve o zamandan beri borçlanmadığını açıkladı",
+   "okunur": true
+  },
   {
    "baslik": "CPC outlines 15-month turnaround after inheriting $39m loan and GH¢245m tax debt",
    "link": "https://www.myjoyonline.com/cpc-outlines-15-month-turnaround-after-inheriting-39m-loan-and-gh%c2%a2245m-tax-debt/",
@@ -15,7 +41,7 @@
    "alan": "myjoyonline.com",
    "w": 0.9,
    "kaynakUyari": "",
-   "baslikTR": "",
+   "baslikTR": "CPC, 39 milyon dolarlık kredi ve GH¢245 milyon vergi borcunu devraldıktan sonra 15 aylık geri dönüşün ana hatlarını çiziyor",
    "okunur": true
   },
   {
@@ -28,7 +54,7 @@
    "alan": "aip.ci",
    "w": 1.0,
    "kaynakUyari": "",
-   "baslikTR": "",
+   "baslikTR": "Fildişi Sahili-AIP/ Bir kolektif, kalan stokların boşaltılması dışında kalan kakao üreticilerine 10 milyardan fazla FCFA tahsis edilmesi çağrısında bulunuyor",
    "okunur": true
   },
   {
@@ -890,19 +916,6 @@
    "okunur": true
   },
   {
-   "baslik": "Control without confiscation: How Ghana can own the chain from pit to port, and turn raw exports into jobs",
-   "link": "https://www.myjoyonline.com/control-without-confiscation-how-ghana-can-own-the-chain-from-pit-to-port-and-turn-raw-exports-into-jobs/",
-   "tarih": "2026-11-26T16:32:47+00:00",
-   "ozet": "Ghana earned about 31 billion dollars from exports in 2025, a record, yet gold alone supplied 63.1 per cent of the total, up from 38.5 per cent in 2004, and gold, cocoa and oil together supplied about 86 per cent. Behind those figures sits a young and underemp",
-   "kaynak": "MyJoyOnline · GH",
-   "grup": "MyJoyOnline · GH",
-   "alan": "myjoyonline.com",
-   "w": 0.9,
-   "kaynakUyari": "",
-   "baslikTR": "Müsaderesiz kontrol: Gana, maden ocağından limana kadar zincire nasıl sahip olabilir ve ham ihracatı istihdama nasıl dönüştürebilir?",
-   "okunur": true
-  },
-  {
    "baslik": "Cocoa Rallies as Ivorian Deliveries Lag and US Stocks Rise",
    "link": "https://cocoaradar.com/cocoa-rallies-as-ivorian-deliveries-lag-and-us-stocks-rise/",
    "tarih": "2026-11-26T10:30:32+00:00",
@@ -1297,7 +1310,7 @@
   [
    "ICCO",
    "7 haber",
-   710,
+   1057,
    "https://www.icco.org/wp-json/wp/v2/posts?per_page=20&orderby=date&order=desc&_fields=title,link,date,excerpt",
    "dogrudan",
    null,
@@ -1306,7 +1319,7 @@
   [
    "CIGHCI · Fildişi-Gana",
    "10 kayit var ama hepsi 60 gunden eski",
-   2809,
+   7816,
    "",
    "",
    null,
@@ -1315,7 +1328,7 @@
   [
    "ECA · Avrupa öğütme",
    "2 haber",
-   2089,
+   2164,
    "https://www.eurococoa.com/?s=cocoa&feed=rss2",
    "dogrudan",
    null,
@@ -1324,7 +1337,7 @@
   [
    "CAOBISCO · AB sanayi",
    "konuya uyan haber yok (20 kayit tarandi)",
-   56174,
+   57403,
    "",
    "",
    null,
@@ -1333,7 +1346,7 @@
   [
    "CocoaRadar",
    "15 haber",
-   97,
+   76,
    "https://cocoaradar.com/archive/rss/",
    "dogrudan",
    null,
@@ -1342,7 +1355,7 @@
   [
    "World Cocoa Foundation",
    "1 haber",
-   441,
+   382,
    "https://worldcocoafoundation.org/news-and-resources/resources-feed.xml",
    "onbellek",
    null,
@@ -1351,7 +1364,7 @@
   [
    "The Cocoa Post",
    "25 kayit var ama hepsi 60 gunden eski",
-   8006,
+   18014,
    "",
    "",
    null,
@@ -1360,7 +1373,7 @@
   [
    "CocoaIntel",
    "15 haber",
-   124,
+   110,
    "https://www.cocoaintel.com/feed/",
    "dogrudan",
    null,
@@ -1369,7 +1382,7 @@
   [
    "Panamir",
    "besleme tanimsiz (988 bayt, vekil)",
-   16058,
+   13917,
    "",
    "",
    null,
@@ -1378,7 +1391,7 @@
   [
    "Barchart · Softs",
    "4 haber",
-   33,
+   147,
    "https://www.barchart.com/news/rss/commodities/softs",
    "dogrudan",
    null,
@@ -1387,7 +1400,7 @@
   [
    "ConfectioneryNews",
    "5 haber",
-   46,
+   202,
    "https://www.confectionerynews.com/arc/outboundfeeds/rss/",
    "dogrudan",
    null,
@@ -1396,7 +1409,7 @@
   [
    "FoodNavigator",
    "konuya uyan haber yok (20 kayit tarandi)",
-   4671,
+   7305,
    "",
    "",
    null,
@@ -1405,7 +1418,7 @@
   [
    "Food Manufacture",
    "1 haber",
-   99,
+   374,
    "https://www.foodmanufacture.co.uk/arc/outboundfeeds/rss/",
    "dogrudan",
    null,
@@ -1414,7 +1427,7 @@
   [
    "Bakery & Snacks",
    "1 haber",
-   441,
+   270,
    "https://www.bakeryandsnacks.com/arc/outboundfeeds/rss/",
    "dogrudan",
    null,
@@ -1423,16 +1436,16 @@
   [
    "Confectionery Production",
    "9 haber",
-   6143,
+   1493,
    "https://www.confectioneryproduction.com/?s=cocoa&feed=rss2",
-   "vekil",
+   "dogrudan",
    null,
    0
   ],
   [
    "MyJoyOnline · GH",
    "22 haber",
-   177,
+   216,
    "https://www.myjoyonline.com/?s=cocoa&feed=rss2",
    "dogrudan",
    null,
@@ -1441,7 +1454,7 @@
   [
    "AIP · CI resmî ajans",
    "4 haber",
-   49018,
+   18316,
    "https://www.aip.ci/?s=cacao&feed=rss2",
    "dogrudan",
    null,
@@ -1450,7 +1463,7 @@
   [
    "Sika Finance · CI",
    "1 haber",
-   51,
+   105,
    "https://www.sikafinance.com/rss/actualites_bourse_brvm",
    "onbellek",
    null,
@@ -1459,7 +1472,7 @@
   [
    "Business in Cameroon",
    "2 haber",
-   358,
+   451,
    "https://www.businessincameroon.com/index.php/component/obrss/fullrss",
    "onbellek",
    null,
@@ -1467,8 +1480,8 @@
   ],
   [
    "Investir au Cameroun",
-   "worker: HTTP Error 500: Internal Server Err | allorigins: HTTP Error 5",
-   29002,
+   "worker: HTTP Error 500: Internal Server Err | allorigins: The read ope",
+   20703,
    "",
    "",
    null,
@@ -1476,8 +1489,8 @@
   ],
   [
    "BusinessDay · NG",
-   "besleme tanimsiz (87188 bayt, vekil)",
-   22773,
+   "besleme tanimsiz (87189 bayt, vekil)",
+   21130,
    "",
    "",
    null,
@@ -1486,16 +1499,16 @@
   [
    "Anecacao · EC",
    "1 haber",
-   6014,
+   1532,
    "https://www.anecacao.com/feed/",
-   "vekil",
+   "dogrudan",
    null,
    9
   ],
   [
    "Intl Cocoa Initiative",
    "8 haber",
-   463,
+   659,
    "https://www.cocoainitiative.org/rss.xml",
    "onbellek",
    null,
@@ -1504,7 +1517,7 @@
   [
    "Bank of Ghana",
    "konuya uyan haber yok (10 kayit tarandi)",
-   32067,
+   32228,
    "",
    "",
    null,
@@ -1512,17 +1525,17 @@
   ],
   [
    "3News · GH",
-   "4 haber",
-   1432,
+   "5 haber",
+   1186,
    "https://3news.com/tag/cocoa/feed/",
    "dogrudan",
    null,
-   45
+   44
   ],
   [
    "Asaase Radio · GH",
    "worker: HTTP Error 403: Forbidden | allorigins: The read operation tim",
-   42062,
+   46218,
    "",
    "",
    null,
@@ -1531,7 +1544,7 @@
   [
    "Ghanaian Times",
    "konuya uyan haber yok (10 kayit tarandi)",
-   6319,
+   7340,
    "",
    "",
    null,
