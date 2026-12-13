@@ -1,10 +1,23 @@
 {
- "uretim": "2026-12-13T07:30:44.623355+00:00",
+ "uretim": "2026-12-13T23:06:25.490446+00:00",
  "kaynakSayisi": 27,
  "calisanKaynak": 19,
- "haberSayisi": 101,
+ "haberSayisi": 102,
  "cevirili": true,
  "haberler": [
+  {
+   "baslik": "FAO Director-General visits cocoa, fisheries facilities in Ghana, pays tribute to country’s first president",
+   "link": "https://www.myjoyonline.com/fao-director-general-visits-cocoa-fisheries-facilities-in-ghana-pays-tribute-to-countrys-first-president/",
+   "tarih": "2026-12-13T18:24:02+00:00",
+   "ozet": "The Food and Agriculture Organization (FAO) Director-General Qu Dongyu on Thursday wrapped up a four-day visit to Ghana during which he made chocolate, met with several ministers, visited a tuna cannery and paid his respects to the country’s first president.",
+   "kaynak": "MyJoyOnline · GH",
+   "grup": "MyJoyOnline · GH",
+   "alan": "myjoyonline.com",
+   "w": 0.9,
+   "kaynakUyari": "",
+   "baslikTR": "FAO Genel Direktörü Gana'daki kakao ve balıkçılık tesislerini ziyaret etti, ülkenin ilk başkanına saygı duruşunda bulundu",
+   "okunur": true
+  },
   {
    "baslik": "Côte d’Ivoire-AIP/ Nestlé CI récompense les acteurs engagés dans la durabilité de la filière cacao",
    "link": "https://www.aip.ci/cote-divoire-aip-nestle-ci-recompense-les-acteurs-engages-dans-la-durabilite-de-la-filiere-cacao/?utm_source=rss&utm_medium=rss&utm_campaign=cote-divoire-aip-nestle-ci-recompense-les-acteurs-engages-dans-la-durabilite-de-la-filiere-cacao",
@@ -1323,7 +1336,7 @@
   [
    "ICCO",
    "7 haber",
-   1309,
+   1036,
    "https://www.icco.org/wp-json/wp/v2/posts?per_page=20&orderby=date&order=desc&_fields=title,link,date,excerpt",
    "dogrudan",
    null,
@@ -1332,7 +1345,7 @@
   [
    "CIGHCI · Fildişi-Gana",
    "10 kayit var ama hepsi 60 gunden eski",
-   6970,
+   8018,
    "",
    "",
    null,
@@ -1341,7 +1354,7 @@
   [
    "ECA · Avrupa öğütme",
    "2 haber",
-   2503,
+   2088,
    "https://www.eurococoa.com/?s=cocoa&feed=rss2",
    "dogrudan",
    null,
@@ -1350,7 +1363,7 @@
   [
    "CAOBISCO · AB sanayi",
    "konuya uyan haber yok (20 kayit tarandi)",
-   58610,
+   58347,
    "",
    "",
    null,
@@ -1359,7 +1372,7 @@
   [
    "CocoaRadar",
    "15 haber",
-   120,
+   48,
    "https://cocoaradar.com/archive/rss/",
    "dogrudan",
    null,
@@ -1368,7 +1381,7 @@
   [
    "World Cocoa Foundation",
    "2 haber",
-   544,
+   469,
    "https://worldcocoafoundation.org/news-and-resources/resources-feed.xml",
    "onbellek",
    null,
@@ -1377,7 +1390,7 @@
   [
    "The Cocoa Post",
    "1 haber",
-   1487,
+   1097,
    "https://thecocoapost.com/feed/",
    "dogrudan",
    null,
@@ -1386,7 +1399,7 @@
   [
    "CocoaIntel",
    "15 haber",
-   310,
+   82,
    "https://www.cocoaintel.com/feed/",
    "dogrudan",
    null,
@@ -1395,7 +1408,7 @@
   [
    "Panamir",
    "2 haber",
-   2628,
+   3088,
    "https://panamir.com/wp-json/wp/v2/pages?per_page=20&orderby=date&order=desc&search=cocoa&_fields=title,link,date,excerpt",
    "dogrudan",
    null,
@@ -1404,7 +1417,7 @@
   [
    "Barchart · Softs",
    "4 haber",
-   243,
+   184,
    "https://www.barchart.com/news/rss/commodities/softs",
    "dogrudan",
    null,
@@ -1413,7 +1426,7 @@
   [
    "ConfectioneryNews",
    "3 haber",
-   558,
+   225,
    "https://www.confectionerynews.com/arc/outboundfeeds/rss/",
    "dogrudan",
    null,
@@ -1422,7 +1435,7 @@
   [
    "FoodNavigator",
    "1 haber",
-   632,
+   262,
    "https://www.foodnavigator.com/arc/outboundfeeds/rss/",
    "dogrudan",
    null,
@@ -1431,7 +1444,7 @@
   [
    "Food Manufacture",
    "konuya uyan haber yok (20 kayit tarandi)",
-   8063,
+   6669,
    "",
    "",
    null,
@@ -1440,7 +1453,7 @@
   [
    "Bakery & Snacks",
    "konuya uyan haber yok (20 kayit tarandi)",
-   7720,
+   6611,
    "",
    "",
    null,
@@ -1449,7 +1462,7 @@
   [
    "Confectionery Production",
    "9 haber",
-   1518,
+   1938,
    "https://www.confectioneryproduction.com/?s=cocoa&feed=rss2",
    "dogrudan",
    null,
@@ -1457,8 +1470,8 @@
   ],
   [
    "MyJoyOnline · GH",
-   "21 haber",
-   864,
+   "22 haber",
+   220,
    "https://www.myjoyonline.com/?s=cocoa&feed=rss2",
    "dogrudan",
    null,
@@ -1467,7 +1480,7 @@
   [
    "AIP · CI resmî ajans",
    "4 haber",
-   13706,
+   15799,
    "https://www.aip.ci/?s=cacao&feed=rss2",
    "dogrudan",
    null,
@@ -1476,7 +1489,7 @@
   [
    "Sika Finance · CI",
    "worker: HTTP Error 404: Not Found | allorigins: The read operation tim",
-   33470,
+   32304,
    "",
    "",
    null,
@@ -1485,7 +1498,7 @@
   [
    "Business in Cameroon",
    "1 haber",
-   603,
+   419,
    "https://www.businessincameroon.com/index.php/component/obrss/fullrss",
    "onbellek",
    null,
@@ -1494,7 +1507,7 @@
   [
    "Investir au Cameroun",
    "1 haber",
-   639,
+   425,
    "https://www.investiraucameroun.com/index.php/component/obrss/fullrss",
    "onbellek",
    null,
@@ -1502,8 +1515,8 @@
   ],
   [
    "BusinessDay · NG",
-   "besleme tanimsiz (86782 bayt, vekil)",
-   29028,
+   "besleme tanimsiz (86781 bayt, vekil)",
+   26012,
    "",
    "",
    null,
@@ -1512,7 +1525,7 @@
   [
    "Anecacao · EC",
    "1 haber",
-   2375,
+   1988,
    "https://www.anecacao.com/feed/",
    "dogrudan",
    null,
@@ -1521,7 +1534,7 @@
   [
    "Intl Cocoa Initiative",
    "8 haber",
-   666,
+   773,
    "https://www.cocoainitiative.org/rss.xml",
    "onbellek",
    null,
@@ -1530,7 +1543,7 @@
   [
    "Bank of Ghana",
    "konuya uyan haber yok (10 kayit tarandi)",
-   31927,
+   33301,
    "",
    "",
    null,
@@ -1539,7 +1552,7 @@
   [
    "3News · GH",
    "5 haber",
-   2083,
+   1918,
    "https://3news.com/tag/cocoa/feed/",
    "dogrudan",
    null,
@@ -1548,7 +1561,7 @@
   [
    "Asaase Radio · GH",
    "worker: HTTP Error 403: Forbidden | allorigins: HTTP Error 500: Intern",
-   29476,
+   23680,
    "",
    "",
    null,
@@ -1557,7 +1570,7 @@
   [
    "Ghanaian Times",
    "1 haber",
-   3840,
+   4431,
    "https://www.ghanaiantimes.com.gh/?s=cocoa&feed=rss2",
    "dogrudan",
    null,
