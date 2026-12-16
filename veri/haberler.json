@@ -1,10 +1,101 @@
 {
- "uretim": "2026-12-16T14:52:31.854766+00:00",
+ "uretim": "2026-12-16T22:37:41.842483+00:00",
  "kaynakSayisi": 27,
- "calisanKaynak": 20,
- "haberSayisi": 112,
+ "calisanKaynak": 21,
+ "haberSayisi": 115,
  "cevirili": true,
  "haberler": [
+  {
+   "baslik": "Côte d’Ivoire-AIP/ Le Conseil du Café-Cacao place la responsabilité sociétale au cœur de son action",
+   "link": "https://www.aip.ci/cote-divoire-aip-le-conseil-du-cafe-cacao-place-la-responsabilite-societale-au-coeur-de-son-action/?utm_source=rss&utm_medium=rss&utm_campaign=cote-divoire-aip-le-conseil-du-cafe-cacao-place-la-responsabilite-societale-au-coeur-de-son-action",
+   "tarih": "2026-12-16T21:27:42+00:00",
+   "ozet": "",
+   "kaynak": "AIP · CI resmî ajans",
+   "grup": "AIP · CI resmî ajans",
+   "alan": "aip.ci",
+   "w": 1.0,
+   "kaynakUyari": "",
+   "baslikTR": "Fildişi Sahili-AIP/ Café-Cacao Konseyi, sosyal sorumluluğu eyleminin merkezine yerleştiriyor",
+   "okunur": true
+  },
+  {
+   "baslik": "Le Conseil du Café-Cacao place la responsabilité sociétale au cœur de son action",
+   "link": "https://www.aip.ci/le-conseil-du-cafe-cacao-place-la-responsabilite-societale-au-coeur-de-son-action/?utm_source=rss&utm_medium=rss&utm_campaign=le-conseil-du-cafe-cacao-place-la-responsabilite-societale-au-coeur-de-son-action",
+   "tarih": "2026-12-16T20:30:01+00:00",
+   "ozet": "",
+   "kaynak": "AIP · CI resmî ajans",
+   "grup": "AIP · CI resmî ajans",
+   "alan": "aip.ci",
+   "w": 1.0,
+   "kaynakUyari": "",
+   "baslikTR": "Café-Cacao Konseyi, sosyal sorumluluğu eyleminin merkezine yerleştiriyor",
+   "okunur": false
+  },
+  {
+   "baslik": "West African Weather Concerns Spur Short Covering in Cocoa",
+   "link": "https://www.barchart.com/story/news/9316287/west-african-weather-concerns-spur-short-covering-in-cocoa",
+   "tarih": "2026-12-16T19:22:52+00:00",
+   "ozet": "March ICE NY cocoa (CCH27 ) closed up +21 (+0.41%) on Wednesday, and March ICE London cocoa #7 (CAH27 ) closed up +82 (+1.91%). Cocoa prices recovered from early losses on Wednesday and settled higher. Some mild short covering emerged in cocoa futures Wednesda",
+   "kaynak": "Barchart · Softs",
+   "grup": "Barchart · Softs",
+   "alan": "barchart.com",
+   "w": 1.0,
+   "kaynakUyari": "",
+   "baslikTR": "Batı Afrika'daki Hava Durumu Kaygıları Kakaoda Kısa Kaplamayı Teşvik Ediyor",
+   "okunur": false
+  },
+  {
+   "baslik": "UPF paradox: Why protein bars don’t always win over chocolate",
+   "link": "https://www.foodnavigator.com/Article/2026/12/16/upf-fears-rise-across-european-consumers/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS",
+   "tarih": "2026-12-16T17:43:27+00:00",
+   "ozet": "Why are some consumers choosing chocolate over protein bars? New research reveals growing UPF fears, confusion and opportunities for food and beverage",
+   "kaynak": "FoodNavigator",
+   "grup": "FoodNavigator",
+   "alan": "foodnavigator.com",
+   "w": 0.85,
+   "kaynakUyari": "",
+   "baslikTR": "UPF paradoksu: Neden protein barları her zaman çikolataya galip gelmiyor?",
+   "okunur": true
+  },
+  {
+   "baslik": "Cocoa Prices Rebound on Short Covering",
+   "link": "https://www.barchart.com/story/news/9314308/cocoa-prices-rebound-on-short-covering",
+   "tarih": "2026-12-16T17:13:46+00:00",
+   "ozet": "March ICE NY cocoa (CCH27 ) is up +6 (+0.12%) today, and March ICE London cocoa #7 (CAH27 ) is up +82 (+1.91%). Cocoa prices recovered from early losses today and moving higher. Some mild short covering emerged in cocoa futures today on reports that seasonal H",
+   "kaynak": "Barchart · Softs",
+   "grup": "Barchart · Softs",
+   "alan": "barchart.com",
+   "w": 1.0,
+   "kaynakUyari": "",
+   "baslikTR": "Kakao Fiyatları Kısa Kapatmayla Yükselişe Geçti",
+   "okunur": false
+  },
+  {
+   "baslik": "Significant mapping gains claimed with ofi’s latest Cocoa Compass report",
+   "link": "https://www.confectioneryproduction.com/news/60681/significant-mapping-gains-claimed-with-ofis-latest-cocoa-compass-report/",
+   "tarih": "2026-12-16T15:51:01+00:00",
+   "ozet": "",
+   "kaynak": "Confectionery Production",
+   "grup": "Confectionery Production",
+   "alan": "confectioneryproduction.com",
+   "w": 0.8,
+   "kaynakUyari": "",
+   "baslikTR": "Ofi'nin en son Kakao Pusula raporuyla önemli haritalama kazanımları elde edildiği iddia edildi",
+   "okunur": true
+  },
+  {
+   "baslik": "How Ready Is ofi’s Cocoa Supply For The EUDR?",
+   "link": "https://cocoaradar.com/how-ready-is-ofis-cocoa-supply-for-the-eudr/",
+   "tarih": "2026-12-16T15:07:00+00:00",
+   "ozet": "Insight: The cocoa processor says an independent audit found its readiness systems aligned with the EU’s deforestation rules, but tts latest sustainability report leaves open how much EU-bound cocoa those checks cover",
+   "kaynak": "CocoaRadar",
+   "grup": "CocoaRadar",
+   "alan": "cocoaradar.com",
+   "w": 1.2,
+   "kaynakUyari": "CocoaRadar — ConfectioneryNews eski editoru Anthony Myers tarafindan kuruldu. Haberlerin bir kismi ucretsiz, \"Pro Intelligence Brief\" gibi derin analizler ucretli abonelik gerektirir.",
+   "baslikTR": "Ofi’nin EUDR İçin Kakao Tedariği Ne Kadar Hazır?",
+   "okunur": true
+  },
   {
    "baslik": "Ghana’s Cocobod unveils plans for cocoa community scholarships",
    "link": "https://www.confectioneryproduction.com/news/60678/ghanas-cocobod-unveils-plans-for-cocoa-community-scholarships/",
@@ -342,19 +433,6 @@
    "kaynakUyari": "",
    "baslikTR": "Kamerun: Yeni Kakao Merkezi Çiftçilere Prim Sunuyor, Hasat Sonrası Maliyetleri Karşılıyor",
    "okunur": true
-  },
-  {
-   "baslik": "Cocoa Supported by Weak Ivory Coast Cocoa Deliveries",
-   "link": "https://www.barchart.com/story/news/9278049/cocoa-supported-by-weak-ivory-coast-cocoa-deliveries",
-   "tarih": "2026-12-14T19:41:25+00:00",
-   "ozet": "March ICE NY cocoa (CCH27 ) on Monday closed up +124 (+2.40%), and March ICE London cocoa #7 (CAH27 ) closed up +42 (+0.98%). Cocoa prices rallied on reduced cocoa shipments from the Ivory Coast. Ivory Coast government data, released on Monday, showed farmers ",
-   "kaynak": "Barchart · Softs",
-   "grup": "Barchart · Softs",
-   "alan": "barchart.com",
-   "w": 1.0,
-   "kaynakUyari": "",
-   "baslikTR": "Fildişi Sahili Kakao Teslimatlarının Zayıflığıyla Desteklenen Kakao",
-   "okunur": false
   },
   {
    "baslik": "GARDJA questions government’s plan to process 100% of Ghana’s cocoa beans by 2030",
@@ -1150,19 +1228,6 @@
    "okunur": true
   },
   {
-   "baslik": "WACLI fosters sustainable cocoa production, offers viable livelihood alternative to galamsey in Wassa Amenfi",
-   "link": "https://www.myjoyonline.com/wacli-fosters-sustainable-cocoa-production-offers-viable-livelihood-alternative-to-galamsey-in-wassa-amenfi/",
-   "tarih": "2026-12-01T16:25:46+00:00",
-   "ozet": "The multi-year sustainability project is underway in the Wassa Amenfi West District of the Western Region seeking to provide a viable alternative to illegal mining, popularly known as galamsey, through sustainable cocoa production.",
-   "kaynak": "MyJoyOnline · GH",
-   "grup": "MyJoyOnline · GH",
-   "alan": "myjoyonline.com",
-   "w": 0.9,
-   "kaynakUyari": "",
-   "baslikTR": "WACLI sürdürülebilir kakao üretimini teşvik ediyor ve Wassa Amenfi'deki Galamsey'e yaşanabilir bir geçim kaynağı alternatifi sunuyor",
-   "okunur": true
-  },
-  {
    "baslik": "Education: A sustainable solution to child labour – ICI amplifies the voices of communities in Vaafla",
    "link": "https://www.cocoainitiative.org/news/education-sustainable-solution-child-labour-ici-amplifies-voices-communities-vaafla",
    "tarih": "2026-12-01T14:48:58+00:00",
@@ -1186,19 +1251,6 @@
    "w": 1.2,
    "kaynakUyari": "CocoaRadar — ConfectioneryNews eski editoru Anthony Myers tarafindan kuruldu. Haberlerin bir kismi ucretsiz, \"Pro Intelligence Brief\" gibi derin analizler ucretli abonelik gerektirir.",
    "baslikTR": "Küresel Kakao Arzının 550.000 Ton'a Ulaşmasıyla Kakao Arzı Talebi Geride Bıraktı",
-   "okunur": true
-  },
-  {
-   "baslik": "Asunafo North Farmers Union hands over WASH facilities to five schools to curb period absenteeism",
-   "link": "https://www.myjoyonline.com/asunafo-north-farmers-union-hands-over-wash-facilities-to-five-schools-to-curb-period-absenteeism/",
-   "tarih": "2026-12-01T14:02:59+00:00",
-   "ozet": "The Asunafo North Municipal Cooperative Cocoa Farmers and Marketing Union, alongside Delica Switzerland and Adom Cocoa Buying Company Limited, has modern Water, Sanitation, and Hygiene (WASH) facilities equipped with secure, private changing rooms to combat me",
-   "kaynak": "MyJoyOnline · GH",
-   "grup": "MyJoyOnline · GH",
-   "alan": "myjoyonline.com",
-   "w": 0.9,
-   "kaynakUyari": "",
-   "baslikTR": "Asunafo Kuzey Çiftçiler Birliği, dönemsel devamsızlığı azaltmak için WASH tesislerini beş okula devretti",
    "okunur": true
   },
   {
@@ -1264,19 +1316,6 @@
    "w": 0.8,
    "kaynakUyari": "",
    "baslikTR": "Gana tarım grubu ücretsiz kakao mahsulü gübre kampanyasını memnuniyetle karşıladı",
-   "okunur": true
-  },
-  {
-   "baslik": "From the Amazon to the Factory Floor",
-   "link": "https://cocoaradar.com/from-the-amazon-to-the-factory-floor/",
-   "tarih": "2026-11-27T15:49:45+00:00",
-   "ozet": "Follow editor Anthony Myers's journey from the forests to the factory as he traces Machu Picchu Foods' supply chain",
-   "kaynak": "CocoaRadar",
-   "grup": "CocoaRadar",
-   "alan": "cocoaradar.com",
-   "w": 1.2,
-   "kaynakUyari": "CocoaRadar — ConfectioneryNews eski editoru Anthony Myers tarafindan kuruldu. Haberlerin bir kismi ucretsiz, \"Pro Intelligence Brief\" gibi derin analizler ucretli abonelik gerektirir.",
-   "baslikTR": "Amazon'dan Fabrika Katına",
    "okunur": true
   },
   {
@@ -1466,7 +1505,7 @@
   [
    "ICCO",
    "7 haber",
-   984,
+   954,
    "https://www.icco.org/wp-json/wp/v2/posts?per_page=20&orderby=date&order=desc&_fields=title,link,date,excerpt",
    "dogrudan",
    null,
@@ -1475,7 +1514,7 @@
   [
    "CIGHCI · Fildişi-Gana",
    "10 kayit var ama hepsi 60 gunden eski",
-   10638,
+   8080,
    "",
    "",
    null,
@@ -1484,7 +1523,7 @@
   [
    "ECA · Avrupa öğütme",
    "2 haber",
-   2531,
+   2089,
    "https://www.eurococoa.com/?s=cocoa&feed=rss2",
    "dogrudan",
    null,
@@ -1493,7 +1532,7 @@
   [
    "CAOBISCO · AB sanayi",
    "konuya uyan haber yok (20 kayit tarandi)",
-   58064,
+   57839,
    "",
    "",
    null,
@@ -1502,7 +1541,7 @@
   [
    "CocoaRadar",
    "15 haber",
-   194,
+   166,
    "https://cocoaradar.com/archive/rss/",
    "dogrudan",
    null,
@@ -1511,7 +1550,7 @@
   [
    "World Cocoa Foundation",
    "6 haber",
-   478,
+   529,
    "https://worldcocoafoundation.org/news-and-resources/resources-feed.xml",
    "onbellek",
    null,
@@ -1520,7 +1559,7 @@
   [
    "The Cocoa Post",
    "3 haber",
-   1376,
+   1830,
    "https://thecocoapost.com/feed/",
    "dogrudan",
    null,
@@ -1529,7 +1568,7 @@
   [
    "CocoaIntel",
    "15 haber",
-   461,
+   226,
    "https://www.cocoaintel.com/feed/",
    "dogrudan",
    null,
@@ -1538,7 +1577,7 @@
   [
    "Panamir",
    "2 haber",
-   3138,
+   2820,
    "https://panamir.com/wp-json/wp/v2/pages?per_page=20&orderby=date&order=desc&search=cocoa&_fields=title,link,date,excerpt",
    "dogrudan",
    null,
@@ -1547,7 +1586,7 @@
   [
    "Barchart · Softs",
    "4 haber",
-   196,
+   216,
    "https://www.barchart.com/news/rss/commodities/softs",
    "dogrudan",
    null,
@@ -1556,7 +1595,7 @@
   [
    "ConfectioneryNews",
    "3 haber",
-   599,
+   208,
    "https://www.confectionerynews.com/arc/outboundfeeds/rss/",
    "dogrudan",
    null,
@@ -1564,17 +1603,17 @@
   ],
   [
    "FoodNavigator",
-   "konuya uyan haber yok (20 kayit tarandi)",
-   7073,
-   "",
-   "",
+   "1 haber",
+   255,
+   "https://www.foodnavigator.com/arc/outboundfeeds/rss/",
+   "dogrudan",
    null,
    0
   ],
   [
    "Food Manufacture",
    "konuya uyan haber yok (20 kayit tarandi)",
-   8262,
+   8619,
    "",
    "",
    null,
@@ -1583,7 +1622,7 @@
   [
    "Bakery & Snacks",
    "1 haber",
-   401,
+   366,
    "https://www.bakeryandsnacks.com/arc/outboundfeeds/rss/",
    "dogrudan",
    null,
@@ -1591,8 +1630,8 @@
   ],
   [
    "Confectionery Production",
-   "11 haber",
-   1576,
+   "12 haber",
+   1402,
    "https://www.confectioneryproduction.com/?s=cocoa&feed=rss2",
    "dogrudan",
    null,
@@ -1600,8 +1639,8 @@
   ],
   [
    "MyJoyOnline · GH",
-   "22 haber",
-   980,
+   "20 haber",
+   295,
    "https://www.myjoyonline.com/?s=cocoa&feed=rss2",
    "dogrudan",
    null,
@@ -1609,8 +1648,8 @@
   ],
   [
    "AIP · CI resmî ajans",
-   "5 haber",
-   12558,
+   "7 haber",
+   13369,
    "https://www.aip.ci/?s=cacao&feed=rss2",
    "dogrudan",
    null,
@@ -1619,7 +1658,7 @@
   [
    "Sika Finance · CI",
    "1 haber",
-   700,
+   510,
    "https://www.sikafinance.com/rss/actualites_bourse_brvm",
    "onbellek",
    null,
@@ -1628,7 +1667,7 @@
   [
    "Business in Cameroon",
    "2 haber",
-   553,
+   713,
    "https://www.businessincameroon.com/index.php/component/obrss/fullrss",
    "onbellek",
    null,
@@ -1637,7 +1676,7 @@
   [
    "Investir au Cameroun",
    "1 haber",
-   658,
+   492,
    "https://www.investiraucameroun.com/index.php/component/obrss/fullrss",
    "onbellek",
    null,
@@ -1645,8 +1684,8 @@
   ],
   [
    "BusinessDay · NG",
-   "besleme tanimsiz (88653 bayt, vekil)",
-   71358,
+   "besleme tanimsiz (88810 bayt, vekil)",
+   23244,
    "",
    "",
    null,
@@ -1655,7 +1694,7 @@
   [
    "Anecacao · EC",
    "1 haber",
-   1717,
+   1558,
    "https://www.anecacao.com/feed/",
    "dogrudan",
    null,
@@ -1664,7 +1703,7 @@
   [
    "Intl Cocoa Initiative",
    "8 haber",
-   699,
+   682,
    "https://www.cocoainitiative.org/rss.xml",
    "onbellek",
    null,
@@ -1673,7 +1712,7 @@
   [
    "Bank of Ghana",
    "konuya uyan haber yok (10 kayit tarandi)",
-   33703,
+   28377,
    "",
    "",
    null,
@@ -1682,7 +1721,7 @@
   [
    "3News · GH",
    "5 haber",
-   2370,
+   2216,
    "https://3news.com/tag/cocoa/feed/",
    "dogrudan",
    null,
@@ -1690,8 +1729,8 @@
   ],
   [
    "Asaase Radio · GH",
-   "worker: HTTP Error 403: Forbidden | allorigins: The read operation tim",
-   32270,
+   "worker: HTTP Error 403: Forbidden | allorigins: HTTP Error 500: Intern",
+   13881,
    "",
    "",
    null,
@@ -1700,7 +1739,7 @@
   [
    "Ghanaian Times",
    "2 haber",
-   837,
+   4458,
    "https://www.ghanaiantimes.com.gh/?s=cocoa&feed=rss2",
    "dogrudan",
    null,
