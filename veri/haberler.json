@@ -1,10 +1,49 @@
 {
- "uretim": "2026-12-17T09:40:00.789908+00:00",
+ "uretim": "2026-12-17T16:02:34.859325+00:00",
  "kaynakSayisi": 27,
  "calisanKaynak": 21,
- "haberSayisi": 115,
+ "haberSayisi": 116,
  "cevirili": true,
  "haberler": [
+  {
+   "baslik": "Mondelēz gets head start on Easter 2027",
+   "link": "https://www.confectionerynews.com/Article/2026/12/17/mondelez-unveils-easter-2027-range-with-cadbury-and-toblerone-chocolate-eggs/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS",
+   "tarih": "2026-12-17T15:32:50+00:00",
+   "ozet": "Mondelēz unveils its Easter 2027 confectionery range, featuring Cadbury and Toblerone chocolate eggs, in innovative flavours and sharing treats.",
+   "kaynak": "ConfectioneryNews",
+   "grup": "ConfectioneryNews",
+   "alan": "confectionerynews.com",
+   "w": 1.0,
+   "kaynakUyari": "",
+   "baslikTR": "Mondelēz Paskalya 2027'ye önde başladı",
+   "okunur": true
+  },
+  {
+   "baslik": "Possible Leadership Change at Côte d’Ivoire’s Cocoa Regulator and a US Lawsuit Against Nestlé",
+   "link": "https://cocoaradar.com/possible-leadership-change-at-cote-divoires-cocoa-regulator-and-a-us-lawsuit-against-nestle/",
+   "tarih": "2026-12-17T15:18:02+00:00",
+   "ozet": "Follow the data: Ecorigine founder Ismaël Koné has been named as a possible successor at the Conseil du Café-Cacao, while a former Nestlé USA employee is suing over the December data breach",
+   "kaynak": "CocoaRadar",
+   "grup": "CocoaRadar",
+   "alan": "cocoaradar.com",
+   "w": 1.2,
+   "kaynakUyari": "CocoaRadar — ConfectioneryNews eski editoru Anthony Myers tarafindan kuruldu. Haberlerin bir kismi ucretsiz, \"Pro Intelligence Brief\" gibi derin analizler ucretli abonelik gerektirir.",
+   "baslikTR": "Fildişi Sahili Kakao Düzenleme Kurumunda Olası Liderlik Değişikliği ve ABD'de Nestlé'ye Açılan Dava",
+   "okunur": true
+  },
+  {
+   "baslik": "European Cocoa Forum 2028",
+   "link": "https://www.eurococoa.com/events/european-cocoa-forum-2028/",
+   "tarih": "2026-12-17T13:22:12+00:00",
+   "ozet": "",
+   "kaynak": "ECA · Avrupa öğütme",
+   "grup": "ECA · Avrupa öğütme",
+   "alan": "eurococoa.com",
+   "w": 1.35,
+   "kaynakUyari": "ECA — Grind Stats raporlari herkese acik PDF olarak yayimlanir; Trade MasterTable, EU Regulatory Update ve fact sheet gibi araclar UYELERE ozeldir. Q3 2026 ogutme verisi 15 Ekim 2026, Q4 verisi 21 Ocak 2027 tarihinde yayimlanacak.",
+   "baslikTR": "Avrupa Kakao Forumu 2028",
+   "okunur": false
+  },
   {
    "baslik": "USDA forecasts record 191.6 million-bag coffee crop and cuts stocks outlook (16 December 2026)",
    "link": "https://www.cocoaintel.com/usda-forecasts-record-191-6-million-bag-coffee-crop-and-cuts-stocks-outlook-16-december-2026/",
@@ -88,10 +127,10 @@
    "link": "https://www.foodnavigator.com/Article/2026/12/16/upf-fears-rise-across-european-consumers/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS",
    "tarih": "2026-12-16T17:43:27+00:00",
    "ozet": "Why are some consumers choosing chocolate over protein bars? New research reveals growing UPF fears, confusion and opportunities for food and beverage",
-   "kaynak": "FoodNavigator",
-   "grup": "FoodNavigator",
+   "kaynak": "ConfectioneryNews",
+   "grup": "ConfectioneryNews",
    "alan": "foodnavigator.com",
-   "w": 0.85,
+   "w": 1.0,
    "kaynakUyari": "",
    "baslikTR": "UPF paradoksu: Neden protein barları her zaman çikolataya galip gelmiyor?",
    "okunur": true
@@ -1215,19 +1254,6 @@
    "okunur": true
   },
   {
-   "baslik": "Holiday candy gets a fresh twist as shoppers seek value",
-   "link": "https://www.foodnavigator.com/Article/2026/12/02/2026-holiday-candy-and-chocolate-new-seasonal-products/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS",
-   "tarih": "2026-12-02T11:28:33+00:00",
-   "ozet": "Explore 2026 holiday candy and chocolate launches, from festive shapes and peppermint twists to nostalgic treats, advent calendars and giftable assortments.",
-   "kaynak": "ConfectioneryNews",
-   "grup": "ConfectioneryNews",
-   "alan": "foodnavigator.com",
-   "w": 1.0,
-   "kaynakUyari": "",
-   "baslikTR": "Tatil şekerleri, alışveriş yapanların değer arayışıyla yeni bir boyut kazanıyor",
-   "okunur": true
-  },
-  {
    "baslik": "Education: A sustainable solution to child labour – ICI amplifies the voices of communities in Vaafla",
    "link": "https://www.cocoainitiative.org/news/education-sustainable-solution-child-labour-ici-amplifies-voices-communities-vaafla",
    "tarih": "2026-12-01T14:48:58+00:00",
@@ -1290,19 +1316,6 @@
    "w": 0.9,
    "kaynakUyari": "",
    "baslikTR": "İlgi beyanları için çağrı: Vakfın tedarikçileri ve hizmet sağlayıcılarının veri tabanının güncellenmesi BURADAN",
-   "okunur": true
-  },
-  {
-   "baslik": "Cocoa’s Fragmented Data Problem",
-   "link": "https://cocoaradar.com/cocoas-fragmented-data-problem/",
-   "tarih": "2026-11-30T15:30:00+00:00",
-   "ozet": "Comment: London and New York can tell us what cocoa futures are worth. Finding out what farmers were paid or where a buyer’s beans were grown takes a different kind of evidence",
-   "kaynak": "CocoaRadar",
-   "grup": "CocoaRadar",
-   "alan": "cocoaradar.com",
-   "w": 1.2,
-   "kaynakUyari": "CocoaRadar — ConfectioneryNews eski editoru Anthony Myers tarafindan kuruldu. Haberlerin bir kismi ucretsiz, \"Pro Intelligence Brief\" gibi derin analizler ucretli abonelik gerektirir.",
-   "baslikTR": "Cocoa'nın Parçalanmış Veri Sorunu",
    "okunur": true
   },
   {
@@ -1505,7 +1518,7 @@
   [
    "ICCO",
    "7 haber",
-   1040,
+   978,
    "https://www.icco.org/wp-json/wp/v2/posts?per_page=20&orderby=date&order=desc&_fields=title,link,date,excerpt",
    "dogrudan",
    null,
@@ -1514,7 +1527,7 @@
   [
    "CIGHCI · Fildişi-Gana",
    "10 kayit var ama hepsi 60 gunden eski",
-   7415,
+   7918,
    "",
    "",
    null,
@@ -1522,17 +1535,17 @@
   ],
   [
    "ECA · Avrupa öğütme",
-   "2 haber",
-   2767,
+   "3 haber",
+   2291,
    "https://www.eurococoa.com/?s=cocoa&feed=rss2",
    "dogrudan",
    null,
-   8
+   7
   ],
   [
    "CAOBISCO · AB sanayi",
    "konuya uyan haber yok (20 kayit tarandi)",
-   60440,
+   60856,
    "",
    "",
    null,
@@ -1541,7 +1554,7 @@
   [
    "CocoaRadar",
    "15 haber",
-   132,
+   153,
    "https://cocoaradar.com/archive/rss/",
    "dogrudan",
    null,
@@ -1550,7 +1563,7 @@
   [
    "World Cocoa Foundation",
    "6 haber",
-   858,
+   587,
    "https://worldcocoafoundation.org/news-and-resources/resources-feed.xml",
    "onbellek",
    null,
@@ -1559,7 +1572,7 @@
   [
    "The Cocoa Post",
    "3 haber",
-   1149,
+   2115,
    "https://thecocoapost.com/feed/",
    "dogrudan",
    null,
@@ -1568,7 +1581,7 @@
   [
    "CocoaIntel",
    "15 haber",
-   432,
+   303,
    "https://www.cocoaintel.com/feed/",
    "dogrudan",
    null,
@@ -1577,7 +1590,7 @@
   [
    "Panamir",
    "2 haber",
-   2443,
+   2588,
    "https://panamir.com/wp-json/wp/v2/pages?per_page=20&orderby=date&order=desc&search=cocoa&_fields=title,link,date,excerpt",
    "dogrudan",
    null,
@@ -1586,7 +1599,7 @@
   [
    "Barchart · Softs",
    "4 haber",
-   258,
+   211,
    "https://www.barchart.com/news/rss/commodities/softs",
    "dogrudan",
    null,
@@ -1594,8 +1607,8 @@
   ],
   [
    "ConfectioneryNews",
-   "3 haber",
-   661,
+   "4 haber",
+   612,
    "https://www.confectionerynews.com/arc/outboundfeeds/rss/",
    "dogrudan",
    null,
@@ -1604,7 +1617,7 @@
   [
    "FoodNavigator",
    "1 haber",
-   207,
+   147,
    "https://www.foodnavigator.com/arc/outboundfeeds/rss/",
    "dogrudan",
    null,
@@ -1613,7 +1626,7 @@
   [
    "Food Manufacture",
    "konuya uyan haber yok (20 kayit tarandi)",
-   8263,
+   8532,
    "",
    "",
    null,
@@ -1622,7 +1635,7 @@
   [
    "Bakery & Snacks",
    "1 haber",
-   655,
+   627,
    "https://www.bakeryandsnacks.com/arc/outboundfeeds/rss/",
    "dogrudan",
    null,
@@ -1631,7 +1644,7 @@
   [
    "Confectionery Production",
    "12 haber",
-   2208,
+   2818,
    "https://www.confectioneryproduction.com/?s=cocoa&feed=rss2",
    "dogrudan",
    null,
@@ -1640,7 +1653,7 @@
   [
    "MyJoyOnline · GH",
    "20 haber",
-   1045,
+   435,
    "https://www.myjoyonline.com/?s=cocoa&feed=rss2",
    "dogrudan",
    null,
@@ -1649,7 +1662,7 @@
   [
    "AIP · CI resmî ajans",
    "7 haber",
-   15931,
+   18478,
    "https://www.aip.ci/?s=cacao&feed=rss2",
    "dogrudan",
    null,
@@ -1658,7 +1671,7 @@
   [
    "Sika Finance · CI",
    "1 haber",
-   872,
+   649,
    "https://www.sikafinance.com/rss/actualites_bourse_brvm",
    "onbellek",
    null,
@@ -1667,7 +1680,7 @@
   [
    "Business in Cameroon",
    "1 haber",
-   842,
+   431,
    "https://www.businessincameroon.com/index.php/component/obrss/fullrss",
    "onbellek",
    null,
@@ -1676,7 +1689,7 @@
   [
    "Investir au Cameroun",
    "1 haber",
-   755,
+   538,
    "https://www.investiraucameroun.com/index.php/component/obrss/fullrss",
    "onbellek",
    null,
@@ -1684,8 +1697,8 @@
   ],
   [
    "BusinessDay · NG",
-   "besleme tanimsiz (88809 bayt, vekil)",
-   60468,
+   "besleme tanimsiz (89167 bayt, vekil)",
+   55909,
    "",
    "",
    null,
@@ -1694,7 +1707,7 @@
   [
    "Anecacao · EC",
    "1 haber",
-   2138,
+   4670,
    "https://www.anecacao.com/feed/",
    "dogrudan",
    null,
@@ -1703,7 +1716,7 @@
   [
    "Intl Cocoa Initiative",
    "8 haber",
-   842,
+   685,
    "https://www.cocoainitiative.org/rss.xml",
    "onbellek",
    null,
@@ -1712,7 +1725,7 @@
   [
    "Bank of Ghana",
    "konuya uyan haber yok (10 kayit tarandi)",
-   38849,
+   32574,
    "",
    "",
    null,
@@ -1721,7 +1734,7 @@
   [
    "3News · GH",
    "5 haber",
-   2767,
+   3676,
    "https://3news.com/tag/cocoa/feed/",
    "dogrudan",
    null,
@@ -1730,7 +1743,7 @@
   [
    "Asaase Radio · GH",
    "worker: HTTP Error 403: Forbidden | allorigins: The read operation tim",
-   31473,
+   32307,
    "",
    "",
    null,
@@ -1739,7 +1752,7 @@
   [
    "Ghanaian Times",
    "2 haber",
-   4035,
+   3984,
    "https://www.ghanaiantimes.com.gh/?s=cocoa&feed=rss2",
    "dogrudan",
    null,
