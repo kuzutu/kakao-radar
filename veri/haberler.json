@@ -1,10 +1,23 @@
 {
- "uretim": "2026-12-18T21:22:24.172108+00:00",
+ "uretim": "2026-12-19T00:23:40.963492+00:00",
  "kaynakSayisi": 27,
  "calisanKaynak": 18,
  "haberSayisi": 113,
  "cevirili": true,
  "haberler": [
+  {
+   "baslik": "Côte d’Ivoire-AIP / Café-cacao : les exportateurs nationaux suspendent leur participation aux activités de l’OIA",
+   "link": "https://www.aip.ci/cote-divoire-aip-cafe-cacao-les-exportateurs-nationaux-suspendent-leur-participation-aux-activites-de-loia/?utm_source=rss&utm_medium=rss&utm_campaign=cote-divoire-aip-cafe-cacao-les-exportateurs-nationaux-suspendent-leur-participation-aux-activites-de-loia",
+   "tarih": "2026-12-18T23:09:40+00:00",
+   "ozet": "",
+   "kaynak": "AIP · CI resmî ajans",
+   "grup": "AIP · CI resmî ajans",
+   "alan": "aip.ci",
+   "w": 1.0,
+   "kaynakUyari": "",
+   "baslikTR": "Fildişi Sahili-AIP / Kahve-kakao: ulusal ihracatçılar OIA faaliyetlerine katılımlarını askıya aldı",
+   "okunur": true
+  },
   {
    "baslik": "Cocoa Prices Rally on West African Weather Concerns",
    "link": "https://www.barchart.com/story/news/9354500/cocoa-prices-rally-on-west-african-weather-concerns",
@@ -341,19 +354,6 @@
    "w": 1.0,
    "kaynakUyari": "",
    "baslikTR": "Fildişi Sahili-AIP / Kakao krizi: LIDOPA, üretim alanlarındaki sosyal sonuçlar konusunda uyardı",
-   "okunur": true
-  },
-  {
-   "baslik": "Côte d’Ivoire-AIP / Crise dans la filière café-cacao : des producteurs et coopératives adoptent des résolutions pour une sortie de crise",
-   "link": "https://www.aip.ci/cote-divoire-aip-crise-dans-la-filiere-cafe-cacao-des-producteurs-et-cooperatives-adoptent-des-resolutions-pour-une-sortie-de-crise/?utm_source=rss&utm_medium=rss&utm_campaign=cote-divoire-aip-crise-dans-la-filiere-cafe-cacao-des-producteurs-et-cooperatives-adoptent-des-resolutions-pour-une-sortie-de-crise",
-   "tarih": "2026-12-16T10:25:55+00:00",
-   "ozet": "",
-   "kaynak": "AIP · CI resmî ajans",
-   "grup": "AIP · CI resmî ajans",
-   "alan": "aip.ci",
-   "w": 1.0,
-   "kaynakUyari": "",
-   "baslikTR": "Fildişi Sahili-AIP / Kahve-kakao sektöründe kriz: Üreticiler ve kooperatifler krizi sonlandıracak kararlar alıyor",
    "okunur": true
   },
   {
@@ -1479,7 +1479,7 @@
   [
    "ICCO",
    "7 haber",
-   1135,
+   855,
    "https://www.icco.org/wp-json/wp/v2/posts?per_page=20&orderby=date&order=desc&_fields=title,link,date,excerpt",
    "dogrudan",
    null,
@@ -1488,7 +1488,7 @@
   [
    "CIGHCI · Fildişi-Gana",
    "10 kayit var ama hepsi 60 gunden eski",
-   6934,
+   7731,
    "",
    "",
    null,
@@ -1497,7 +1497,7 @@
   [
    "ECA · Avrupa öğütme",
    "3 haber",
-   2623,
+   2090,
    "https://www.eurococoa.com/?s=cocoa&feed=rss2",
    "dogrudan",
    null,
@@ -1506,7 +1506,7 @@
   [
    "CAOBISCO · AB sanayi",
    "konuya uyan haber yok (20 kayit tarandi)",
-   58702,
+   58271,
    "",
    "",
    null,
@@ -1515,7 +1515,7 @@
   [
    "CocoaRadar",
    "15 haber",
-   94,
+   206,
    "https://cocoaradar.com/archive/rss/",
    "dogrudan",
    null,
@@ -1524,7 +1524,7 @@
   [
    "World Cocoa Foundation",
    "6 haber",
-   681,
+   453,
    "https://worldcocoafoundation.org/news-and-resources/resources-feed.xml",
    "onbellek",
    null,
@@ -1533,7 +1533,7 @@
   [
    "The Cocoa Post",
    "3 haber",
-   1096,
+   976,
    "https://thecocoapost.com/feed/",
    "dogrudan",
    null,
@@ -1542,7 +1542,7 @@
   [
    "CocoaIntel",
    "15 haber",
-   131,
+   368,
    "https://www.cocoaintel.com/feed/",
    "dogrudan",
    null,
@@ -1551,7 +1551,7 @@
   [
    "Panamir",
    "2 haber",
-   2961,
+   2232,
    "https://panamir.com/wp-json/wp/v2/pages?per_page=20&orderby=date&order=desc&search=cocoa&_fields=title,link,date,excerpt",
    "dogrudan",
    null,
@@ -1560,7 +1560,7 @@
   [
    "Barchart · Softs",
    "4 haber",
-   125,
+   153,
    "https://www.barchart.com/news/rss/commodities/softs",
    "dogrudan",
    null,
@@ -1569,7 +1569,7 @@
   [
    "ConfectioneryNews",
    "5 haber",
-   207,
+   261,
    "https://www.confectionerynews.com/arc/outboundfeeds/rss/",
    "dogrudan",
    null,
@@ -1578,7 +1578,7 @@
   [
    "FoodNavigator",
    "2 haber",
-   203,
+   572,
    "https://www.foodnavigator.com/arc/outboundfeeds/rss/",
    "dogrudan",
    null,
@@ -1587,7 +1587,7 @@
   [
    "Food Manufacture",
    "konuya uyan haber yok (20 kayit tarandi)",
-   8331,
+   7168,
    "",
    "",
    null,
@@ -1596,7 +1596,7 @@
   [
    "Bakery & Snacks",
    "2 haber",
-   763,
+   525,
    "https://www.bakeryandsnacks.com/arc/outboundfeeds/rss/",
    "dogrudan",
    null,
@@ -1605,7 +1605,7 @@
   [
    "Confectionery Production",
    "12 haber",
-   1435,
+   1299,
    "https://www.confectioneryproduction.com/?s=cocoa&feed=rss2",
    "dogrudan",
    null,
@@ -1614,7 +1614,7 @@
   [
    "MyJoyOnline · GH",
    "21 haber",
-   1057,
+   215,
    "https://www.myjoyonline.com/?s=cocoa&feed=rss2",
    "dogrudan",
    null,
@@ -1623,16 +1623,16 @@
   [
    "AIP · CI resmî ajans",
    "5 haber",
-   35890,
+   7979,
    "https://www.aip.ci/?s=cacao&feed=rss2",
-   "vekil",
+   "dogrudan",
    null,
    0
   ],
   [
    "Sika Finance · CI",
-   "worker: HTTP Error 404: Not Found | allorigins: The read operation tim",
-   32827,
+   "besleme tanimsiz (17492 bayt, vekil)",
+   5386,
    "",
    "",
    null,
@@ -1640,8 +1640,8 @@
   ],
   [
    "Business in Cameroon",
-   "besleme tanimsiz (187038 bayt, vekil)",
-   18738,
+   "besleme tanimsiz (186950 bayt, vekil)",
+   7094,
    "",
    "",
    null,
@@ -1649,8 +1649,8 @@
   ],
   [
    "Investir au Cameroun",
-   "worker: HTTP Error 500: Internal Server Err | allorigins: The read ope",
-   21886,
+   "besleme tanimsiz (5 bayt, vekil)",
+   5628,
    "",
    "",
    null,
@@ -1659,7 +1659,7 @@
   [
    "BusinessDay · NG",
    "besleme tanimsiz (90830 bayt, vekil)",
-   27875,
+   27675,
    "",
    "",
    null,
@@ -1668,16 +1668,16 @@
   [
    "Anecacao · EC",
    "1 haber",
-   4919,
+   1593,
    "https://www.anecacao.com/feed/",
-   "vekil",
+   "dogrudan",
    null,
    9
   ],
   [
    "Intl Cocoa Initiative",
    "8 haber",
-   802,
+   842,
    "https://www.cocoainitiative.org/rss.xml",
    "onbellek",
    null,
@@ -1686,7 +1686,7 @@
   [
    "Bank of Ghana",
    "konuya uyan haber yok (10 kayit tarandi)",
-   38607,
+   28383,
    "",
    "",
    null,
@@ -1695,7 +1695,7 @@
   [
    "3News · GH",
    "5 haber",
-   1843,
+   1593,
    "https://3news.com/tag/cocoa/feed/",
    "dogrudan",
    null,
@@ -1703,8 +1703,8 @@
   ],
   [
    "Asaase Radio · GH",
-   "besleme tanimsiz (5623 bayt, vekil)",
-   12490,
+   "besleme tanimsiz (5806 bayt, vekil)",
+   771,
    "",
    "",
    null,
@@ -1713,9 +1713,9 @@
   [
    "Ghanaian Times",
    "2 haber",
-   1001908,
+   4835,
    "https://www.ghanaiantimes.com.gh/?s=cocoa&feed=rss2",
-   "vekil",
+   "dogrudan",
    null,
    0
   ]
