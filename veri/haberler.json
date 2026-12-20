@@ -1,5 +1,5 @@
 {
- "uretim": "2026-12-20T02:07:35.887773+00:00",
+ "uretim": "2026-12-20T07:58:38.842282+00:00",
  "kaynakSayisi": 27,
  "calisanKaynak": 18,
  "haberSayisi": 113,
@@ -1479,7 +1479,7 @@
   [
    "ICCO",
    "7 haber",
-   735,
+   1145,
    "https://www.icco.org/wp-json/wp/v2/posts?per_page=20&orderby=date&order=desc&_fields=title,link,date,excerpt",
    "dogrudan",
    null,
@@ -1488,7 +1488,7 @@
   [
    "CIGHCI · Fildişi-Gana",
    "10 kayit var ama hepsi 60 gunden eski",
-   2999,
+   7820,
    "",
    "",
    null,
@@ -1497,7 +1497,7 @@
   [
    "ECA · Avrupa öğütme",
    "3 haber",
-   1887,
+   2495,
    "https://www.eurococoa.com/?s=cocoa&feed=rss2",
    "dogrudan",
    null,
@@ -1506,7 +1506,7 @@
   [
    "CAOBISCO · AB sanayi",
    "konuya uyan haber yok (20 kayit tarandi)",
-   56067,
+   59885,
    "",
    "",
    null,
@@ -1515,7 +1515,7 @@
   [
    "CocoaRadar",
    "15 haber",
-   119,
+   276,
    "https://cocoaradar.com/archive/rss/",
    "dogrudan",
    null,
@@ -1524,7 +1524,7 @@
   [
    "World Cocoa Foundation",
    "6 haber",
-   414,
+   501,
    "https://worldcocoafoundation.org/news-and-resources/resources-feed.xml",
    "onbellek",
    null,
@@ -1533,7 +1533,7 @@
   [
    "The Cocoa Post",
    "3 haber",
-   1127,
+   1737,
    "https://thecocoapost.com/feed/",
    "dogrudan",
    null,
@@ -1542,7 +1542,7 @@
   [
    "CocoaIntel",
    "15 haber",
-   69,
+   444,
    "https://www.cocoaintel.com/feed/",
    "dogrudan",
    null,
@@ -1551,7 +1551,7 @@
   [
    "Panamir",
    "2 haber",
-   2318,
+   2665,
    "https://panamir.com/wp-json/wp/v2/pages?per_page=20&orderby=date&order=desc&search=cocoa&_fields=title,link,date,excerpt",
    "dogrudan",
    null,
@@ -1560,7 +1560,7 @@
   [
    "Barchart · Softs",
    "4 haber",
-   28,
+   210,
    "https://www.barchart.com/news/rss/commodities/softs",
    "dogrudan",
    null,
@@ -1569,7 +1569,7 @@
   [
    "ConfectioneryNews",
    "5 haber",
-   211,
+   586,
    "https://www.confectionerynews.com/arc/outboundfeeds/rss/",
    "dogrudan",
    null,
@@ -1578,7 +1578,7 @@
   [
    "FoodNavigator",
    "2 haber",
-   66,
+   252,
    "https://www.foodnavigator.com/arc/outboundfeeds/rss/",
    "dogrudan",
    null,
@@ -1587,7 +1587,7 @@
   [
    "Food Manufacture",
    "konuya uyan haber yok (20 kayit tarandi)",
-   7785,
+   7378,
    "",
    "",
    null,
@@ -1596,7 +1596,7 @@
   [
    "Bakery & Snacks",
    "2 haber",
-   171,
+   353,
    "https://www.bakeryandsnacks.com/arc/outboundfeeds/rss/",
    "dogrudan",
    null,
@@ -1605,16 +1605,16 @@
   [
    "Confectionery Production",
    "12 haber",
-   6974,
+   2165,
    "https://www.confectioneryproduction.com/?s=cocoa&feed=rss2",
-   "vekil",
+   "dogrudan",
    null,
    0
   ],
   [
    "MyJoyOnline · GH",
    "21 haber",
-   776,
+   411,
    "https://www.myjoyonline.com/?s=cocoa&feed=rss2",
    "dogrudan",
    null,
@@ -1623,7 +1623,7 @@
   [
    "AIP · CI resmî ajans",
    "5 haber",
-   7826,
+   21703,
    "https://www.aip.ci/?s=cacao&feed=rss2",
    "dogrudan",
    null,
@@ -1631,8 +1631,8 @@
   ],
   [
    "Sika Finance · CI",
-   "worker: HTTP Error 404: Not Found | allorigins: HTTP Error 500: Intern",
-   17354,
+   "worker: HTTP Error 404: Not Found | allorigins: The read operation tim",
+   30529,
    "",
    "",
    null,
@@ -1640,8 +1640,8 @@
   ],
   [
    "Business in Cameroon",
-   "besleme tanimsiz (187033 bayt, vekil)",
-   20987,
+   "besleme tanimsiz (187017 bayt, vekil)",
+   23301,
    "",
    "",
    null,
@@ -1649,8 +1649,8 @@
   ],
   [
    "Investir au Cameroun",
-   "besleme tanimsiz (5 bayt, vekil)",
-   7543,
+   "worker: HTTP Error 500: Internal Server Err | allorigins: The read ope",
+   21446,
    "",
    "",
    null,
@@ -1658,8 +1658,8 @@
   ],
   [
    "BusinessDay · NG",
-   "besleme tanimsiz (90832 bayt, vekil)",
-   24020,
+   "besleme tanimsiz (90833 bayt, vekil)",
+   23600,
    "",
    "",
    null,
@@ -1668,16 +1668,16 @@
   [
    "Anecacao · EC",
    "1 haber",
-   5117,
+   2355,
    "https://www.anecacao.com/feed/",
-   "vekil",
+   "dogrudan",
    null,
    9
   ],
   [
    "Intl Cocoa Initiative",
    "8 haber",
-   521,
+   1619,
    "https://www.cocoainitiative.org/rss.xml",
    "onbellek",
    null,
@@ -1686,7 +1686,7 @@
   [
    "Bank of Ghana",
    "konuya uyan haber yok (10 kayit tarandi)",
-   35787,
+   35891,
    "",
    "",
    null,
@@ -1695,7 +1695,7 @@
   [
    "3News · GH",
    "5 haber",
-   1345,
+   2693,
    "https://3news.com/tag/cocoa/feed/",
    "dogrudan",
    null,
@@ -1703,8 +1703,8 @@
   ],
   [
    "Asaase Radio · GH",
-   "besleme tanimsiz (5621 bayt, vekil)",
-   4996,
+   "besleme tanimsiz (5623 bayt, vekil)",
+   13725,
    "",
    "",
    null,
@@ -1713,9 +1713,9 @@
   [
    "Ghanaian Times",
    "2 haber",
-   1001288,
+   5549,
    "https://www.ghanaiantimes.com.gh/?s=cocoa&feed=rss2",
-   "vekil",
+   "dogrudan",
    null,
    0
   ]
