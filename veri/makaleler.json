@@ -1387,11 +1387,6 @@
 "Fırın, Yeni Yıl kararı nihayet bu zorlu ekşi maya kabuğunda ustalaşmak isteyen herkes için 79,99 dolarlık emaye dökme demir Hollanda fırını bile sunuyor."
 ]
 },
-"https://www.barchart.com/story/news/9336201/cocoa-prices-surge-on-west-african-crop-concerns": {
-"hata": "govde cikarilamadi",
-"p": [],
-"pTR": []
-},
 "https://www.barchart.com/story/news/9352661/cocoa-prices-soar-on-dry-conditions-in-west-africa": {
 "hata": "govde cikarilamadi",
 "p": [],
@@ -1403,6 +1398,11 @@
 "pTR": []
 },
 "https://www.barchart.com/story/news/9382297/cocoa-crop-stress-in-west-africa-pushes-prices-sharply-higher": {
+"hata": "govde cikarilamadi",
+"p": [],
+"pTR": []
+},
+"https://www.barchart.com/story/news/9383934/west-african-crop-concerns-push-cocoa-prices-sharply-higher": {
 "hata": "govde cikarilamadi",
 "p": [],
 "pTR": []
@@ -2823,48 +2823,6 @@
 "Tartışma, Bankanın kalite güvence prosedürleri, para birimi üretiminin denetimi ve yeni banknotların piyasaya sürülmesindeki hesap verebilirlik hakkında kamuoyunda tartışma yarattı."
 ]
 },
-"https://www.myjoyonline.com/chocolonely-foundation-tonys-open-chain-bring-healthcare-and-education-to-cocoa-farming-communities/": {
-"p": [
-"Cocoa farmers in the Suhum cocoa district of the Eastern Region have commended the Chocolonely Foundation and Tony’s Open Chain for investing in healthcare, education and livelihood interventions to improve living conditions in cocoa-growing communities.",
-"The interventions include commissioning the Amanhiya Community-based Health Planning and Services (CHPS) compound, nurses’ quarters, and a six-unit classroom block for Nankese United Primary School.",
-"The projects were undertaken by the Asetenapa Cooperative Cocoa Farming and Marketing Union and the ABOCFA Cooperative Cocoa Farming and Marketing Union, with support from the two organisations.",
-"During a visit to the beneficiary communities, Tony's Chocolonely Chief Executive Officer Douglas Lamont reaffirmed the company’s commitment to improving the welfare of cocoa farmers and their communities.",
-"He expressed satisfaction with the cooperatives' progress in addressing child labour, improving productivity, and strengthening remediation programmes.",
-"“As Tony’s, we are here for the farmer, but we are also here to support the whole community,” he said.",
-"The General Manager of Tony’s Open Chain, Rianne Van Doeveren, said cocoa-growing communities needed more than improved cocoa production to secure their future.",
-"She stressed that investments in education and healthcare were critical to building resilient communities and creating better opportunities for future generations.",
-"The Ghana Country Manager of Tony’s Open Chain, Habiba Agyemang, said the organisation and its partners were working towards ensuring that cocoa farmers earned a living income, children had access to education, healthcare improved and forests were protected.",
-"“Cooperatives are the driving force behind our efforts in Ghana and the implementers of Tony's 5 Sourcing Principles, and the change that comes with it,” she said.",
-"The Human Rights and Community Development Specialist at Tony’s Open Chain, Maame Arko Bensah Ababio, said the interventions formed part of efforts to address longstanding inequalities and exploitation in the cocoa industry.",
-"The Suhum Municipal Director of Health Service, Fredrick Kwame Ofosu, said the newly commissioned CHPS compound and nurses’ quarters would improve access to primary healthcare for more than 2,000 residents in Menshia and surrounding communities.",
-"He said the facility would provide maternal and child healthcare, immunisation and treatment for minor ailments, reducing the distances residents travel to access basic healthcare.",
-"COCOBOD’s Deputy Director of Research in charge of Monitoring and Evaluation, Eric Amengor, underscored the importance of partnerships with non-governmental organisations in addressing the social, economic and environmental challenges confronting cocoa-growing communities.",
-"He said such organisations complemented COCOBOD’s efforts through grassroots engagement, specialised social programmes and funding.",
-"Managers of the Asetenapa and ABOCFA cooperatives, Isaac Vifa and William Nyarko, also commended the partnership for improving community infrastructure and farmers’ welfare.",
-"“Their interventions are helping us develop our communities and pay our farmers premiums provided under the partnership,” they said.",
-"Held under the theme “Celebrating Sustainable Cocoa Communities—Showcasing the Impact of Tony’s Open Chain Programmes,” the initiative also highlighted investments in child protection, youth development, farmer training and climate-smart cocoa production."
-],
-"pTR": [
-"Doğu Bölgesi'nin Suhum kakao bölgesindeki kakao çiftçileri, kakao yetiştiren topluluklardaki yaşam koşullarını iyileştirmeye yönelik sağlık, eğitim ve geçim müdahalelerine yatırım yapan Chocolonely Vakfı'nı ve Tony's Open Chain'i övdü.",
-"Müdahaleler arasında Amanhiya Toplum Temelli Sağlık Planlama ve Hizmetleri (CHPS) yerleşkesinin, hemşire odalarının ve Nankese Birleşik İlköğretim Okulu için altı üniteli bir sınıf bloğunun devreye alınması yer alıyor.",
-"Projeler, iki kuruluşun desteğiyle Asetenapa Kooperatifi Kakao Yetiştiriciliği ve Pazarlama Birliği ve ABOCFA Kooperatifi Kakao Yetiştiriciliği ve Pazarlama Birliği tarafından üstlenildi.",
-"Yararlanıcı topluluklara yapılan ziyaret sırasında Tony's Chocolonely İcra Kurulu Başkanı Douglas Lamont, şirketin kakao çiftçilerinin ve topluluklarının refahını iyileştirme konusundaki kararlılığını yeniden doğruladı.",
-"Kooperatiflerin çocuk işçiliğiyle mücadelede, verimliliğin artırılmasında ve iyileştirme programlarının güçlendirilmesinde kaydettiği ilerlemeden duyduğu memnuniyeti dile getirdi.",
-"\"Tony olarak çiftçi için buradayız ama aynı zamanda tüm toplumu desteklemek için de buradayız\" dedi.",
-"Tony's Open Chain Genel Müdürü Rianne Van Doeveren, kakao yetiştiren toplulukların geleceklerini güvence altına almak için gelişmiş kakao üretiminden daha fazlasına ihtiyaçları olduğunu söyledi.",
-"Eğitim ve sağlık hizmetlerine yapılan yatırımların dayanıklı topluluklar oluşturmak ve gelecek nesiller için daha iyi fırsatlar yaratmak açısından kritik öneme sahip olduğunu vurguladı.",
-"Tony's Open Chain'in Gana Ülke Müdürü Habiba Agyemang, kuruluşun ve ortaklarının kakao çiftçilerinin geçimini sağlayacak bir gelir elde etmesini, çocukların eğitime erişebilmesini, sağlık hizmetlerinin iyileştirilmesini ve ormanların korunmasını sağlamak için çalıştığını söyledi.",
-"\"Kooperatifler, Gana'daki çabalarımızın ve Tony'nin 5 Kaynak Kullanımı İlkesinin ve bununla birlikte gelen değişimin uygulayıcılarının arkasındaki itici güçtür\" dedi.",
-"Tony's Open Chain İnsan Hakları ve Toplumsal Kalkınma Uzmanı Maame Arko Bensah Ababio, müdahalelerin kakao endüstrisinde uzun süredir devam eden eşitsizlikleri ve sömürüyü gidermeye yönelik çabaların bir parçası olduğunu söyledi.",
-"Suhum Belediyesi Sağlık Hizmetleri Müdürü Fredrick Kwame Ofosu, yeni hizmete giren CHPS yerleşkesi ve hemşire odalarının Menshia ve çevre topluluklarda 2.000'den fazla sakinin temel sağlık hizmetlerine erişimini iyileştireceğini söyledi.",
-"Tesisin anne ve çocuk sağlığı, aşı ve küçük rahatsızlıkların tedavisini sağlayacağını ve bölge sakinlerinin temel sağlık hizmetlerine ulaşmak için kat ettiği mesafeyi kısaltacağını söyledi.",
-"COCOBOD'un İzleme ve Değerlendirmeden Sorumlu Araştırma Direktör Yardımcısı Eric Amengor, kakao yetiştiren toplulukların karşı karşıya olduğu sosyal, ekonomik ve çevresel zorlukların ele alınmasında sivil toplum kuruluşlarıyla ortaklıkların öneminin altını çizdi.",
-"Bu tür organizasyonların COCOBOD'un çabalarını taban katılımı, özel sosyal programlar ve finansman yoluyla tamamladığını söyledi.",
-"Asetenapa ve ABOCFA kooperatiflerinin yöneticileri Isaac Vifa ve William Nyarko da topluluk altyapısını ve çiftçilerin refahını iyileştirmeye yönelik ortaklığı övdü.",
-"\"Onların müdahaleleri topluluklarımızı geliştirmemize ve ortaklık kapsamında çiftçilerimize sağlanan primleri ödememize yardımcı oluyor\" dediler.",
-"\"Sürdürülebilir Kakao Topluluklarını Kutlamak - Tony'nin Açık Zincir Programlarının Etkisini Sergilemek\" teması altında düzenlenen girişim aynı zamanda çocuk koruma, gençlerin gelişimi, çiftçi eğitimi ve iklim açısından akıllı kakao üretimine yapılan yatırımları da vurguladı."
-]
-},
 "https://www.myjoyonline.com/cocobod-begins-gh%c2%a23-2bn-payment-to-licensed-buying-companies-deputy-finance-minister/": {
 "p": [
 "The Ghana Cocoa Board (COCOBOD) has begun paying GH¢3.2 billion in arrears owed to Licensed Buying Companies (LBCs), Deputy Minister for Finance Thomas Nyarko Ampem has told Parliament.",
@@ -3299,6 +3257,32 @@
 "\"Bu olgunun gelecekte ortaya çıkmasını önlemeli ve bunu yaparak sektörü çöküşten kurtarmalıyız.\""
 ]
 },
+"https://www.myjoyonline.com/ghanas-cocoa-board-pledges-more-support-as-seedling-supply-hits-55m/": {
+"p": [
+"The Ghana Cocoa Board (Cocobod) has promised to expand its support for farmers across the entire value chain, announcing it has distributed 55 million free cocoa seedlings this season.",
+"Speaking at a meeting with the 2025 and 2026 National Best Cocoa Farmers, Cocobod chief executive Dr Ransford Abbey said the figure was up from 46 million seedlings last year.",
+"The scheme is backed by extension services across 72 cocoa-growing districts, advising farmers on good agricultural practices.",
+"\"With the exception of the provision of the land and labour, Cocobod is basically set up to do almost everything as far as the sector is concerned,\" Dr. Abbey said.",
+"He added that the board would continue improving its interventions—which also include supplying fertilisers and agrochemicals, as well as post-harvest quality control to motivate growers to increase productivity.",
+"During the meeting, the 2026 National Best Cocoa Farmer, Stephen Appiah Nyamekye, welcomed the support but urged the board to extend its services to hard-to-reach farming communities.",
+"Growers in remote areas often face greater hurdles accessing farm inputs and technical guidance.",
+"Dr. Abbey assured the award-winning farmers, including 2025 winner Edward Kwame Yeboah, that the board remained committed to strengthening its support systems nationwide, particularly for those adopting climate-smart, sustainable practices.",
+"Separately, the World Cocoa Foundation presented a cheque for 100,000 cedis and two motorised sprayers to the Most Enterprising Woman Cocoa Farmer, Agnes Adjinah, in recognition of her contribution to the sector.",
+"Cocoa remains a cornerstone of Ghana's economy, and officials are hoping targeted incentives and expanded extension support will help sustain output and encourage younger and female farmers to enter the industry."
+],
+"pTR": [
+"Gana Kakao Kurulu (Cocobod), bu sezon 55 milyon ücretsiz kakao fidesi dağıttığını duyurarak çiftçilere desteğini tüm değer zincirinde genişletme sözü verdi.",
+"2025 ve 2026 Ulusal En İyi Kakao Çiftçileri ile yapılan toplantıda konuşan Cocobod CEO'su Dr Ransford Abbey, bu rakamın geçen yıl 46 milyon fideden daha yüksek olduğunu söyledi.",
+"Program, kakao yetiştirilen 72 bölgede çiftçilere iyi tarım uygulamaları konusunda tavsiyelerde bulunan yayım hizmetleriyle destekleniyor.",
+"Dr. Abbey, \"Arazi ve işgücü sağlanması haricinde, Cocobod temel olarak sektörle ilgili hemen hemen her şeyi yapacak şekilde kuruldu\" dedi.",
+"Yönetim kurulunun, gübre ve tarım kimyasalları tedarikinin yanı sıra yetiştiricileri üretkenliği artırmaya motive etmek için hasat sonrası kalite kontrolünü de içeren müdahalelerini geliştirmeye devam edeceğini ekledi.",
+"Toplantı sırasında, 2026 Ulusal En İyi Kakao Çiftçisi Stephen Appiah Nyamekye, desteği memnuniyetle karşıladı ancak yönetim kurulunu, hizmetlerini ulaşılması zor çiftçi topluluklarına genişletmeye çağırdı.",
+"Uzak bölgelerdeki yetiştiriciler genellikle çiftlik girdilerine ve teknik rehberliğe erişimde daha büyük engellerle karşılaşıyor.",
+"Dr. Abbey, aralarında 2025 yılı kazananı Edward Kwame Yeboah'ın da bulunduğu ödüllü çiftçilere, kurulun özellikle iklim açısından akıllı, sürdürülebilir uygulamaları benimseyenlere yönelik ülke çapındaki destek sistemlerini güçlendirmeye kararlı olduğu konusunda güvence verdi.",
+"Ayrı bir gelişmede, Dünya Kakao Vakfı, sektöre yaptığı katkılardan dolayı En Girişimci Kadın Kakao Çiftçisi Agnes Adjinah'a 100.000 cedis ve iki motorlu püskürtücüden oluşan bir çek sundu.",
+"Kakao, Gana ekonomisinin temel taşı olmaya devam ediyor ve yetkililer, hedeflenen teşviklerin ve genişletilmiş yayım desteğinin, üretimin sürdürülmesine yardımcı olacağını ve genç ve kadın çiftçileri sektöre girmeye teşvik edeceğini umuyor."
+]
+},
 "https://www.myjoyonline.com/ghs-boss-urges-workers-to-embrace-entrepreneurship-tasks-2026-national-best-cocoa-farmer-to-mentor-youth/": {
 "p": [
 "The Director-General of the Ghana Health Service (GHS), Dr Samuel Kaba Akoriyea, has urged public sector workers to pursue entrepreneurship alongside their careers to secure their financial future beyond retirement.",
@@ -3325,38 +3309,6 @@
 "Yıllık tahmini 2.900 torba üretimle 72,3 hektarda (yaklaşık 181 dönüm) kakao yetiştiriyor.",
 "Doğu Bölgesi'nin Asamankese Bölgesi'ndeki Dwendaama ve Orta Bölge'deki Agona Nyakrom'un yerlisi olan Bay Nyamekye, evli ve beş çocuk babasıdır ve eşi de Gana Sağlık Hizmeti çalışanıdır. Çiftçilik faaliyetlerinin ötesinde, Asamankese Bölgesi'ndeki Badukrom Toplum Temelli Sağlık Planlama ve Hizmetleri (CHPS) yerleşkesini yenileyerek ve Dwendaama'daki çiftliğine giden bir yol inşa ederek toplumun kalkınmasına katkıda bulundu.",
 "Ulusal ödül paketinde yepyeni bir Toyota Hilux çift kabinli pikap, motorlu püskürtme makinesi ve sis üfleyici, standart budama makinesi, kişisel koruyucu ekipman, çeşitli kakao ürünleri, bir sertifika ve hatıra kristal plaket yer alıyordu."
-]
-},
-"https://www.myjoyonline.com/ivory-coast-cocoa-smuggling-to-ghana-is-lower-than-expected-sources-say/": {
-"p": [
-"The flow of smuggled cocoa from Ivory Coast into neighbouring countries has been far lower than traders expected, despite a wide price gap with Ghana and others, and ahead of the European Union's anti-deforestation law.",
-"Industry sources estimate that 20,000 to 30,000 metric tons of Ivorian cocoa have crossed into Ghana since the start of the 2026/27 season, a fraction of the volumes many traders had feared when Ghana's farmgate price was about 75% higher than Ivory Coast's.",
-"Ivory Coast set its farmgate price at 1,200 CFA francs ($2.02) per kg and Ghana offered 2,100 CFA francs per kg.",
-"Several buyers and exporters told Reuters Ghana remained the only significant destination for smuggled Ivorian cocoa.",
-"Trafficking into Liberia and Guinea - where prices exceeded 2,500 CFA francs per kg - has largely stalled as traders struggle to find overseas buyers amid concerns over stricter EU traceability rules due to take effect at the end of December.",
-"\"We expected a massive outflow of cocoa from Ivory Coast at the start of the season, both eastward to Ghana and westward to Liberia and Guinea, but that has not happened,\" said the head of a European cocoa exporting company based in Abidjan.",
-"\"There are perhaps 20,000 to 30,000 tons that have crossed into Ghana. Given the price differential ‌and the porous border, that is very little.\"",
-"Traders said cross-border movements peaked in October before slowing sharply as poor weather cut production.",
-"\"Many tricycles crossed the border with cocoa in October, but activity eased by mid-November because there simply isn't enough cocoa,\" a cooperative official in Abengourou said. \"Production is catastrophic this year.\"",
-"Exporters and traders said a combination of factors had curbed smuggling, including a cash shortage among Ghanaian buyers, sharply lower cocoa production in eastern Ivory Coast, and tougher border enforcement.",
-"\"Production is down sharply across the east and in much of the country, so there is less cocoa to sell to Ghana,\" said a cooperative member in Niable, near the Ghanaian border.",
-"\"The Ghanaians want us to deliver the cocoa to the border and take all the risks. If you are caught, you lose the cocoa, the vehicle and you can go to prison without getting paid.\"",
-"Ivorian authorities have intensified anti-smuggling efforts. Military units deployed under the \"Verrou 322\" operation along the eastern and western borders have increased checks and raised the cost of trafficking, traders said."
-],
-"pTR": [
-"Fildişi Sahili'nden komşu ülkelere kaçak kakao akışı, Gana ve diğerleriyle arasındaki geniş fiyat farkına rağmen ve Avrupa Birliği'nin ormansızlaşmayı önleme yasasından önce tüccarların beklediğinden çok daha düşüktü.",
-"Sektör kaynakları, 2026/27 sezonunun başlangıcından bu yana 20.000 ila 30.000 mt Fildişi kakaosunun Gana'ya geçtiğini tahmin ediyor; bu, Gana'nın çiftlik kapısı fiyatı Fildişi Sahili'nden yaklaşık %75 daha yüksek olduğunda birçok tüccarın korktuğu hacimlerin bir kısmı.",
-"Fildişi Sahili çiftlik kapısı fiyatını kg başına 1.200 CFA frangı (2,02 $) olarak belirledi ve Gana kg başına 2.100 CFA frangı teklif etti.",
-"Birçok alıcı ve ihracatçı Reuters'e, kaçak Fildişi Sahili kakaosunun tek önemli varış noktasının Gana olduğunu söyledi.",
-"Fiyatların kg başına 2.500 CFA frangı'nı aştığı Liberya ve Gine'ye yapılan ticaret, tüccarların Aralık ayı sonunda yürürlüğe girecek daha katı AB izlenebilirlik kurallarına ilişkin endişeler nedeniyle denizaşırı alıcı bulmakta zorlanması nedeniyle büyük ölçüde durdu.",
-"Abidjan merkezli bir Avrupalı ​​kakao ihracat şirketinin başkanı, \"Sezon başında Fildişi Sahili'nden hem doğuya doğru Gana'ya hem de batıya doğru Liberya ve Gine'ye büyük bir kakao çıkışı bekliyorduk, ancak bu gerçekleşmedi\" dedi.",
-"\"Muhtemelen 20.000 ila 30.000 ton Gana'ya geçti. Fiyat farkı ve geçirgen sınır göz önüne alındığında bu çok az.\"",
-"Tüccarlar, sınır ötesi hareketlerin Ekim ayında zirve yaptığını, ardından kötü hava koşullarının üretimi azaltması nedeniyle keskin bir şekilde yavaşladığını söyledi.",
-"Abengourou'daki bir kooperatif yetkilisi, \"Ekim ayında pek çok üç tekerlekli bisiklet kakao sınırını geçti, ancak yeterli kakao olmadığı için Kasım ortasında faaliyetler azaldı\" dedi. \"Bu yıl üretim felaket.\"",
-"İhracatçılar ve tüccarlar, Ganalı alıcılar arasındaki nakit sıkıntısı, doğu Fildişi Sahili'nde keskin bir şekilde düşük kakao üretimi ve daha sıkı sınır yaptırımları da dahil olmak üzere bir dizi faktörün kaçakçılığı engellediğini söyledi.",
-"Gana sınırı yakınındaki Niable'deki bir kooperatif üyesi, \"Üretim doğuda ve ülkenin büyük bölümünde keskin bir düşüş yaşadı, bu nedenle Gana'ya satılacak kakao miktarı azaldı\" dedi.",
-"\"Ganalılar bizden kakaoyu sınıra teslim etmemizi ve tüm riskleri almamızı istiyor. Yakalanırsanız kakaoyu, aracı kaybedersiniz ve paranızı almadan hapse girebilirsiniz.\"",
-"Fildişili yetkililer kaçakçılıkla mücadele çabalarını yoğunlaştırdı. Tüccarlar, \"Verrou 322\" operasyonu kapsamında doğu ve batı sınırlarında konuşlandırılan askeri birliklerin kontrolleri artırdığını ve kaçakçılığın maliyetini artırdığını söyledi."
 ]
 },
 "https://www.myjoyonline.com/labour-minister-urges-russia-to-invest-in-local-processing-of-gold-cocoa-and-bauxite/": {
