@@ -1,21 +1,86 @@
 {
- "uretim": "2026-12-22T14:57:29.995060+00:00",
+ "uretim": "2026-12-22T20:55:27.146247+00:00",
  "kaynakSayisi": 27,
- "calisanKaynak": 19,
- "haberSayisi": 110,
+ "calisanKaynak": 17,
+ "haberSayisi": 108,
  "cevirili": true,
  "haberler": [
   {
-   "baslik": "Cocoa, Cashew lead Nigeria’s N485.8bn farm exports in Q3 2026",
-   "link": "https://businessday.ng/agriculture/article/cocoa-cashew-lead-nigerias-n485-8bn-farm-exports-in-q3-2026/",
-   "tarih": "2026-12-22T14:39:12+00:00",
-   "ozet": "Nigeria’s five leading agricultural export commodities generated N485.78 billion in the third quarter of 2026, led by standard-quality cocoa beans,",
-   "kaynak": "BusinessDay · NG",
-   "grup": "BusinessDay · NG",
-   "alan": "businessday.ng",
+   "baslik": "West African Weather Concerns Push Cocoa Prices Higher",
+   "link": "https://www.barchart.com/story/news/9400379/west-african-weather-concerns-push-cocoa-prices-higher",
+   "tarih": "2026-12-22T19:37:09+00:00",
+   "ozet": "March ICE NY cocoa (CCH27 ) closed up +42 (+0.74%) on Tuesday, and March ICE London cocoa #7 (CAH27 ) closed up +2 (+0.04%). Cocoa prices extended their week-long rally on Tuesday, with NY cocoa posting a 2-month high and London cocoa posting a 3.5-month high.",
+   "kaynak": "Barchart · Softs",
+   "grup": "Barchart · Softs",
+   "alan": "barchart.com",
+   "w": 1.0,
+   "kaynakUyari": "",
+   "baslikTR": "Batı Afrika'daki Hava Durumu Kaygıları Kakao Fiyatlarını Yükseltiyor",
+   "okunur": false
+  },
+  {
+   "baslik": "Cocoa Prices Climb on Dry Conditions in West Africa",
+   "link": "https://www.barchart.com/story/news/9398414/cocoa-prices-climb-on-dry-conditions-in-west-africa",
+   "tarih": "2026-12-22T17:03:40+00:00",
+   "ozet": "March ICE NY cocoa (CCH27 ) is up +55 (+0.96%) today, and March ICE London cocoa #7 (CAH27 ) is up +8 (+0.17%). Cocoa prices extended their week-long rally today, with NY cocoa posting a 2-month high and London cocoa posting a 3.5-month high. Since posting a 5",
+   "kaynak": "Barchart · Softs",
+   "grup": "Barchart · Softs",
+   "alan": "barchart.com",
+   "w": 1.0,
+   "kaynakUyari": "",
+   "baslikTR": "Batı Afrika'da Kakao Fiyatları Kurak Koşullar Nedeniyle Yükseliyor",
+   "okunur": false
+  },
+  {
+   "baslik": "Coordinateur ou coordinatrice Finance et Comptabilité",
+   "link": "https://www.cocoainitiative.org/about-us/careers-ici/current-vacancies/coordinateur-ou-coordinatrice-finance-et-comptabilite",
+   "tarih": "2026-12-22T16:51:10+00:00",
+   "ozet": "",
+   "kaynak": "Intl Cocoa Initiative",
+   "grup": "Intl Cocoa Initiative",
+   "alan": "cocoainitiative.org",
    "w": 0.9,
    "kaynakUyari": "",
-   "baslikTR": "Kakao ve Kaju, Nijerya'nın 2026'nın 3. çeyreğinde 485,8 milyar N tutarındaki çiftlik ihracatına liderlik ediyor",
+   "baslikTR": "Finans ve Muhasebe Koordinatörü",
+   "okunur": true
+  },
+  {
+   "baslik": "APPEL D’OFFRES ICI/DAO/007-2026 : ACQUISITION DE VIVRES POUR CANTINES SCOLAIRES",
+   "link": "https://www.cocoainitiative.org/about-us/careers-ici/consultancies/appel-doffres-icidao007-2026-acquisition-de-vivres-pour-cantines",
+   "tarih": "2026-12-22T16:30:45+00:00",
+   "ozet": "",
+   "kaynak": "Intl Cocoa Initiative",
+   "grup": "Intl Cocoa Initiative",
+   "alan": "cocoainitiative.org",
+   "w": 0.9,
+   "kaynakUyari": "",
+   "baslikTR": "İHALE ÇAĞRISI BURADAN/DAO/007-2026: OKUL KANTİNİ İÇİN YEMEK ALIMI",
+   "okunur": true
+  },
+  {
+   "baslik": "NPP presents seven demands to Mahama, vows to track government’s response",
+   "link": "https://www.myjoyonline.com/npp-presents-seven-demands-to-mahama-vows-to-track-governments-response/",
+   "tarih": "2026-12-22T15:36:33+00:00",
+   "ozet": "The New Patriotic Party (NPP) has presented seven demands to President John Mahama, covering cocoa payments, illegal mining, the cocaine trade, job creation and the cost of living, among other issues.",
+   "kaynak": "MyJoyOnline · GH",
+   "grup": "MyJoyOnline · GH",
+   "alan": "myjoyonline.com",
+   "w": 0.9,
+   "kaynakUyari": "",
+   "baslikTR": "NPP Mahama'ya yedi talep sundu ve hükümetin yanıtını takip etme sözü verdi",
+   "okunur": true
+  },
+  {
+   "baslik": "APPEL D’OFFRES ICI/DAO/008-2026 : TRAVAUX DE CONSTRUCTION ET DE REHABILITATION D’INFRASTRUCTURES SCOLAIRES",
+   "link": "https://www.cocoainitiative.org/about-us/careers-ici/consultancies/appel-doffres-icidao008-2026-travaux-de-construction-et-de",
+   "tarih": "2026-12-22T14:25:51+00:00",
+   "ozet": "",
+   "kaynak": "Intl Cocoa Initiative",
+   "grup": "Intl Cocoa Initiative",
+   "alan": "cocoainitiative.org",
+   "w": 0.9,
+   "kaynakUyari": "",
+   "baslikTR": "İHALE ÇAĞRISI ICI/DAO/008-2026: OKUL ALTYAPILARININ İNŞAATI VE REHABİLİTASYON İŞİ",
    "okunur": true
   },
   {
@@ -227,19 +292,6 @@
    "okunur": true
   },
   {
-   "baslik": "Côte d’Ivoire-AIP/Akoupé : le deuxième meilleur producteur national de cacao célébré pour ses performances",
-   "link": "https://www.aip.ci/cote-divoire-aip-akoupe-le-deuxieme-meilleur-producteur-national-de-cacao-celebre-pour-ses-performances/?utm_source=rss&utm_medium=rss&utm_campaign=cote-divoire-aip-akoupe-le-deuxieme-meilleur-producteur-national-de-cacao-celebre-pour-ses-performances",
-   "tarih": "2026-12-21T10:24:49+00:00",
-   "ozet": "",
-   "kaynak": "AIP · CI resmî ajans",
-   "grup": "AIP · CI resmî ajans",
-   "alan": "aip.ci",
-   "w": 1.0,
-   "kaynakUyari": "",
-   "baslikTR": "Fildişi Sahili-AIP/Akoupé: performanslarından ötürü kutlanan en iyi ikinci ulusal kakao üreticisi",
-   "okunur": true
-  },
-  {
    "baslik": "SIKA COMMODITIES WEEKLY 51 : Le pétrole et le cacao repartent à la hausse sous l'effet des tensions géopolitiques et climatiques",
    "link": "https://www.sikafinance.com/marches/sika-commodities-weekly-51-le-petrole-et-le-cacao-repartent-a-la-hausse-sous-l-effet-des-tensions-geopolitiques-et-climatiques_66476",
    "tarih": "2026-12-21T09:31:59+00:00",
@@ -303,32 +355,6 @@
    "kaynakUyari": "",
    "baslikTR": "Ayrıcalıklı: Witor'un çikolatasını İtalyan ustalık sınıfından ABD'deki genişlemeye taşımak",
    "okunur": true
-  },
-  {
-   "baslik": "Côte d’Ivoire-AIP / Café-cacao : les exportateurs nationaux suspendent leur participation aux activités de l’OIA",
-   "link": "https://www.aip.ci/cote-divoire-aip-cafe-cacao-les-exportateurs-nationaux-suspendent-leur-participation-aux-activites-de-loia/?utm_source=rss&utm_medium=rss&utm_campaign=cote-divoire-aip-cafe-cacao-les-exportateurs-nationaux-suspendent-leur-participation-aux-activites-de-loia",
-   "tarih": "2026-12-18T23:09:40+00:00",
-   "ozet": "",
-   "kaynak": "AIP · CI resmî ajans",
-   "grup": "AIP · CI resmî ajans",
-   "alan": "aip.ci",
-   "w": 1.0,
-   "kaynakUyari": "",
-   "baslikTR": "Fildişi Sahili-AIP / Kahve-kakao: ulusal ihracatçılar OIA faaliyetlerine katılımlarını askıya aldı",
-   "okunur": true
-  },
-  {
-   "baslik": "Cocoa Prices Rally on West African Weather Concerns",
-   "link": "https://www.barchart.com/story/news/9354500/cocoa-prices-rally-on-west-african-weather-concerns",
-   "tarih": "2026-12-18T19:23:03+00:00",
-   "ozet": "March ICE NY cocoa (CCH27 ) closed up +177 (+3.28%) on Friday, and March ICE London cocoa #7 (CAH27 ) closed up +122 (+2.68%). Cocoa prices settled sharply higher for a second session on Friday, with NY cocoa posting a 2-month high and London cocoa posting a 3",
-   "kaynak": "Barchart · Softs",
-   "grup": "Barchart · Softs",
-   "alan": "barchart.com",
-   "w": 1.0,
-   "kaynakUyari": "",
-   "baslikTR": "Kakao Fiyatları Batı Afrika'daki Hava Durumu Endişeleriyle Yükseliyor",
-   "okunur": false
   },
   {
    "baslik": "Lindt announces leadership shake-up as industry challenges mount",
@@ -419,19 +445,6 @@
    "w": 1.1,
    "kaynakUyari": "",
    "baslikTR": "Harmattan Rüzgarları, Fildişi Sahili'ndeki Zayıf Öğütmelere Rağmen Batı Afrika Tedarik Endişelerini Artırırken Kakao Yükseliyor (17 Aralık 2026)",
-   "okunur": true
-  },
-  {
-   "baslik": "Côte d’Ivoire-AIP/Le port de San Pedro mobilise les acteurs pour optimiser les exportations de cacao",
-   "link": "https://www.aip.ci/cote-divoire-aip-le-port-de-san-pedro-mobilise-les-acteurs-pour-optimiser-les-exportations-de-cacao/?utm_source=rss&utm_medium=rss&utm_campaign=cote-divoire-aip-le-port-de-san-pedro-mobilise-les-acteurs-pour-optimiser-les-exportations-de-cacao",
-   "tarih": "2026-12-17T17:16:09+00:00",
-   "ozet": "",
-   "kaynak": "AIP · CI resmî ajans",
-   "grup": "AIP · CI resmî ajans",
-   "alan": "aip.ci",
-   "w": 1.0,
-   "kaynakUyari": "",
-   "baslikTR": "Fildişi Sahili-AIP/San Pedro limanı, kakao ihracatını optimize etmek için paydaşları harekete geçiriyor",
    "okunur": true
   },
   {
@@ -1202,32 +1215,6 @@
    "okunur": true
   },
   {
-   "baslik": "Sélection d’un·e illustrateur·trice ou d’un studio spécialisé en illustration pédagogique",
-   "link": "https://www.cocoainitiative.org/about-us/careers-ici/consultancies/selection-dune-illustrateurtrice-ou-dun-studio-specialise-en",
-   "tarih": "2026-12-04T14:48:04+00:00",
-   "ozet": "",
-   "kaynak": "Intl Cocoa Initiative",
-   "grup": "Intl Cocoa Initiative",
-   "alan": "cocoainitiative.org",
-   "w": 0.9,
-   "kaynakUyari": "",
-   "baslikTR": "Eğitici illüstrasyon konusunda uzmanlaşmış bir illüstratör veya stüdyo seçimi",
-   "okunur": true
-  },
-  {
-   "baslik": "Illustration services for awareness-raising and training materials",
-   "link": "https://www.cocoainitiative.org/about-us/careers-ici/consultancies/illustration-services-awareness-raising-and-training-materials",
-   "tarih": "2026-12-04T14:39:39+00:00",
-   "ozet": "",
-   "kaynak": "Intl Cocoa Initiative",
-   "grup": "Intl Cocoa Initiative",
-   "alan": "cocoainitiative.org",
-   "w": 0.9,
-   "kaynakUyari": "",
-   "baslikTR": "Bilinçlendirme ve eğitim materyalleri için illüstrasyon hizmetleri",
-   "okunur": true
-  },
-  {
    "baslik": "This Season, Chocolate Brown Comes By The Cup",
    "link": "https://cocoaradar.com/this-season-chocolate-brown-comes-by-the-cup-2/",
    "tarih": "2026-12-04T13:07:00+00:00",
@@ -1277,19 +1264,6 @@
    "w": 0.8,
    "kaynakUyari": "",
    "baslikTR": "COCOBOD, kakao endüstrisi oyuncularını yeni kakao yasasını benimsemeye çağırıyor",
-   "okunur": true
-  },
-  {
-   "baslik": "Education: A sustainable solution to child labour – ICI amplifies the voices of communities in Vaafla",
-   "link": "https://www.cocoainitiative.org/news/education-sustainable-solution-child-labour-ici-amplifies-voices-communities-vaafla",
-   "tarih": "2026-12-01T14:48:58+00:00",
-   "ozet": "",
-   "kaynak": "Intl Cocoa Initiative",
-   "grup": "Intl Cocoa Initiative",
-   "alan": "cocoainitiative.org",
-   "w": 0.9,
-   "kaynakUyari": "",
-   "baslikTR": "Eğitim: Çocuk işçiliğine sürdürülebilir bir çözüm – ICI, Vaafla'daki toplulukların sesini yükseltiyor",
    "okunur": true
   },
   {
@@ -1440,7 +1414,7 @@
   [
    "ICCO",
    "6 haber",
-   862,
+   1135,
    "https://www.icco.org/wp-json/wp/v2/posts?per_page=20&orderby=date&order=desc&_fields=title,link,date,excerpt",
    "dogrudan",
    null,
@@ -1449,7 +1423,7 @@
   [
    "CIGHCI · Fildişi-Gana",
    "10 kayit var ama hepsi 60 gunden eski",
-   6610,
+   7460,
    "",
    "",
    null,
@@ -1458,7 +1432,7 @@
   [
    "ECA · Avrupa öğütme",
    "3 haber",
-   2326,
+   2271,
    "https://www.eurococoa.com/?s=cocoa&feed=rss2",
    "dogrudan",
    null,
@@ -1467,7 +1441,7 @@
   [
    "CAOBISCO · AB sanayi",
    "konuya uyan haber yok (20 kayit tarandi)",
-   58299,
+   58550,
    "",
    "",
    null,
@@ -1476,7 +1450,7 @@
   [
    "CocoaRadar",
    "15 haber",
-   184,
+   188,
    "https://cocoaradar.com/archive/rss/",
    "dogrudan",
    null,
@@ -1485,7 +1459,7 @@
   [
    "World Cocoa Foundation",
    "6 haber",
-   513,
+   510,
    "https://worldcocoafoundation.org/news-and-resources/resources-feed.xml",
    "onbellek",
    null,
@@ -1494,7 +1468,7 @@
   [
    "The Cocoa Post",
    "3 haber",
-   3583,
+   956,
    "https://thecocoapost.com/feed/",
    "dogrudan",
    null,
@@ -1503,7 +1477,7 @@
   [
    "CocoaIntel",
    "15 haber",
-   283,
+   258,
    "https://www.cocoaintel.com/feed/",
    "dogrudan",
    null,
@@ -1512,7 +1486,7 @@
   [
    "Panamir",
    "2 haber",
-   2740,
+   2640,
    "https://panamir.com/wp-json/wp/v2/pages?per_page=20&orderby=date&order=desc&search=cocoa&_fields=title,link,date,excerpt",
    "dogrudan",
    null,
@@ -1520,8 +1494,8 @@
   ],
   [
    "Barchart · Softs",
-   "3 haber",
-   169,
+   "4 haber",
+   214,
    "https://www.barchart.com/news/rss/commodities/softs",
    "dogrudan",
    null,
@@ -1530,7 +1504,7 @@
   [
    "ConfectioneryNews",
    "4 haber",
-   536,
+   274,
    "https://www.confectionerynews.com/arc/outboundfeeds/rss/",
    "dogrudan",
    null,
@@ -1539,7 +1513,7 @@
   [
    "FoodNavigator",
    "konuya uyan haber yok (20 kayit tarandi)",
-   7964,
+   7348,
    "",
    "",
    null,
@@ -1548,7 +1522,7 @@
   [
    "Food Manufacture",
    "konuya uyan haber yok (20 kayit tarandi)",
-   7577,
+   7280,
    "",
    "",
    null,
@@ -1557,7 +1531,7 @@
   [
    "Bakery & Snacks",
    "1 haber",
-   350,
+   568,
    "https://www.bakeryandsnacks.com/arc/outboundfeeds/rss/",
    "dogrudan",
    null,
@@ -1566,7 +1540,7 @@
   [
    "Confectionery Production",
    "12 haber",
-   15011,
+   5645,
    "https://www.confectioneryproduction.com/?s=cocoa&feed=rss2",
    "dogrudan",
    null,
@@ -1574,8 +1548,8 @@
   ],
   [
    "MyJoyOnline · GH",
-   "21 haber",
-   351,
+   "22 haber",
+   995,
    "https://www.myjoyonline.com/?s=cocoa&feed=rss2",
    "dogrudan",
    null,
@@ -1583,17 +1557,17 @@
   ],
   [
    "AIP · CI resmî ajans",
-   "3 haber",
-   43773,
-   "https://www.aip.ci/?s=cacao&feed=rss2",
-   "dogrudan",
+   "worker: The read operation timed out | allorigins: HTTP Error 520: <no",
+   397602,
+   "",
+   "",
    null,
    0
   ],
   [
    "Sika Finance · CI",
    "2 haber",
-   780,
+   700,
    "https://www.sikafinance.com/rss/actualites_bourse_brvm",
    "onbellek",
    null,
@@ -1601,8 +1575,8 @@
   ],
   [
    "Business in Cameroon",
-   "besleme tanimsiz (193126 bayt, vekil)",
-   21333,
+   "besleme tanimsiz (191177 bayt, vekil)",
+   23335,
    "",
    "",
    null,
@@ -1610,8 +1584,8 @@
   ],
   [
    "Investir au Cameroun",
-   "worker: HTTP Error 500: Internal Server Err | allorigins: HTTP Error 4",
-   21701,
+   "worker: HTTP Error 500: Internal Server Err | allorigins: The read ope",
+   20693,
    "",
    "",
    null,
@@ -1619,17 +1593,17 @@
   ],
   [
    "BusinessDay · NG",
-   "1 haber",
-   25798,
-   "https://businessday.ng/wp-json/wp/v2/posts?per_page=20&orderby=date&order=desc&_fields=title,link,date,excerpt",
-   "kesif",
+   "besleme tanimsiz (87417 bayt, vekil)",
+   24714,
+   "",
+   "",
    null,
    0
   ],
   [
    "Anecacao · EC",
    "1 haber",
-   2365,
+   3103,
    "https://www.anecacao.com/feed/",
    "dogrudan",
    null,
@@ -1638,7 +1612,7 @@
   [
    "Intl Cocoa Initiative",
    "8 haber",
-   801,
+   648,
    "https://www.cocoainitiative.org/rss.xml",
    "onbellek",
    null,
@@ -1647,7 +1621,7 @@
   [
    "Bank of Ghana",
    "konuya uyan haber yok (10 kayit tarandi)",
-   25805,
+   26880,
    "",
    "",
    null,
@@ -1656,7 +1630,7 @@
   [
    "3News · GH",
    "5 haber",
-   2426,
+   1899,
    "https://3news.com/tag/cocoa/feed/",
    "dogrudan",
    null,
@@ -1664,8 +1638,8 @@
   ],
   [
    "Asaase Radio · GH",
-   "worker: HTTP Error 403: Forbidden | allorigins: HTTP Error 500: Intern",
-   16952,
+   "besleme tanimsiz (5621 bayt, vekil)",
+   24879,
    "",
    "",
    null,
@@ -1674,7 +1648,7 @@
   [
    "Ghanaian Times",
    "2 haber",
-   4554,
+   961,
    "https://www.ghanaiantimes.com.gh/?s=cocoa&feed=rss2",
    "dogrudan",
    null,
