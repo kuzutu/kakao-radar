@@ -1,10 +1,140 @@
 {
- "uretim": "2026-12-23T07:49:27.065632+00:00",
+ "uretim": "2026-12-23T15:49:37.726930+00:00",
  "kaynakSayisi": 27,
  "calisanKaynak": 18,
- "haberSayisi": 110,
+ "haberSayisi": 99,
  "cevirili": true,
  "haberler": [
+  {
+   "baslik": "Training for community members on protecting children from pesticides",
+   "link": "https://www.cocoainitiative.org/knowledge-hub/interventions-hub/training-community-members-protecting-children-pesticides",
+   "tarih": "2026-12-23T12:00:00+00:00",
+   "ozet": "",
+   "kaynak": "Intl Cocoa Initiative",
+   "grup": "Intl Cocoa Initiative",
+   "alan": "cocoainitiative.org",
+   "w": 0.9,
+   "kaynakUyari": "",
+   "baslikTR": "Çocukları pestisitlerden koruma konusunda topluluk üyelerine eğitim",
+   "okunur": false
+  },
+  {
+   "baslik": "COCOBOD made a GH¢8bn profit last cocoa year, GH¢2.5bn more than its draft showed",
+   "link": "https://3news.com/business/agribusiness/cocobod-final-accounts-ghc8bn-profit-2025",
+   "tarih": "2026-12-23T11:47:19+00:00",
+   "ozet": "Revenue tripled to GH¢48.54bn as cocoa prices rose 88%, and COCOBOD ran the season without a syndicated loan for the first time since 1992/1993.",
+   "kaynak": "3News · GH",
+   "grup": "3News · GH",
+   "alan": "3news.com",
+   "w": 0.8,
+   "kaynakUyari": "",
+   "baslikTR": "COCOBOD geçen kakao yılında GH¢8 milyar kar elde etti; taslakta gösterilenden 2,5 milyar GH¢ daha fazla",
+   "okunur": true
+  },
+  {
+   "baslik": "Cash plus VSLA and gender training",
+   "link": "https://www.cocoainitiative.org/knowledge-hub/interventions-hub/cash-plus-vsla-and-gender-training",
+   "tarih": "2026-12-23T11:40:52+00:00",
+   "ozet": "",
+   "kaynak": "Intl Cocoa Initiative",
+   "grup": "Intl Cocoa Initiative",
+   "alan": "cocoainitiative.org",
+   "w": 0.9,
+   "kaynakUyari": "",
+   "baslikTR": "Nakit artı VSLA ve cinsiyet eğitimi",
+   "okunur": false
+  },
+  {
+   "baslik": "Cash plus adult labour groups",
+   "link": "https://www.cocoainitiative.org/knowledge-hub/interventions-hub/cash-plus-adult-labour-groups",
+   "tarih": "2026-12-23T11:39:31+00:00",
+   "ozet": "",
+   "kaynak": "Intl Cocoa Initiative",
+   "grup": "Intl Cocoa Initiative",
+   "alan": "cocoainitiative.org",
+   "w": 0.9,
+   "kaynakUyari": "",
+   "baslikTR": "Nakit artı yetişkin işçi grupları",
+   "okunur": false
+  },
+  {
+   "baslik": "Child-friendly spaces",
+   "link": "https://www.cocoainitiative.org/knowledge-hub/interventions-hub/child-friendly-spaces",
+   "tarih": "2026-12-23T11:34:57+00:00",
+   "ozet": "",
+   "kaynak": "Intl Cocoa Initiative",
+   "grup": "Intl Cocoa Initiative",
+   "alan": "cocoainitiative.org",
+   "w": 0.9,
+   "kaynakUyari": "",
+   "baslikTR": "Çocuk dostu alanlar",
+   "okunur": false
+  },
+  {
+   "baslik": "Training for spraying service providers on responsible pesticide use",
+   "link": "https://www.cocoainitiative.org/knowledge-hub/interventions-hub/training-spraying-service-providers-responsible-pesticide-use",
+   "tarih": "2026-12-23T11:15:03+00:00",
+   "ozet": "",
+   "kaynak": "Intl Cocoa Initiative",
+   "grup": "Intl Cocoa Initiative",
+   "alan": "cocoainitiative.org",
+   "w": 0.9,
+   "kaynakUyari": "",
+   "baslikTR": "Püskürtme hizmet sağlayıcılarına sorumlu pestisit kullanımı konusunda eğitim",
+   "okunur": false
+  },
+  {
+   "baslik": "Adult labour groups",
+   "link": "https://www.cocoainitiative.org/knowledge-hub/interventions-hub/adult-labour-groups",
+   "tarih": "2026-12-23T11:14:33+00:00",
+   "ozet": "",
+   "kaynak": "Intl Cocoa Initiative",
+   "grup": "Intl Cocoa Initiative",
+   "alan": "cocoainitiative.org",
+   "w": 0.9,
+   "kaynakUyari": "",
+   "baslikTR": "Yetişkin işçi grupları",
+   "okunur": false
+  },
+  {
+   "baslik": "Village Savings and Loans Associations",
+   "link": "https://www.cocoainitiative.org/knowledge-hub/interventions-hub/village-savings-and-loans-associations",
+   "tarih": "2026-12-23T11:14:03+00:00",
+   "ozet": "",
+   "kaynak": "Intl Cocoa Initiative",
+   "grup": "Intl Cocoa Initiative",
+   "alan": "cocoainitiative.org",
+   "w": 0.9,
+   "kaynakUyari": "",
+   "baslikTR": "Köy Tasarruf ve Kredi Birlikleri",
+   "okunur": false
+  },
+  {
+   "baslik": "Promotion of employment contracts",
+   "link": "https://www.cocoainitiative.org/knowledge-hub/interventions-hub/promotion-employment-contracts",
+   "tarih": "2026-12-23T11:13:04+00:00",
+   "ozet": "",
+   "kaynak": "Intl Cocoa Initiative",
+   "grup": "Intl Cocoa Initiative",
+   "alan": "cocoainitiative.org",
+   "w": 0.9,
+   "kaynakUyari": "",
+   "baslikTR": "İş sözleşmelerinin teşviki",
+   "okunur": false
+  },
+  {
+   "baslik": "Puratos bets on three bakery trends for 2027",
+   "link": "https://www.bakeryandsnacks.com/Article/2026/12/23/puratos-reveals-whats-next-for-bakery-in-2027/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS",
+   "tarih": "2026-12-23T09:41:19+00:00",
+   "ozet": "From decadent pastry fillings to protein-enriched chocolate and sourdough cookies, Puratos identifies three trends tipped to influence bakery innovation in 2027.",
+   "kaynak": "FoodNavigator",
+   "grup": "FoodNavigator",
+   "alan": "bakeryandsnacks.com",
+   "w": 0.85,
+   "kaynakUyari": "",
+   "baslikTR": "Puratos, 2027 için üç fırıncılık trendine inanıyor",
+   "okunur": true
+  },
   {
    "baslik": "Arabica rejects 291¢ as Robusta extends its recovery (22 December 2026)",
    "link": "https://www.cocoaintel.com/arabica-rejects-291c-as-robusta-extends-its-recovery-22-december-2026/",
@@ -97,32 +227,6 @@
    "okunur": false
   },
   {
-   "baslik": "Coordinateur ou coordinatrice Finance et Comptabilité",
-   "link": "https://www.cocoainitiative.org/about-us/careers-ici/current-vacancies/coordinateur-ou-coordinatrice-finance-et-comptabilite",
-   "tarih": "2026-12-22T16:51:10+00:00",
-   "ozet": "",
-   "kaynak": "Intl Cocoa Initiative",
-   "grup": "Intl Cocoa Initiative",
-   "alan": "cocoainitiative.org",
-   "w": 0.9,
-   "kaynakUyari": "",
-   "baslikTR": "Finans ve Muhasebe Koordinatörü",
-   "okunur": true
-  },
-  {
-   "baslik": "APPEL D’OFFRES ICI/DAO/007-2026 : ACQUISITION DE VIVRES POUR CANTINES SCOLAIRES",
-   "link": "https://www.cocoainitiative.org/about-us/careers-ici/consultancies/appel-doffres-icidao007-2026-acquisition-de-vivres-pour-cantines",
-   "tarih": "2026-12-22T16:30:45+00:00",
-   "ozet": "",
-   "kaynak": "Intl Cocoa Initiative",
-   "grup": "Intl Cocoa Initiative",
-   "alan": "cocoainitiative.org",
-   "w": 0.9,
-   "kaynakUyari": "",
-   "baslikTR": "İHALE ÇAĞRISI BURADAN/DAO/007-2026: OKUL KANTİNİ İÇİN YEMEK ALIMI",
-   "okunur": true
-  },
-  {
    "baslik": "NPP presents seven demands to Mahama, vows to track government’s response",
    "link": "https://www.myjoyonline.com/npp-presents-seven-demands-to-mahama-vows-to-track-governments-response/",
    "tarih": "2026-12-22T15:36:33+00:00",
@@ -133,32 +237,6 @@
    "w": 0.9,
    "kaynakUyari": "",
    "baslikTR": "NPP Mahama'ya yedi talep sundu ve hükümetin yanıtını takip etme sözü verdi",
-   "okunur": true
-  },
-  {
-   "baslik": "APPEL D’OFFRES ICI/DAO/008-2026 : TRAVAUX DE CONSTRUCTION ET DE REHABILITATION D’INFRASTRUCTURES SCOLAIRES",
-   "link": "https://www.cocoainitiative.org/about-us/careers-ici/consultancies/appel-doffres-icidao008-2026-travaux-de-construction-et-de",
-   "tarih": "2026-12-22T14:25:51+00:00",
-   "ozet": "",
-   "kaynak": "Intl Cocoa Initiative",
-   "grup": "Intl Cocoa Initiative",
-   "alan": "cocoainitiative.org",
-   "w": 0.9,
-   "kaynakUyari": "",
-   "baslikTR": "İHALE ÇAĞRISI ICI/DAO/008-2026: OKUL ALTYAPILARININ İNŞAATI VE REHABİLİTASYON İŞİ",
-   "okunur": true
-  },
-  {
-   "baslik": "Global Christmas chocolate 2026 review",
-   "link": "https://www.confectioneryproduction.com/feature/60772/global-christmas-chocolate-2026-review/",
-   "tarih": "2026-12-22T14:04:22+00:00",
-   "ozet": "",
-   "kaynak": "Confectionery Production",
-   "grup": "Confectionery Production",
-   "alan": "confectioneryproduction.com",
-   "w": 0.8,
-   "kaynakUyari": "",
-   "baslikTR": "Küresel Noel çikolatası 2026 incelemesi",
    "okunur": true
   },
   {
@@ -198,19 +276,6 @@
    "w": 0.9,
    "kaynakUyari": "",
    "baslikTR": "Kurbandan savunucuya – Hayatta kalan Godfred Nsiah, Gana'nın kakao kuşağında çocuk işçiliğiyle mücadele ediyor",
-   "okunur": true
-  },
-  {
-   "baslik": "APPEL D’OFFRES ICI/DAO/006/2026 : ACQUISITION DE MATERIEL INFORMATIQUE",
-   "link": "https://www.cocoainitiative.org/about-us/careers-ici/consultancies/appel-doffres-icidao0062026-acquisition-de-materiel-informatique",
-   "tarih": "2026-12-22T08:27:00+00:00",
-   "ozet": "",
-   "kaynak": "Intl Cocoa Initiative",
-   "grup": "Intl Cocoa Initiative",
-   "alan": "cocoainitiative.org",
-   "w": 0.9,
-   "kaynakUyari": "",
-   "baslikTR": "İHALE ÇAĞRISI ICI/DAO/006/2026: BİLGİSAYAR EKİPMANI ALIMI",
    "okunur": true
   },
   {
@@ -331,32 +396,6 @@
    "okunur": true
   },
   {
-   "baslik": "Exclusive: Behind the scenes at Leonidas latest Belgian chocolate production site",
-   "link": "https://www.confectioneryproduction.com/feature/60721/exclusive-behind-the-scenes-at-leonidas-latest-belgian-chocolate-processing/",
-   "tarih": "2026-12-21T11:51:53+00:00",
-   "ozet": "",
-   "kaynak": "Confectionery Production",
-   "grup": "Confectionery Production",
-   "alan": "confectioneryproduction.com",
-   "w": 0.8,
-   "kaynakUyari": "",
-   "baslikTR": "Ayrıcalıklı: Leonidas'ın en son Belçika çikolata üretim tesisinin perde arkası",
-   "okunur": true
-  },
-  {
-   "baslik": "Strengthening the role of cooperatives in addressing forced labour risks in cocoa",
-   "link": "https://www.cocoainitiative.org/news/strengthening-role-cooperatives-addressing-forced-labour-risks-cocoa",
-   "tarih": "2026-12-21T11:32:35+00:00",
-   "ozet": "",
-   "kaynak": "Intl Cocoa Initiative",
-   "grup": "Intl Cocoa Initiative",
-   "alan": "cocoainitiative.org",
-   "w": 0.9,
-   "kaynakUyari": "",
-   "baslikTR": "Kakaoda zorla çalıştırma risklerinin ele alınmasında kooperatiflerin rolünün güçlendirilmesi",
-   "okunur": true
-  },
-  {
    "baslik": "Côte d’Ivoire-AIP/Akoupé : le deuxième meilleur producteur national de cacao célébré pour ses performances",
    "link": "https://www.aip.ci/cote-divoire-aip-akoupe-le-deuxieme-meilleur-producteur-national-de-cacao-celebre-pour-ses-performances/?utm_source=rss&utm_medium=rss&utm_campaign=cote-divoire-aip-akoupe-le-deuxieme-meilleur-producteur-national-de-cacao-celebre-pour-ses-performances",
    "tarih": "2026-12-21T10:24:49+00:00",
@@ -419,19 +458,6 @@
    "w": 1.1,
    "kaynakUyari": "",
    "baslikTR": "Batı Afrika Mahsul Riskleri Arttıkça Kakaonun Yaz Primi Genişliyor (18 Aralık 2026)",
-   "okunur": true
-  },
-  {
-   "baslik": "Exclusive: Taking Witor’s chocolate from Italian masterclass to US expansion",
-   "link": "https://www.confectioneryproduction.com/news/60712/exclusive-taking-witors-chocolate-from-italian-masterclass-to-us-expansion/",
-   "tarih": "2026-12-20T09:22:51+00:00",
-   "ozet": "",
-   "kaynak": "Confectionery Production",
-   "grup": "Confectionery Production",
-   "alan": "confectioneryproduction.com",
-   "w": 0.8,
-   "kaynakUyari": "",
-   "baslikTR": "Ayrıcalıklı: Witor'un çikolatasını İtalyan ustalık sınıfından ABD'deki genişlemeye taşımak",
    "okunur": true
   },
   {
@@ -539,19 +565,6 @@
    "okunur": true
   },
   {
-   "baslik": "Côte d’Ivoire-AIP/Le port de San Pedro mobilise les acteurs pour optimiser les exportations de cacao",
-   "link": "https://www.aip.ci/cote-divoire-aip-le-port-de-san-pedro-mobilise-les-acteurs-pour-optimiser-les-exportations-de-cacao/?utm_source=rss&utm_medium=rss&utm_campaign=cote-divoire-aip-le-port-de-san-pedro-mobilise-les-acteurs-pour-optimiser-les-exportations-de-cacao",
-   "tarih": "2026-12-17T17:16:09+00:00",
-   "ozet": "",
-   "kaynak": "AIP · CI resmî ajans",
-   "grup": "AIP · CI resmî ajans",
-   "alan": "aip.ci",
-   "w": 1.0,
-   "kaynakUyari": "",
-   "baslikTR": "Fildişi Sahili-AIP/San Pedro limanı, kakao ihracatını optimize etmek için paydaşları harekete geçiriyor",
-   "okunur": true
-  },
-  {
    "baslik": "Mondelēz gets head start on Easter 2027",
    "link": "https://www.confectionerynews.com/Article/2026/12/17/mondelez-unveils-easter-2027-range-with-cadbury-and-toblerone-chocolate-eggs/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS",
    "tarih": "2026-12-17T15:32:50+00:00",
@@ -643,19 +656,6 @@
    "okunur": true
   },
   {
-   "baslik": "Significant mapping gains claimed with ofi’s latest Cocoa Compass report",
-   "link": "https://www.confectioneryproduction.com/news/60681/significant-mapping-gains-claimed-with-ofis-latest-cocoa-compass-report/",
-   "tarih": "2026-12-16T15:51:01+00:00",
-   "ozet": "",
-   "kaynak": "Confectionery Production",
-   "grup": "Confectionery Production",
-   "alan": "confectioneryproduction.com",
-   "w": 0.8,
-   "kaynakUyari": "",
-   "baslikTR": "Ofi'nin en son Kakao Pusulası raporuyla önemli haritalama kazanımları elde edildiği iddia edildi",
-   "okunur": true
-  },
-  {
    "baslik": "How Ready Is ofi’s Cocoa Supply For The EUDR?",
    "link": "https://cocoaradar.com/how-ready-is-ofis-cocoa-supply-for-the-eudr/",
    "tarih": "2026-12-16T15:07:00+00:00",
@@ -666,32 +666,6 @@
    "w": 1.2,
    "kaynakUyari": "CocoaRadar — ConfectioneryNews eski editoru Anthony Myers tarafindan kuruldu. Haberlerin bir kismi ucretsiz, \"Pro Intelligence Brief\" gibi derin analizler ucretli abonelik gerektirir.",
    "baslikTR": "Ofi’nin EUDR İçin Kakao Tedariği Ne Kadar Hazır?",
-   "okunur": true
-  },
-  {
-   "baslik": "Ghana’s Cocobod unveils plans for cocoa community scholarships",
-   "link": "https://www.confectioneryproduction.com/news/60678/ghanas-cocobod-unveils-plans-for-cocoa-community-scholarships/",
-   "tarih": "2026-12-16T13:52:39+00:00",
-   "ozet": "",
-   "kaynak": "Confectionery Production",
-   "grup": "Confectionery Production",
-   "alan": "confectioneryproduction.com",
-   "w": 0.8,
-   "kaynakUyari": "",
-   "baslikTR": "Gana'daki Cocobod, kakao topluluğu bursları planlarını açıkladı",
-   "okunur": true
-  },
-  {
-   "baslik": "International Cocoa Initiative issues key update on EU Forced Labour Regulation",
-   "link": "https://www.confectioneryproduction.com/news/60674/international-cocoa-initiative-issues-key-update-on-eu-forced-labour-regulation/",
-   "tarih": "2026-12-16T11:28:48+00:00",
-   "ozet": "",
-   "kaynak": "Confectionery Production",
-   "grup": "Confectionery Production",
-   "alan": "confectioneryproduction.com",
-   "w": 0.8,
-   "kaynakUyari": "",
-   "baslikTR": "Uluslararası Kakao Girişimi, AB Zorunlu Çalıştırma Yönetmeliğine ilişkin önemli güncelleme yayınladı",
    "okunur": true
   },
   {
@@ -864,19 +838,6 @@
    "okunur": true
   },
   {
-   "baslik": "Hames Chocolates releases largest-ever Christmas confectionery range",
-   "link": "https://www.confectioneryproduction.com/news/60643/lincolnshires-hames-chocolates-releases-largest-ever-confectionery-range/",
-   "tarih": "2026-12-14T12:53:52+00:00",
-   "ozet": "",
-   "kaynak": "Confectionery Production",
-   "grup": "Confectionery Production",
-   "alan": "confectioneryproduction.com",
-   "w": 0.8,
-   "kaynakUyari": "",
-   "baslikTR": "Hames Chocolates şimdiye kadarki en geniş Noel şekerleme serisini piyasaya sürüyor",
-   "okunur": true
-  },
-  {
    "baslik": "EXCLUSIVE: World Cocoa Foundation Appoints Nadine Gbossa as President",
    "link": "https://cocoaradar.com/exclusive-world-cocoa-foundation-appoints-nadine-gbossa-as-president/",
    "tarih": "2026-12-14T10:36:06+00:00",
@@ -887,19 +848,6 @@
    "w": 1.2,
    "kaynakUyari": "CocoaRadar — ConfectioneryNews eski editoru Anthony Myers tarafindan kuruldu. Haberlerin bir kismi ucretsiz, \"Pro Intelligence Brief\" gibi derin analizler ucretli abonelik gerektirir.",
    "baslikTR": "ÖZEL: Dünya Kakao Vakfı Nadine Gbossa'yı Başkan Olarak Atadı",
-   "okunur": true
-  },
-  {
-   "baslik": "One year to go: How companies can prepare for the EU Forced Labour Regulation",
-   "link": "https://www.cocoainitiative.org/news/one-year-go-how-companies-can-prepare-eu-forced-labour-regulation",
-   "tarih": "2026-12-14T08:38:02+00:00",
-   "ozet": "",
-   "kaynak": "Intl Cocoa Initiative",
-   "grup": "Intl Cocoa Initiative",
-   "alan": "cocoainitiative.org",
-   "w": 0.9,
-   "kaynakUyari": "",
-   "baslikTR": "Bir yıl kaldı: Şirketler AB Zorunlu Çalıştırma Yönetmeliğine nasıl hazırlanabilirler?",
    "okunur": true
   },
   {
@@ -953,19 +901,6 @@
    "kaynakUyari": "",
    "baslikTR": "“Çok az, çok geç” – Kakao alıcıları COCOBOD'un 3,2 milyar GH'sinin GH 8,6 milyar borcunu kapatmak için yeterli olmadığını söylüyor",
    "okunur": true
-  },
-  {
-   "baslik": "Telcar Cocoa Limited",
-   "link": "https://www.cocoainitiative.org/telcar-cocoa-limited",
-   "tarih": "2026-12-10T16:31:57+00:00",
-   "ozet": "",
-   "kaynak": "Intl Cocoa Initiative",
-   "grup": "Intl Cocoa Initiative",
-   "alan": "cocoainitiative.org",
-   "w": 0.9,
-   "kaynakUyari": "",
-   "baslikTR": "Telcar Kakao Limited",
-   "okunur": false
   },
   {
    "baslik": "COCOBOD begins GH¢3.2bn payment to Licensed Buying Companies",
@@ -1085,19 +1020,6 @@
    "okunur": true
   },
   {
-   "baslik": "Un.e Stagiaire en Finance et en Comptabilité",
-   "link": "https://www.cocoainitiative.org/about-us/careers-ici/current-vacancies/une-stagiaire-en-finance-et-en-comptabilite",
-   "tarih": "2026-12-08T11:43:32+00:00",
-   "ozet": "",
-   "kaynak": "Intl Cocoa Initiative",
-   "grup": "Intl Cocoa Initiative",
-   "alan": "cocoainitiative.org",
-   "w": 0.9,
-   "kaynakUyari": "",
-   "baslikTR": "Finans ve Uyumlulukta Bir Stagiaire",
-   "okunur": true
-  },
-  {
    "baslik": "Fairtrade Africa launches fairer futures to secure cocoa farmers’ livelihoods",
    "link": "https://www.myjoyonline.com/fairtrade-africa-launches-fairer-futures-to-secure-cocoa-farmers-livelihoods/",
    "tarih": "2026-12-08T04:05:00+00:00",
@@ -1108,19 +1030,6 @@
    "w": 0.9,
    "kaynakUyari": "",
    "baslikTR": "Adil Ticaret Afrika, kakao çiftçilerinin geçim kaynaklarını güvence altına almak için daha adil gelecekler başlatıyor",
-   "okunur": true
-  },
-  {
-   "baslik": "Colombia’s Luker Chocolate partners with Little Moons for notable cocoa initiative",
-   "link": "https://www.confectioneryproduction.com/news/60556/colombias-luker-chocolate-partners-with-little-moons-for-notable-cocoa-initiative/",
-   "tarih": "2026-12-07T17:43:28+00:00",
-   "ozet": "",
-   "kaynak": "Confectionery Production",
-   "grup": "Confectionery Production",
-   "alan": "confectioneryproduction.com",
-   "w": 0.8,
-   "kaynakUyari": "",
-   "baslikTR": "Kolombiyalı Luker Chocolate, kayda değer kakao girişimi için Little Moons ile ortak oldu",
    "okunur": true
   },
   {
@@ -1228,19 +1137,6 @@
    "okunur": true
   },
   {
-   "baslik": "Fairtrade International launches Fairer Futures scheme assisting cocoa communities",
-   "link": "https://www.confectioneryproduction.com/news/60550/fairtrade-international-launches-fairer-futures-scheme-assisting-cocoa-communities/",
-   "tarih": "2026-12-04T21:32:03+00:00",
-   "ozet": "",
-   "kaynak": "Confectionery Production",
-   "grup": "Confectionery Production",
-   "alan": "confectioneryproduction.com",
-   "w": 0.8,
-   "kaynakUyari": "",
-   "baslikTR": "Fairtrade International, kakao topluluklarına yardımcı olan Daha Adil Vadeli İşlemler programını başlattı",
-   "okunur": true
-  },
-  {
    "baslik": "This Season, Chocolate Brown Comes By The Cup",
    "link": "https://cocoaradar.com/this-season-chocolate-brown-comes-by-the-cup-2/",
    "tarih": "2026-12-04T13:07:00+00:00",
@@ -1267,19 +1163,6 @@
    "okunur": true
   },
   {
-   "baslik": "Barry Callebaut signals change with Philippe Huet named cocoa president",
-   "link": "https://www.confectioneryproduction.com/news/60524/barry-callebaut-signals-change-with-philippe-huet-named-global-cocoa-president/",
-   "tarih": "2026-12-03T14:37:26+00:00",
-   "ozet": "",
-   "kaynak": "Confectionery Production",
-   "grup": "Confectionery Production",
-   "alan": "confectioneryproduction.com",
-   "w": 0.8,
-   "kaynakUyari": "",
-   "baslikTR": "Barry Callebaut, Philippe Huet'in kakao başkanı seçilmesiyle değişimin sinyalini veriyor",
-   "okunur": true
-  },
-  {
    "baslik": "COCOBOD urges cocoa industry players to embrace new cocoa law",
    "link": "https://3news.com/news/cocobod-urges-cocoa-industry-players-embrace-new-cocoa",
    "tarih": "2026-12-03T11:01:35+00:00",
@@ -1303,32 +1186,6 @@
    "w": 1.35,
    "kaynakUyari": "ECA — Grind Stats raporlari herkese acik PDF olarak yayimlanir; Trade MasterTable, EU Regulatory Update ve fact sheet gibi araclar UYELERE ozeldir. Q3 2026 ogutme verisi 15 Ekim 2026, Q4 verisi 21 Ocak 2027 tarihinde yayimlanacak.",
    "baslikTR": "EmpCo Direktifi: Çevresel İddialar ve Sürdürülebilirlik Etiketlerine İlişkin Yeni Kurallar",
-   "okunur": true
-  },
-  {
-   "baslik": "Ghana agri group welcomes free cocoa crop fertiliser campaign",
-   "link": "https://www.confectioneryproduction.com/news/60466/ghana-group-welcomes-vital-free-cocoa-crop-fertiliser-campaign/",
-   "tarih": "2026-11-28T10:14:12+00:00",
-   "ozet": "",
-   "kaynak": "Confectionery Production",
-   "grup": "Confectionery Production",
-   "alan": "confectioneryproduction.com",
-   "w": 0.8,
-   "kaynakUyari": "",
-   "baslikTR": "Gana tarım grubu ücretsiz kakao mahsulü gübre kampanyasını memnuniyetle karşıladı",
-   "okunur": true
-  },
-  {
-   "baslik": "Chocoa and Amsterdam cocoa week",
-   "link": "https://www.confectioneryproduction.com/event/60459/chocoa-and-amsterdam-cocoa-week/",
-   "tarih": "2026-11-27T08:16:10+00:00",
-   "ozet": "",
-   "kaynak": "Confectionery Production",
-   "grup": "Confectionery Production",
-   "alan": "confectioneryproduction.com",
-   "w": 0.8,
-   "kaynakUyari": "",
-   "baslikTR": "Chocoa ve Amsterdam kakao haftası",
    "okunur": true
   },
   {
@@ -1440,7 +1297,7 @@
   [
    "ICCO",
    "6 haber",
-   951,
+   1175,
    "https://www.icco.org/wp-json/wp/v2/posts?per_page=20&orderby=date&order=desc&_fields=title,link,date,excerpt",
    "dogrudan",
    null,
@@ -1449,7 +1306,7 @@
   [
    "CIGHCI · Fildişi-Gana",
    "10 kayit var ama hepsi 60 gunden eski",
-   7014,
+   7758,
    "",
    "",
    null,
@@ -1458,7 +1315,7 @@
   [
    "ECA · Avrupa öğütme",
    "3 haber",
-   2309,
+   2613,
    "https://www.eurococoa.com/?s=cocoa&feed=rss2",
    "dogrudan",
    null,
@@ -1467,7 +1324,7 @@
   [
    "CAOBISCO · AB sanayi",
    "konuya uyan haber yok (20 kayit tarandi)",
-   58292,
+   59514,
    "",
    "",
    null,
@@ -1476,7 +1333,7 @@
   [
    "CocoaRadar",
    "15 haber",
-   155,
+   346,
    "https://cocoaradar.com/archive/rss/",
    "dogrudan",
    null,
@@ -1485,7 +1342,7 @@
   [
    "World Cocoa Foundation",
    "6 haber",
-   465,
+   555,
    "https://worldcocoafoundation.org/news-and-resources/resources-feed.xml",
    "onbellek",
    null,
@@ -1494,7 +1351,7 @@
   [
    "The Cocoa Post",
    "3 haber",
-   2163,
+   885,
    "https://thecocoapost.com/feed/",
    "dogrudan",
    null,
@@ -1503,7 +1360,7 @@
   [
    "CocoaIntel",
    "15 haber",
-   385,
+   368,
    "https://www.cocoaintel.com/feed/",
    "dogrudan",
    null,
@@ -1512,7 +1369,7 @@
   [
    "Panamir",
    "2 haber",
-   2637,
+   1789,
    "https://panamir.com/wp-json/wp/v2/pages?per_page=20&orderby=date&order=desc&search=cocoa&_fields=title,link,date,excerpt",
    "dogrudan",
    null,
@@ -1521,7 +1378,7 @@
   [
    "Barchart · Softs",
    "4 haber",
-   196,
+   100,
    "https://www.barchart.com/news/rss/commodities/softs",
    "dogrudan",
    null,
@@ -1530,7 +1387,7 @@
   [
    "ConfectioneryNews",
    "4 haber",
-   281,
+   238,
    "https://www.confectionerynews.com/arc/outboundfeeds/rss/",
    "dogrudan",
    null,
@@ -1538,17 +1395,17 @@
   ],
   [
    "FoodNavigator",
-   "konuya uyan haber yok (20 kayit tarandi)",
-   5646,
-   "",
-   "",
+   "1 haber",
+   77,
+   "https://www.foodnavigator.com/arc/outboundfeeds/rss/",
+   "dogrudan",
    null,
    0
   ],
   [
    "Food Manufacture",
    "konuya uyan haber yok (20 kayit tarandi)",
-   6737,
+   8499,
    "",
    "",
    null,
@@ -1556,8 +1413,8 @@
   ],
   [
    "Bakery & Snacks",
-   "1 haber",
-   264,
+   "2 haber",
+   580,
    "https://www.bakeryandsnacks.com/arc/outboundfeeds/rss/",
    "dogrudan",
    null,
@@ -1565,17 +1422,17 @@
   ],
   [
    "Confectionery Production",
-   "12 haber",
-   3052,
-   "https://www.confectioneryproduction.com/?s=cocoa&feed=rss2",
-   "dogrudan",
+   "worker: The read operation timed out | allorigins: The read operation ",
+   319221,
+   "",
+   "",
    null,
    0
   ],
   [
    "MyJoyOnline · GH",
    "21 haber",
-   1012,
+   961,
    "https://www.myjoyonline.com/?s=cocoa&feed=rss2",
    "dogrudan",
    null,
@@ -1583,8 +1440,8 @@
   ],
   [
    "AIP · CI resmî ajans",
-   "3 haber",
-   8421,
+   "2 haber",
+   7598,
    "https://www.aip.ci/?s=cacao&feed=rss2",
    "dogrudan",
    null,
@@ -1593,7 +1450,7 @@
   [
    "Sika Finance · CI",
    "2 haber",
-   754,
+   846,
    "https://www.sikafinance.com/rss/actualites_bourse_brvm",
    "onbellek",
    null,
@@ -1601,8 +1458,8 @@
   ],
   [
    "Business in Cameroon",
-   "besleme tanimsiz (191139 bayt, vekil)",
-   22635,
+   "besleme tanimsiz (190806 bayt, vekil)",
+   22874,
    "",
    "",
    null,
@@ -1610,8 +1467,8 @@
   ],
   [
    "Investir au Cameroun",
-   "besleme tanimsiz (5 bayt, vekil)",
-   10163,
+   "worker: HTTP Error 500: Internal Server Err | allorigins: The read ope",
+   20730,
    "",
    "",
    null,
@@ -1620,7 +1477,7 @@
   [
    "BusinessDay · NG",
    "besleme tanimsiz (87974 bayt, vekil)",
-   24643,
+   24781,
    "",
    "",
    null,
@@ -1629,7 +1486,7 @@
   [
    "Anecacao · EC",
    "1 haber",
-   3118,
+   2250,
    "https://www.anecacao.com/feed/",
    "dogrudan",
    null,
@@ -1638,7 +1495,7 @@
   [
    "Intl Cocoa Initiative",
    "8 haber",
-   747,
+   800,
    "https://www.cocoainitiative.org/rss.xml",
    "onbellek",
    null,
@@ -1647,7 +1504,7 @@
   [
    "Bank of Ghana",
    "konuya uyan haber yok (10 kayit tarandi)",
-   35831,
+   37633,
    "",
    "",
    null,
@@ -1655,17 +1512,17 @@
   ],
   [
    "3News · GH",
-   "5 haber",
-   2098,
+   "6 haber",
+   2032,
    "https://3news.com/tag/cocoa/feed/",
    "dogrudan",
    null,
-   44
+   43
   ],
   [
    "Asaase Radio · GH",
-   "worker: HTTP Error 403: Forbidden | allorigins: HTTP Error 408: Reques",
-   25673,
+   "worker: HTTP Error 403: Forbidden | allorigins: The read operation tim",
+   31531,
    "",
    "",
    null,
@@ -1674,9 +1531,9 @@
   [
    "Ghanaian Times",
    "2 haber",
-   8093,
+   5505,
    "https://www.ghanaiantimes.com.gh/?s=cocoa&feed=rss2",
-   "vekil",
+   "dogrudan",
    null,
    0
   ]
