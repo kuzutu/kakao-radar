@@ -1,8 +1,8 @@
 {
- "uretim": "2026-12-25T08:55:53.021525+00:00",
+ "uretim": "2026-12-25T16:30:19.623540+00:00",
  "kaynakSayisi": 27,
- "calisanKaynak": 18,
- "haberSayisi": 106,
+ "calisanKaynak": 17,
+ "haberSayisi": 104,
  "cevirili": true,
  "haberler": [
   {
@@ -445,19 +445,6 @@
    "w": 0.8,
    "kaynakUyari": "",
    "baslikTR": "Ayrıcalıklı: Leonidas'ın en son Belçika çikolata üretim tesisinin perde arkası",
-   "okunur": true
-  },
-  {
-   "baslik": "Côte d’Ivoire-AIP/Akoupé : le deuxième meilleur producteur national de cacao célébré pour ses performances",
-   "link": "https://www.aip.ci/cote-divoire-aip-akoupe-le-deuxieme-meilleur-producteur-national-de-cacao-celebre-pour-ses-performances/?utm_source=rss&utm_medium=rss&utm_campaign=cote-divoire-aip-akoupe-le-deuxieme-meilleur-producteur-national-de-cacao-celebre-pour-ses-performances",
-   "tarih": "2026-12-21T10:24:49+00:00",
-   "ozet": "",
-   "kaynak": "AIP · CI resmî ajans",
-   "grup": "AIP · CI resmî ajans",
-   "alan": "aip.ci",
-   "w": 1.0,
-   "kaynakUyari": "",
-   "baslikTR": "Fildişi Sahili-AIP/Akoupé: performanslarından ötürü kutlanan en iyi ikinci ulusal kakao üreticisi",
    "okunur": true
   },
   {
@@ -1358,19 +1345,6 @@
    "okunur": true
   },
   {
-   "baslik": "Tackling deforestation at its roots",
-   "link": "https://worldcocoafoundation.org/news-and-resources/article/from-data-to-impact-tackling-deforestation-at-its-roots",
-   "tarih": "2026-10-26T14:13:27+01:00",
-   "ozet": "Ending cocoa-driven deforestation requires better data, shared methodologies and coordinated action to address root causes and protect forests.",
-   "kaynak": "World Cocoa Foundation",
-   "grup": "World Cocoa Foundation",
-   "alan": "worldcocoafoundation.org",
-   "w": 0.85,
-   "kaynakUyari": "",
-   "baslikTR": "Ormansızlaşmayı kökünden ele almak",
-   "okunur": true
-  },
-  {
    "baslik": "El mercado del cacao después de la tormenta: Lecciones de la más grande crisis global.",
    "link": "https://anecacao.com/el-mercado-del-cacao-despues-de-la-tormenta-lecciones-de-la-mas-grande-crisis-global/",
    "tarih": "2026-09-01T19:41:25+00:00",
@@ -1388,7 +1362,7 @@
   [
    "ICCO",
    "7 haber",
-   1040,
+   1075,
    "https://www.icco.org/wp-json/wp/v2/posts?per_page=20&orderby=date&order=desc&_fields=title,link,date,excerpt",
    "dogrudan",
    null,
@@ -1397,7 +1371,7 @@
   [
    "CIGHCI · Fildişi-Gana",
    "10 kayit var ama hepsi 60 gunden eski",
-   8192,
+   8328,
    "",
    "",
    null,
@@ -1406,7 +1380,7 @@
   [
    "ECA · Avrupa öğütme",
    "3 haber",
-   2545,
+   2541,
    "https://www.eurococoa.com/?s=cocoa&feed=rss2",
    "dogrudan",
    null,
@@ -1415,7 +1389,7 @@
   [
    "CAOBISCO · AB sanayi",
    "konuya uyan haber yok (20 kayit tarandi)",
-   60079,
+   60848,
    "",
    "",
    null,
@@ -1424,7 +1398,7 @@
   [
    "CocoaRadar",
    "15 haber",
-   263,
+   226,
    "https://cocoaradar.com/archive/rss/",
    "dogrudan",
    null,
@@ -1432,17 +1406,17 @@
   ],
   [
    "World Cocoa Foundation",
-   "6 haber",
-   573,
+   "5 haber",
+   560,
    "https://worldcocoafoundation.org/news-and-resources/resources-feed.xml",
    "onbellek",
    null,
-   4
+   5
   ],
   [
    "The Cocoa Post",
    "3 haber",
-   2738,
+   1038,
    "https://thecocoapost.com/feed/",
    "dogrudan",
    null,
@@ -1451,7 +1425,7 @@
   [
    "CocoaIntel",
    "15 haber",
-   420,
+   107,
    "https://www.cocoaintel.com/feed/",
    "dogrudan",
    null,
@@ -1460,7 +1434,7 @@
   [
    "Panamir",
    "2 haber",
-   3007,
+   3215,
    "https://panamir.com/wp-json/wp/v2/pages?per_page=20&orderby=date&order=desc&search=cocoa&_fields=title,link,date,excerpt",
    "dogrudan",
    null,
@@ -1469,7 +1443,7 @@
   [
    "Barchart · Softs",
    "4 haber",
-   156,
+   270,
    "https://www.barchart.com/news/rss/commodities/softs",
    "dogrudan",
    null,
@@ -1478,7 +1452,7 @@
   [
    "ConfectioneryNews",
    "4 haber",
-   711,
+   365,
    "https://www.confectionerynews.com/arc/outboundfeeds/rss/",
    "dogrudan",
    null,
@@ -1487,7 +1461,7 @@
   [
    "FoodNavigator",
    "1 haber",
-   214,
+   279,
    "https://www.foodnavigator.com/arc/outboundfeeds/rss/",
    "dogrudan",
    null,
@@ -1496,7 +1470,7 @@
   [
    "Food Manufacture",
    "konuya uyan haber yok (20 kayit tarandi)",
-   8295,
+   10199,
    "",
    "",
    null,
@@ -1505,7 +1479,7 @@
   [
    "Bakery & Snacks",
    "2 haber",
-   399,
+   760,
    "https://www.bakeryandsnacks.com/arc/outboundfeeds/rss/",
    "dogrudan",
    null,
@@ -1514,7 +1488,7 @@
   [
    "Confectionery Production",
    "10 haber",
-   3835,
+   4447,
    "https://www.confectioneryproduction.com/?s=cocoa&feed=rss2",
    "dogrudan",
    null,
@@ -1523,7 +1497,7 @@
   [
    "MyJoyOnline · GH",
    "20 haber",
-   389,
+   1186,
    "https://www.myjoyonline.com/?s=cocoa&feed=rss2",
    "dogrudan",
    null,
@@ -1531,17 +1505,17 @@
   ],
   [
    "AIP · CI resmî ajans",
-   "1 haber",
-   20563,
-   "https://www.aip.ci/?s=cacao&feed=rss2",
-   "dogrudan",
+   "konuya uyan haber yok (10 kayit tarandi)",
+   53954,
+   "",
+   "",
    null,
    0
   ],
   [
    "Sika Finance · CI",
    "worker: HTTP Error 404: Not Found | allorigins: The read operation tim",
-   33379,
+   33371,
    "",
    "",
    null,
@@ -1549,8 +1523,8 @@
   ],
   [
    "Business in Cameroon",
-   "besleme tanimsiz (189279 bayt, vekil)",
-   22619,
+   "besleme tanimsiz (189272 bayt, vekil)",
+   22702,
    "",
    "",
    null,
@@ -1559,7 +1533,7 @@
   [
    "Investir au Cameroun",
    "worker: HTTP Error 500: Internal Server Err | allorigins: The read ope",
-   22828,
+   21440,
    "",
    "",
    null,
@@ -1567,8 +1541,8 @@
   ],
   [
    "BusinessDay · NG",
-   "besleme tanimsiz (87807 bayt, vekil)",
-   6268,
+   "besleme tanimsiz (87808 bayt, vekil)",
+   7574,
    "",
    "",
    null,
@@ -1577,7 +1551,7 @@
   [
    "Anecacao · EC",
    "1 haber",
-   2849,
+   2556,
    "https://www.anecacao.com/feed/",
    "dogrudan",
    null,
@@ -1586,7 +1560,7 @@
   [
    "Intl Cocoa Initiative",
    "8 haber",
-   743,
+   754,
    "https://www.cocoainitiative.org/rss.xml",
    "onbellek",
    null,
@@ -1595,7 +1569,7 @@
   [
    "Bank of Ghana",
    "konuya uyan haber yok (10 kayit tarandi)",
-   35844,
+   34489,
    "",
    "",
    null,
@@ -1604,7 +1578,7 @@
   [
    "3News · GH",
    "6 haber",
-   2563,
+   2635,
    "https://3news.com/tag/cocoa/feed/",
    "dogrudan",
    null,
@@ -1613,7 +1587,7 @@
   [
    "Asaase Radio · GH",
    "worker: HTTP Error 403: Forbidden | allorigins: HTTP Error 520: <none>",
-   23140,
+   19837,
    "",
    "",
    null,
@@ -1622,7 +1596,7 @@
   [
    "Ghanaian Times",
    "2 haber",
-   6422,
+   4422,
    "https://www.ghanaiantimes.com.gh/?s=cocoa&feed=rss2",
    "dogrudan",
    null,
