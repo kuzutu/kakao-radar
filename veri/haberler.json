@@ -1,8 +1,8 @@
 {
- "uretim": "2026-12-27T02:29:51.371355+00:00",
+ "uretim": "2026-12-27T09:24:25.215554+00:00",
  "kaynakSayisi": 27,
  "calisanKaynak": 18,
- "haberSayisi": 106,
+ "haberSayisi": 105,
  "cevirili": true,
  "haberler": [
   {
@@ -1124,19 +1124,6 @@
    "okunur": true
   },
   {
-   "baslik": "Fairtrade Africa launches fairer futures to secure cocoa farmers’ livelihoods",
-   "link": "https://www.myjoyonline.com/fairtrade-africa-launches-fairer-futures-to-secure-cocoa-farmers-livelihoods/",
-   "tarih": "2026-12-08T04:05:00+00:00",
-   "ozet": "The global cocoa industry is at a defining moment, and behind fluctuations in international cocoa prices lies a deeper challenge: the livelihoods of millions of farmers who sustain the industry remain vulnerable to market volatility, rising production costs, a",
-   "kaynak": "MyJoyOnline · GH",
-   "grup": "MyJoyOnline · GH",
-   "alan": "myjoyonline.com",
-   "w": 0.9,
-   "kaynakUyari": "",
-   "baslikTR": "Adil Ticaret Afrika, kakao çiftçilerinin geçim kaynaklarını güvence altına almak için daha adil gelecekler başlatıyor",
-   "okunur": true
-  },
-  {
    "baslik": "Colombia’s Luker Chocolate partners with Little Moons for notable cocoa initiative",
    "link": "https://www.confectioneryproduction.com/news/60556/colombias-luker-chocolate-partners-with-little-moons-for-notable-cocoa-initiative/",
    "tarih": "2026-12-07T17:43:28+00:00",
@@ -1388,7 +1375,7 @@
   [
    "ICCO",
    "7 haber",
-   954,
+   851,
    "https://www.icco.org/wp-json/wp/v2/posts?per_page=20&orderby=date&order=desc&_fields=title,link,date,excerpt",
    "dogrudan",
    null,
@@ -1397,7 +1384,7 @@
   [
    "CIGHCI · Fildişi-Gana",
    "10 kayit var ama hepsi 60 gunden eski",
-   6303,
+   6714,
    "",
    "",
    null,
@@ -1406,7 +1393,7 @@
   [
    "ECA · Avrupa öğütme",
    "3 haber",
-   2039,
+   2005,
    "https://www.eurococoa.com/?s=cocoa&feed=rss2",
    "dogrudan",
    null,
@@ -1415,7 +1402,7 @@
   [
    "CAOBISCO · AB sanayi",
    "konuya uyan haber yok (20 kayit tarandi)",
-   58180,
+   57912,
    "",
    "",
    null,
@@ -1424,7 +1411,7 @@
   [
    "CocoaRadar",
    "15 haber",
-   147,
+   68,
    "https://cocoaradar.com/archive/rss/",
    "dogrudan",
    null,
@@ -1433,7 +1420,7 @@
   [
    "World Cocoa Foundation",
    "5 haber",
-   430,
+   473,
    "https://worldcocoafoundation.org/news-and-resources/resources-feed.xml",
    "onbellek",
    null,
@@ -1442,7 +1429,7 @@
   [
    "The Cocoa Post",
    "3 haber",
-   1088,
+   2658,
    "https://thecocoapost.com/feed/",
    "dogrudan",
    null,
@@ -1451,7 +1438,7 @@
   [
    "CocoaIntel",
    "15 haber",
-   186,
+   149,
    "https://www.cocoaintel.com/feed/",
    "dogrudan",
    null,
@@ -1460,7 +1447,7 @@
   [
    "Panamir",
    "2 haber",
-   2714,
+   2505,
    "https://panamir.com/wp-json/wp/v2/pages?per_page=20&orderby=date&order=desc&search=cocoa&_fields=title,link,date,excerpt",
    "dogrudan",
    null,
@@ -1469,7 +1456,7 @@
   [
    "Barchart · Softs",
    "4 haber",
-   204,
+   112,
    "https://www.barchart.com/news/rss/commodities/softs",
    "dogrudan",
    null,
@@ -1478,7 +1465,7 @@
   [
    "ConfectioneryNews",
    "4 haber",
-   287,
+   248,
    "https://www.confectionerynews.com/arc/outboundfeeds/rss/",
    "dogrudan",
    null,
@@ -1487,7 +1474,7 @@
   [
    "FoodNavigator",
    "1 haber",
-   278,
+   181,
    "https://www.foodnavigator.com/arc/outboundfeeds/rss/",
    "dogrudan",
    null,
@@ -1496,7 +1483,7 @@
   [
    "Food Manufacture",
    "konuya uyan haber yok (20 kayit tarandi)",
-   8271,
+   6027,
    "",
    "",
    null,
@@ -1505,7 +1492,7 @@
   [
    "Bakery & Snacks",
    "2 haber",
-   292,
+   421,
    "https://www.bakeryandsnacks.com/arc/outboundfeeds/rss/",
    "dogrudan",
    null,
@@ -1514,7 +1501,7 @@
   [
    "Confectionery Production",
    "10 haber",
-   3459,
+   3230,
    "https://www.confectioneryproduction.com/?s=cocoa&feed=rss2",
    "dogrudan",
    null,
@@ -1522,8 +1509,8 @@
   ],
   [
    "MyJoyOnline · GH",
-   "20 haber",
-   819,
+   "19 haber",
+   264,
    "https://www.myjoyonline.com/?s=cocoa&feed=rss2",
    "dogrudan",
    null,
@@ -1532,7 +1519,7 @@
   [
    "AIP · CI resmî ajans",
    "2 haber",
-   7720,
+   11197,
    "https://www.aip.ci/?s=cacao&feed=rss2",
    "dogrudan",
    null,
@@ -1540,8 +1527,8 @@
   ],
   [
    "Sika Finance · CI",
-   "besleme tanimsiz (17503 bayt, vekil)",
-   22363,
+   "worker: HTTP Error 404: Not Found | allorigins: The read operation tim",
+   31400,
    "",
    "",
    null,
@@ -1550,7 +1537,7 @@
   [
    "Business in Cameroon",
    "besleme tanimsiz (189855 bayt, vekil)",
-   10254,
+   9932,
    "",
    "",
    null,
@@ -1559,7 +1546,7 @@
   [
    "Investir au Cameroun",
    "worker: HTTP Error 500: Internal Server Err | allorigins: The read ope",
-   22491,
+   19826,
    "",
    "",
    null,
@@ -1568,7 +1555,7 @@
   [
    "BusinessDay · NG",
    "besleme tanimsiz (87808 bayt, vekil)",
-   4933,
+   4911,
    "",
    "",
    null,
@@ -1577,7 +1564,7 @@
   [
    "Anecacao · EC",
    "1 haber",
-   2179,
+   2893,
    "https://www.anecacao.com/feed/",
    "dogrudan",
    null,
@@ -1586,7 +1573,7 @@
   [
    "Intl Cocoa Initiative",
    "8 haber",
-   568,
+   571,
    "https://www.cocoainitiative.org/rss.xml",
    "onbellek",
    null,
@@ -1595,7 +1582,7 @@
   [
    "Bank of Ghana",
    "konuya uyan haber yok (10 kayit tarandi)",
-   25095,
+   29442,
    "",
    "",
    null,
@@ -1604,7 +1591,7 @@
   [
    "3News · GH",
    "6 haber",
-   1732,
+   1417,
    "https://3news.com/tag/cocoa/feed/",
    "dogrudan",
    null,
@@ -1612,8 +1599,8 @@
   ],
   [
    "Asaase Radio · GH",
-   "worker: HTTP Error 403: Forbidden | allorigins: The read operation tim",
-   19245,
+   "besleme tanimsiz (5620 bayt, vekil)",
+   20234,
    "",
    "",
    null,
@@ -1622,7 +1609,7 @@
   [
    "Ghanaian Times",
    "2 haber",
-   5117,
+   3696,
    "https://www.ghanaiantimes.com.gh/?s=cocoa&feed=rss2",
    "dogrudan",
    null,
