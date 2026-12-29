@@ -1310,11 +1310,6 @@
 "Burada üreticilerin, internette dolaşan yüzlerce fikirden hangisinin geliştirme, üretim denemeleri ve perakende listeleme yatırımlarını garanti ettiğine nasıl karar verdiğine dair daha geniş bir soru var. Taste Tomorrow, 56 ülkeden tüketici içgörülerini sekiz dildeki sosyal sohbetler ve arama sorgularının sürekli yapay zeka analiziyle birleştirerek 12 yılı aşkın tüketici ilgi alanlarını takip etme deneyiminden yararlanıyor."
 ]
 },
-"https://www.barchart.com/story/news/9417459/cocoa-prices-mixed-on-weather-risks-and-higher-nigerian-cocoa-exports": {
-"hata": "govde cikarilamadi",
-"p": [],
-"pTR": []
-},
 "https://www.barchart.com/story/news/9429932/cocoa-prices-supported-by-west-african-crop-concerns": {
 "hata": "govde cikarilamadi",
 "p": [],
@@ -1326,6 +1321,11 @@
 "pTR": []
 },
 "https://www.barchart.com/story/news/9455552/ny-cocoa-prices-pressured-by-a-stronger-dollar": {
+"hata": "govde cikarilamadi",
+"p": [],
+"pTR": []
+},
+"https://www.barchart.com/story/news/9456844/dollar-strength-undercuts-cocoa-prices": {
 "hata": "govde cikarilamadi",
 "p": [],
 "pTR": []
@@ -2427,36 +2427,6 @@
 "Her ne kadar araştırmacılar teşvikin iletilme şeklini kesin olarak belirleyemese de, CHRAJ onun katkısının uygunsuz olduğunu düşündü.",
 "Şirkete olan kişisel ilgisi göz önüne alındığında, Kurul toplantısında Atlas Commodities'in kakao çekirdeği satın alma olanağını bildiren kişinin kendisi olmaması gerektiğine karar verdi.",
 "Komisyon, özel şirketlerle ilişkileri olan kamu görevlilerinin, uygunsuz davranış şüphesi yaratmamak için azami şeffaflık göstermeleri gerektiğini söyledi."
-]
-},
-"https://www.myjoyonline.com/cocobod-begins-gh%c2%a23-2bn-payment-to-licensed-buying-companies-deputy-finance-minister/": {
-"p": [
-"The Ghana Cocoa Board (COCOBOD) has begun paying GH¢3.2 billion in arrears owed to Licensed Buying Companies (LBCs), Deputy Minister for Finance Thomas Nyarko Ampem has told Parliament.",
-"He said the Board had paid GH¢600 million, with another GH¢600 million expected to be paid the following day and GH¢2 billion on Monday.",
-"Speaking in Parliament, Mr Nyarko Ampem said the payments were being made as proceeds from cocoa shipments began coming in under a revised financing arrangement.",
-"He explained that the collapse of COCOBOD’s traditional syndicated loan arrangement had forced the Board to adopt a different approach to financing cocoa purchases and exports.",
-"Under the arrangement he described, COCOBOD ships cocoa and presents the necessary documents to buyers to receive payment. The proceeds are then used to settle outstanding obligations to the LBCs.",
-"\"A lot of shipments have been made. The receivables have started coming in today,\" he told the House.",
-"The financing difficulties stem from challenges in the cocoa sector after COCOBOD failed to secure its traditional syndicated loan facility for the 2024/25 season.",
-"The failure followed a significant shortfall in cocoa production during the 2023/24 season. COCOBOD had projected output of 800,000 tonnes but produced 432,145 tonnes, leaving 333,767 tonnes of contracted cocoa to be rolled over into subsequent contracts. The shortfall and related financial pressures affected the Board's ability to meet its financing obligations and contributed to the loss of access to traditional syndicated funding.",
-"COCOBOD subsequently relied on arrangements under which international buyers financed cocoa purchases, a model that also contributed to liquidity pressures and delays in payments to LBCs. In February 2026, the government announced plans to replace the syndicated loan and buyer-financed arrangements with a domestic cocoa bond financing model.",
-"Mr Nyarko Ampem acknowledged concerns raised by the Minority Chief Whip about the difficulties facing COCOBOD and delays in payments to the companies.",
-"He, however, assured Parliament that the situation was under control, explaining that the Board would continue making payments as proceeds from cocoa exports were received.",
-"\"In due course, we can come back to the House and give a detailed statement to honourable members and the whole of Ghana,\" he said."
-],
-"pTR": [
-"Maliye Bakan Yardımcısı Thomas Nyarko Ampem Parlamentoya yaptığı açıklamada, Gana Kakao Kurulu'nun (COCOBOD), Lisanslı Satın Alma Şirketlerine (LBC'ler) olan 3,2 milyar GH¢ borcunu ödemeye başladığını söyledi.",
-"Kurulun 600 milyon GH¢ ödediğini, ertesi gün 600 milyon GH¢ ve Pazartesi günü 2 milyar GH¢ ödenmesinin beklendiğini söyledi.",
-"Parlamentoda konuşan Bay Nyarko Ampem, ödemelerin, gözden geçirilmiş bir finansman düzenlemesi kapsamında kakao sevkiyatlarından elde edilen gelirlerin gelmeye başlamasıyla yapıldığını söyledi.",
-"COCOBOD'un geleneksel sendikasyon kredisi düzenlemesinin çöküşünün, Kurul'u kakao alımlarını ve ihracatını finanse etme konusunda farklı bir yaklaşım benimsemeye zorladığını açıkladı.",
-"Açıkladığı düzenleme kapsamında COCOBOD, kakaoyu gönderiyor ve ödemeyi alabilmeleri için alıcılara gerekli belgeleri sunuyor. Gelirler daha sonra LBC'lere olan ödenmemiş yükümlülüklerin yerine getirilmesi için kullanılıyor.",
-"Temsilciler Meclisi'ne \"Çok sayıda sevkiyat yapıldı. Alacaklar bugün gelmeye başladı\" dedi.",
-"Finansman zorlukları, COCOBOD'un 2024/25 sezonu için geleneksel sendikasyon kredisini sağlayamamasının ardından kakao sektöründe yaşanan zorluklardan kaynaklanıyor.",
-"Başarısızlık, 2023/24 sezonunda kakao üretiminde yaşanan önemli bir açığın ardından geldi. COCOBOD, 800.000 ton üretim öngörmüştü ancak 432.145 ton üreterek, sonraki sözleşmelere devredilecek 333.767 ton sözleşmeli kakao bıraktı. Açık ve buna bağlı mali baskılar, Yönetim Kurulu'nun finansman yükümlülüklerini yerine getirme kabiliyetini etkilemiş ve geleneksel sendikasyon finansmanına erişim kaybına katkıda bulunmuştur.",
-"COCOBOD daha sonra uluslararası alıcıların kakao alımlarını finanse ettiği düzenlemelere güvendi; bu model aynı zamanda likidite baskılarına ve LBC'lere yapılan ödemelerde gecikmelere de katkıda bulundu. Şubat 2026'da hükümet, sendikasyon kredisini ve alıcı tarafından finanse edilen düzenlemeleri yerli kakao tahvili finansman modeliyle değiştirme planlarını duyurdu.",
-"Bay Nyarko Ampem, Azınlık Şefi Whip'in COCOBOD'un karşılaştığı zorluklar ve şirketlere yapılan ödemelerdeki gecikmeler konusunda dile getirdiği endişeleri kabul etti.",
-"Ancak kendisi, Parlamentoya durumun kontrol altında olduğuna dair güvence verdi ve Kurulun kakao ihracatından elde edilen gelirler alındıkça ödeme yapmaya devam edeceğini açıkladı.",
-"\"Zamanı gelince Meclis'e geri dönebilir ve saygıdeğer üyelere ve tüm Gana'ya ayrıntılı bir açıklama yapabiliriz\" dedi."
 ]
 },
 "https://www.myjoyonline.com/cocobod-raises-free-cocoa-seedling-distribution-to-55-million/": {
