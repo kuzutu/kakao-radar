@@ -1,10 +1,49 @@
 {
- "uretim": "2026-12-29T02:37:00.251868+00:00",
+ "uretim": "2026-12-29T10:02:47.545580+00:00",
  "kaynakSayisi": 27,
- "calisanKaynak": 18,
- "haberSayisi": 103,
+ "calisanKaynak": 17,
+ "haberSayisi": 93,
  "cevirili": true,
  "haberler": [
+  {
+   "baslik": "Arabica retreats below 290¢ in thin holiday trade (28 December 2026)",
+   "link": "https://www.cocoaintel.com/arabica-retreats-below-290c-in-thin-holiday-trade-28-december-2026/",
+   "tarih": "2026-12-29T07:00:00+00:00",
+   "ozet": "Monday’s shortened New York session saw March 2027 Arabica fall 5.35¢ (1.83%) to 287.80¢/lb, giving back part of last week’s rally. The market opened at its session high of 292.00¢, moved down to 285.55¢ and recovered",
+   "kaynak": "CocoaIntel",
+   "grup": "CocoaIntel",
+   "alan": "cocoaintel.com",
+   "w": 1.1,
+   "kaynakUyari": "",
+   "baslikTR": "Arabica zayıf tatil ticaretinde 290 sentin altına geriledi (28 Aralık 2026)",
+   "okunur": true
+  },
+  {
+   "baslik": "Raw Sugar Hits a Five-Week Low as Indian Buyers Hold Back (28 December 2026)",
+   "link": "https://www.cocoaintel.com/raw-sugar-hits-a-five-week-low-as-indian-buyers-hold-back-28-december-2026/",
+   "tarih": "2026-12-29T07:00:00+00:00",
+   "ozet": "",
+   "kaynak": "CocoaIntel",
+   "grup": "CocoaIntel",
+   "alan": "cocoaintel.com",
+   "w": 1.1,
+   "kaynakUyari": "",
+   "baslikTR": "Hintli Alıcıların Geri Çekilmesiyle Ham Şeker Beş Haftanın En Düşük Seviyesine Ulaştı (28 Aralık 2026)",
+   "okunur": true
+  },
+  {
+   "baslik": "New York Cocoa Falls as Ivorian Arrivals Reach 81,000 Tonnes (28 December 2026)",
+   "link": "https://www.cocoaintel.com/new-york-cocoa-falls-as-ivorian-arrivals-reach-81-000-tonnes-28-december-2026/",
+   "tarih": "2026-12-29T07:00:00+00:00",
+   "ozet": "New York cocoa fell 0.93% to $5,647 as Ivorian port arrivals rose 35% year on year, though a persistent seasonal shortfall cushioned the decline.",
+   "kaynak": "CocoaIntel",
+   "grup": "CocoaIntel",
+   "alan": "cocoaintel.com",
+   "w": 1.1,
+   "kaynakUyari": "",
+   "baslikTR": "Fildişi Sahili'nden Gelenlerin 81.000 Tona Ulaşmasıyla New York Kakao Düşüyor (28 Aralık 2026)",
+   "okunur": true
+  },
   {
    "baslik": "Dollar Strength Undercuts Cocoa Prices",
    "link": "https://www.barchart.com/story/news/9456844/dollar-strength-undercuts-cocoa-prices",
@@ -172,19 +211,6 @@
    "w": 1.3,
    "kaynakUyari": "ICCO — haber sayfasi acik, ancak istatistik yayinlari (Quarterly Bulletin, aylik piyasa raporu) ucretli ICCO e-Shop uyeligi gerektirir.",
    "baslikTR": "ED(MEM) 1336 – DUYURU ŞUBAT 2027 TOPLANTILARI",
-   "okunur": true
-  },
-  {
-   "baslik": "Christmas chocolate shrinkflation hits, as shoppers seek cheaper alternatives",
-   "link": "https://www.confectioneryproduction.com/news/60790/christmas-chocolate-shrinkflation-bites-as-shoppers-seek-cheaper-alternatives/",
-   "tarih": "2026-12-23T15:08:31+00:00",
-   "ozet": "",
-   "kaynak": "Confectionery Production",
-   "grup": "Confectionery Production",
-   "alan": "confectioneryproduction.com",
-   "w": 0.8,
-   "kaynakUyari": "",
-   "baslikTR": "Alışveriş yapanlar daha ucuz alternatifler ararken Noel çikolatasında düşüş yaşanıyor",
    "okunur": true
   },
   {
@@ -396,19 +422,6 @@
    "okunur": true
   },
   {
-   "baslik": "Global Christmas chocolate 2026 review",
-   "link": "https://www.confectioneryproduction.com/feature/60772/global-christmas-chocolate-2026-review/",
-   "tarih": "2026-12-22T14:04:22+00:00",
-   "ozet": "",
-   "kaynak": "Confectionery Production",
-   "grup": "Confectionery Production",
-   "alan": "confectioneryproduction.com",
-   "w": 0.8,
-   "kaynakUyari": "",
-   "baslikTR": "Küresel Noel çikolatası 2026 incelemesi",
-   "okunur": true
-  },
-  {
    "baslik": "London Cocoa Faces a Tighter Start to 2027 as EUDR Looms",
    "link": "https://cocoaradar.com/london-cocoa-faces-a-tighter-start-to-2027-as-eudr-looms/",
    "tarih": "2026-12-22T13:36:00+00:00",
@@ -526,19 +539,6 @@
    "okunur": true
   },
   {
-   "baslik": "Exclusive: Behind the scenes at Leonidas latest Belgian chocolate production site",
-   "link": "https://www.confectioneryproduction.com/feature/60721/exclusive-behind-the-scenes-at-leonidas-latest-belgian-chocolate-processing/",
-   "tarih": "2026-12-21T11:51:53+00:00",
-   "ozet": "",
-   "kaynak": "Confectionery Production",
-   "grup": "Confectionery Production",
-   "alan": "confectioneryproduction.com",
-   "w": 0.8,
-   "kaynakUyari": "",
-   "baslikTR": "Ayrıcalıklı: Leonidas'ın en son Belçika çikolata üretim tesisinin perde arkası",
-   "okunur": true
-  },
-  {
    "baslik": "India’s Import Outlook Helps Sugar Post Its First Weekly Gain Since November (18 December 2026)",
    "link": "https://www.cocoaintel.com/indias-import-outlook-helps-sugar-post-its-first-weekly-gain-since-november-18-december-2026/",
    "tarih": "2026-12-21T07:00:00+00:00",
@@ -575,19 +575,6 @@
    "w": 1.1,
    "kaynakUyari": "",
    "baslikTR": "Batı Afrika Mahsul Riskleri Arttıkça Kakaonun Yaz Primi Genişliyor (18 Aralık 2026)",
-   "okunur": true
-  },
-  {
-   "baslik": "Exclusive: Taking Witor’s chocolate from Italian masterclass to US expansion",
-   "link": "https://www.confectioneryproduction.com/news/60712/exclusive-taking-witors-chocolate-from-italian-masterclass-to-us-expansion/",
-   "tarih": "2026-12-20T09:22:51+00:00",
-   "ozet": "",
-   "kaynak": "Confectionery Production",
-   "grup": "Confectionery Production",
-   "alan": "confectioneryproduction.com",
-   "w": 0.8,
-   "kaynakUyari": "",
-   "baslikTR": "Ayrıcalıklı: Witor'un çikolatasını İtalyan ustalık sınıfından ABD'deki genişlemeye taşımak",
    "okunur": true
   },
   {
@@ -643,45 +630,6 @@
    "okunur": true
   },
   {
-   "baslik": "Arabica hits a six-week high and the ICE grading queue shrinks 48% (17 December 2026)",
-   "link": "https://www.cocoaintel.com/arabica-hits-a-six-week-high-and-the-ice-grading-queue-shrinks-48-17-december-2026/",
-   "tarih": "2026-12-18T07:00:00+00:00",
-   "ozet": "",
-   "kaynak": "CocoaIntel",
-   "grup": "CocoaIntel",
-   "alan": "cocoaintel.com",
-   "w": 1.1,
-   "kaynakUyari": "",
-   "baslikTR": "Arabica altı haftanın en yüksek seviyesine ulaştı ve ICE derecelendirme sırası %48 azaldı (17 Aralık 2026)",
-   "okunur": true
-  },
-  {
-   "baslik": "Raw Sugar Reaches 17.87¢ as India Forecasts Imports of 2–3 Million Tonnes (17 December 2026)",
-   "link": "https://www.cocoaintel.com/raw-sugar-reaches-17-87c-as-india-forecasts-imports-of-2-3-million-tonnes-17-december-2026/",
-   "tarih": "2026-12-18T07:00:00+00:00",
-   "ozet": "",
-   "kaynak": "CocoaIntel",
-   "grup": "CocoaIntel",
-   "alan": "cocoaintel.com",
-   "w": 1.1,
-   "kaynakUyari": "",
-   "baslikTR": "Hindistan'ın 2-3 Milyon Ton İthalat Tahmin Etmesiyle Ham Şeker 17,87 ¢'ye Ulaştı (17 Aralık 2026)",
-   "okunur": true
-  },
-  {
-   "baslik": "Cocoa Rallies as Harmattan Winds Raise West African Supply Concerns Despite Weaker Ivorian Grindings (17 December 2026)",
-   "link": "https://www.cocoaintel.com/cocoa-rallies-as-harmattan-winds-raise-west-african-supply-concerns-despite-weaker-ivorian-grindings-17-december-2026/",
-   "tarih": "2026-12-18T07:00:00+00:00",
-   "ozet": "",
-   "kaynak": "CocoaIntel",
-   "grup": "CocoaIntel",
-   "alan": "cocoaintel.com",
-   "w": 1.1,
-   "kaynakUyari": "",
-   "baslikTR": "Harmattan Rüzgarları, Fildişi Sahili'ndeki Zayıf Öğütmelere Rağmen Batı Afrika Tedarik Endişelerini Artırırken Kakao Yükseliyor (17 Aralık 2026)",
-   "okunur": true
-  },
-  {
    "baslik": "Mondelēz gets head start on Easter 2027",
    "link": "https://www.confectionerynews.com/Article/2026/12/17/mondelez-unveils-easter-2027-range-with-cadbury-and-toblerone-chocolate-eggs/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS",
    "tarih": "2026-12-17T15:32:50+00:00",
@@ -734,19 +682,6 @@
    "okunur": true
   },
   {
-   "baslik": "Significant mapping gains claimed with ofi’s latest Cocoa Compass report",
-   "link": "https://www.confectioneryproduction.com/news/60681/significant-mapping-gains-claimed-with-ofis-latest-cocoa-compass-report/",
-   "tarih": "2026-12-16T15:51:01+00:00",
-   "ozet": "",
-   "kaynak": "Confectionery Production",
-   "grup": "Confectionery Production",
-   "alan": "confectioneryproduction.com",
-   "w": 0.8,
-   "kaynakUyari": "",
-   "baslikTR": "Ofi'nin en son Kakao Pusulası raporuyla önemli haritalama kazanımları elde edildiği iddia edildi",
-   "okunur": true
-  },
-  {
    "baslik": "How Ready Is ofi’s Cocoa Supply For The EUDR?",
    "link": "https://cocoaradar.com/how-ready-is-ofis-cocoa-supply-for-the-eudr/",
    "tarih": "2026-12-16T15:07:00+00:00",
@@ -757,32 +692,6 @@
    "w": 1.2,
    "kaynakUyari": "CocoaRadar — ConfectioneryNews eski editoru Anthony Myers tarafindan kuruldu. Haberlerin bir kismi ucretsiz, \"Pro Intelligence Brief\" gibi derin analizler ucretli abonelik gerektirir.",
    "baslikTR": "Ofi’nin EUDR İçin Kakao Tedariği Ne Kadar Hazır?",
-   "okunur": true
-  },
-  {
-   "baslik": "Ghana’s Cocobod unveils plans for cocoa community scholarships",
-   "link": "https://www.confectioneryproduction.com/news/60678/ghanas-cocobod-unveils-plans-for-cocoa-community-scholarships/",
-   "tarih": "2026-12-16T13:52:39+00:00",
-   "ozet": "",
-   "kaynak": "Confectionery Production",
-   "grup": "Confectionery Production",
-   "alan": "confectioneryproduction.com",
-   "w": 0.8,
-   "kaynakUyari": "",
-   "baslikTR": "Gana'daki Cocobod, kakao topluluğu bursları planlarını açıkladı",
-   "okunur": true
-  },
-  {
-   "baslik": "International Cocoa Initiative issues key update on EU Forced Labour Regulation",
-   "link": "https://www.confectioneryproduction.com/news/60674/international-cocoa-initiative-issues-key-update-on-eu-forced-labour-regulation/",
-   "tarih": "2026-12-16T11:28:48+00:00",
-   "ozet": "",
-   "kaynak": "Confectionery Production",
-   "grup": "Confectionery Production",
-   "alan": "confectioneryproduction.com",
-   "w": 0.8,
-   "kaynakUyari": "",
-   "baslikTR": "Uluslararası Kakao Girişimi, AB Zorunlu Çalıştırma Yönetmeliğine ilişkin önemli güncelleme yayınladı",
    "okunur": true
   },
   {
@@ -955,19 +864,6 @@
    "okunur": true
   },
   {
-   "baslik": "Hames Chocolates releases largest-ever Christmas confectionery range",
-   "link": "https://www.confectioneryproduction.com/news/60643/lincolnshires-hames-chocolates-releases-largest-ever-confectionery-range/",
-   "tarih": "2026-12-14T12:53:52+00:00",
-   "ozet": "",
-   "kaynak": "Confectionery Production",
-   "grup": "Confectionery Production",
-   "alan": "confectioneryproduction.com",
-   "w": 0.8,
-   "kaynakUyari": "",
-   "baslikTR": "Hames Chocolates şimdiye kadarki en geniş Noel şekerleme serisini piyasaya sürüyor",
-   "okunur": true
-  },
-  {
    "baslik": "EXCLUSIVE: World Cocoa Foundation Appoints Nadine Gbossa as President",
    "link": "https://cocoaradar.com/exclusive-world-cocoa-foundation-appoints-nadine-gbossa-as-president/",
    "tarih": "2026-12-14T10:36:06+00:00",
@@ -1098,19 +994,6 @@
    "okunur": true
   },
   {
-   "baslik": "Colombia’s Luker Chocolate partners with Little Moons for notable cocoa initiative",
-   "link": "https://www.confectioneryproduction.com/news/60556/colombias-luker-chocolate-partners-with-little-moons-for-notable-cocoa-initiative/",
-   "tarih": "2026-12-07T17:43:28+00:00",
-   "ozet": "",
-   "kaynak": "Confectionery Production",
-   "grup": "Confectionery Production",
-   "alan": "confectioneryproduction.com",
-   "w": 0.8,
-   "kaynakUyari": "",
-   "baslikTR": "Kolombiyalı Luker Chocolate, kayda değer kakao girişimi için Little Moons ile ortak oldu",
-   "okunur": true
-  },
-  {
    "baslik": "ED(MEM) 1335 – Call for submission 2027 ICCO Ad Hoc Panel Fine Flavour Cocoa",
    "link": "https://www.icco.org/edmem-1335-call-for-submission-2027-icco-ad-hoc-panel-fine-flavour-cocoa/",
    "tarih": "2026-12-07T17:27:09+00:00",
@@ -1186,19 +1069,6 @@
    "w": 1.15,
    "kaynakUyari": "",
    "baslikTR": "42. Gana Ulusal Çiftçiler Günü'nde Kakao Çiftçileri Onurlandırıldı",
-   "okunur": true
-  },
-  {
-   "baslik": "Fairtrade International launches Fairer Futures scheme assisting cocoa communities",
-   "link": "https://www.confectioneryproduction.com/news/60550/fairtrade-international-launches-fairer-futures-scheme-assisting-cocoa-communities/",
-   "tarih": "2026-12-04T21:32:03+00:00",
-   "ozet": "",
-   "kaynak": "Confectionery Production",
-   "grup": "Confectionery Production",
-   "alan": "confectioneryproduction.com",
-   "w": 0.8,
-   "kaynakUyari": "",
-   "baslikTR": "Fairtrade International, kakao topluluklarına yardımcı olan Daha Adil Vadeli İşlemler programını başlattı",
    "okunur": true
   },
   {
@@ -1349,7 +1219,7 @@
   [
    "ICCO",
    "7 haber",
-   1050,
+   1015,
    "https://www.icco.org/wp-json/wp/v2/posts?per_page=20&orderby=date&order=desc&_fields=title,link,date,excerpt",
    "dogrudan",
    null,
@@ -1358,7 +1228,7 @@
   [
    "CIGHCI · Fildişi-Gana",
    "10 kayit var ama hepsi 60 gunden eski",
-   6611,
+   7406,
    "",
    "",
    null,
@@ -1367,7 +1237,7 @@
   [
    "ECA · Avrupa öğütme",
    "3 haber",
-   2587,
+   2470,
    "https://www.eurococoa.com/?s=cocoa&feed=rss2",
    "dogrudan",
    null,
@@ -1376,7 +1246,7 @@
   [
    "CAOBISCO · AB sanayi",
    "konuya uyan haber yok (20 kayit tarandi)",
-   58089,
+   58719,
    "",
    "",
    null,
@@ -1385,7 +1255,7 @@
   [
    "CocoaRadar",
    "15 haber",
-   94,
+   142,
    "https://cocoaradar.com/archive/rss/",
    "dogrudan",
    null,
@@ -1394,7 +1264,7 @@
   [
    "World Cocoa Foundation",
    "5 haber",
-   643,
+   534,
    "https://worldcocoafoundation.org/news-and-resources/resources-feed.xml",
    "onbellek",
    null,
@@ -1403,7 +1273,7 @@
   [
    "The Cocoa Post",
    "3 haber",
-   1125,
+   1123,
    "https://thecocoapost.com/feed/",
    "dogrudan",
    null,
@@ -1412,7 +1282,7 @@
   [
    "CocoaIntel",
    "15 haber",
-   318,
+   326,
    "https://www.cocoaintel.com/feed/",
    "dogrudan",
    null,
@@ -1421,7 +1291,7 @@
   [
    "Panamir",
    "2 haber",
-   3222,
+   2675,
    "https://panamir.com/wp-json/wp/v2/pages?per_page=20&orderby=date&order=desc&search=cocoa&_fields=title,link,date,excerpt",
    "dogrudan",
    null,
@@ -1430,7 +1300,7 @@
   [
    "Barchart · Softs",
    "4 haber",
-   180,
+   278,
    "https://www.barchart.com/news/rss/commodities/softs",
    "dogrudan",
    null,
@@ -1439,7 +1309,7 @@
   [
    "ConfectioneryNews",
    "4 haber",
-   363,
+   588,
    "https://www.confectionerynews.com/arc/outboundfeeds/rss/",
    "dogrudan",
    null,
@@ -1448,7 +1318,7 @@
   [
    "FoodNavigator",
    "1 haber",
-   140,
+   548,
    "https://www.foodnavigator.com/arc/outboundfeeds/rss/",
    "dogrudan",
    null,
@@ -1457,7 +1327,7 @@
   [
    "Food Manufacture",
    "konuya uyan haber yok (20 kayit tarandi)",
-   11405,
+   7418,
    "",
    "",
    null,
@@ -1466,7 +1336,7 @@
   [
    "Bakery & Snacks",
    "2 haber",
-   155,
+   335,
    "https://www.bakeryandsnacks.com/arc/outboundfeeds/rss/",
    "dogrudan",
    null,
@@ -1474,17 +1344,17 @@
   ],
   [
    "Confectionery Production",
-   "10 haber",
-   7727,
-   "https://www.confectioneryproduction.com/?s=cocoa&feed=rss2",
-   "dogrudan",
+   "worker: The read operation timed out | allorigins: The read operation ",
+   261053,
+   "",
+   "",
    null,
    0
   ],
   [
    "MyJoyOnline · GH",
    "17 haber",
-   1074,
+   908,
    "https://www.myjoyonline.com/?s=cocoa&feed=rss2",
    "dogrudan",
    null,
@@ -1493,7 +1363,7 @@
   [
    "AIP · CI resmî ajans",
    "2 haber",
-   11920,
+   21494,
    "https://www.aip.ci/?s=cacao&feed=rss2",
    "dogrudan",
    null,
@@ -1502,7 +1372,7 @@
   [
    "Sika Finance · CI",
    "worker: HTTP Error 404: Not Found | allorigins: The read operation tim",
-   32795,
+   32688,
    "",
    "",
    null,
@@ -1510,8 +1380,8 @@
   ],
   [
    "Business in Cameroon",
-   "besleme tanimsiz (186840 bayt, vekil)",
-   13483,
+   "besleme tanimsiz (184194 bayt, vekil)",
+   21719,
    "",
    "",
    null,
@@ -1520,7 +1390,7 @@
   [
    "Investir au Cameroun",
    "worker: HTTP Error 500: Internal Server Err | allorigins: The read ope",
-   21087,
+   20161,
    "",
    "",
    null,
@@ -1528,8 +1398,8 @@
   ],
   [
    "BusinessDay · NG",
-   "besleme tanimsiz (87467 bayt, vekil)",
-   6593,
+   "besleme tanimsiz (87466 bayt, vekil)",
+   5627,
    "",
    "",
    null,
@@ -1538,16 +1408,16 @@
   [
    "Anecacao · EC",
    "1 haber",
-   4438,
+   2018,
    "https://www.anecacao.com/feed/",
-   "vekil",
+   "dogrudan",
    null,
    9
   ],
   [
    "Intl Cocoa Initiative",
    "8 haber",
-   646,
+   697,
    "https://www.cocoainitiative.org/rss.xml",
    "onbellek",
    null,
@@ -1556,7 +1426,7 @@
   [
    "Bank of Ghana",
    "konuya uyan haber yok (10 kayit tarandi)",
-   26959,
+   35253,
    "",
    "",
    null,
@@ -1565,7 +1435,7 @@
   [
    "3News · GH",
    "6 haber",
-   2361,
+   2529,
    "https://3news.com/tag/cocoa/feed/",
    "dogrudan",
    null,
@@ -1573,8 +1443,8 @@
   ],
   [
    "Asaase Radio · GH",
-   "worker: HTTP Error 403: Forbidden | allorigins: The read operation tim",
-   21373,
+   "worker: HTTP Error 403: Forbidden | allorigins: HTTP Error 520: <none>",
+   24050,
    "",
    "",
    null,
@@ -1583,9 +1453,9 @@
   [
    "Ghanaian Times",
    "2 haber",
-   1002179,
+   4827,
    "https://www.ghanaiantimes.com.gh/?s=cocoa&feed=rss2",
-   "vekil",
+   "dogrudan",
    null,
    0
   ]
