@@ -1,10 +1,36 @@
 {
- "uretim": "2026-12-30T11:16:57.322612+00:00",
+ "uretim": "2026-12-30T18:59:06.985956+00:00",
  "kaynakSayisi": 27,
- "calisanKaynak": 18,
- "haberSayisi": 101,
+ "calisanKaynak": 19,
+ "haberSayisi": 102,
  "cevirili": true,
  "haberler": [
+  {
+   "baslik": "Dollar Strength and Rising ICE Inventories Weigh on Cocoa Prices",
+   "link": "https://www.barchart.com/story/news/9482084/dollar-strength-and-rising-ice-inventories-weigh-on-cocoa-prices",
+   "tarih": "2026-12-30T17:05:14+00:00",
+   "ozet": "March ICE NY cocoa (CCH27 ) is down -219 (-3.96%) today, and March ICE London cocoa #7 (CAH27 ) is down -177 (-3.80%). Cocoa prices extended Tuesday’s slide today and fell to 2-week lows, weighed down by a stronger dollar. The dollar index ($DXY ) rallied to a",
+   "kaynak": "Barchart · Softs",
+   "grup": "Barchart · Softs",
+   "alan": "barchart.com",
+   "w": 1.0,
+   "kaynakUyari": "",
+   "baslikTR": "Doların Gücü ve Artan ICE Stokları Kakao Fiyatlarını Etkiliyor",
+   "okunur": false
+  },
+  {
+   "baslik": "Côte d’Ivoire-AIP/ Foncier sous tension, déguerpissements, vie chère et crise du cacao, une année de défis et de rebondissements (Rétro 2026)",
+   "link": "https://www.aip.ci/cote-divoire-aip-foncier-sous-tension-deguerpissements-vie-chere-et-crise-du-cacao-une-annee-de-defis-et-de-rebondissements-retro-2026/?utm_source=rss&utm_medium=rss&utm_campaign=cote-divoire-aip-foncier-sous-tension-deguerpissements-vie-chere-et-crise-du-cacao-une-annee-de-defis-et-de-rebondissements-retro-2026",
+   "tarih": "2026-12-30T13:09:38+00:00",
+   "ozet": "",
+   "kaynak": "AIP · CI resmî ajans",
+   "grup": "AIP · CI resmî ajans",
+   "alan": "aip.ci",
+   "w": 1.0,
+   "kaynakUyari": "",
+   "baslikTR": "Fildişi Sahili-AIP/ Gerilim altındaki topraklar, tahliyeler, yüksek yaşam maliyeti ve kakao krizi, zorluklar, iniş çıkışlar ve dönüşlerle dolu bir yıl (Retro 2026)",
+   "okunur": true
+  },
   {
    "baslik": "Raw sugar rally fades as whites fall below $500 (29 December 2026)",
    "link": "https://www.cocoaintel.com/raw-sugar-rally-fades-as-whites-fall-below-500-29-december-2026/",
@@ -110,32 +136,6 @@
    "okunur": true
   },
   {
-   "baslik": "Dollar Strength Undercuts Cocoa Prices",
-   "link": "https://www.barchart.com/story/news/9456844/dollar-strength-undercuts-cocoa-prices",
-   "tarih": "2026-12-28T19:23:48+00:00",
-   "ozet": "March ICE NY cocoa (CCH27 ) closed down -55 (-0.97%) on Monday, and March ICE London cocoa #7 (CAH27 ) did not trade, as UK markets were closed for the Boxing Day holiday. NY cocoa prices settled lower Monday, amid a stronger dollar ($DXY ). Also, signs of lar",
-   "kaynak": "Barchart · Softs",
-   "grup": "Barchart · Softs",
-   "alan": "barchart.com",
-   "w": 1.0,
-   "kaynakUyari": "",
-   "baslikTR": "Doların Gücü Kakao Fiyatlarını Düşürdü",
-   "okunur": false
-  },
-  {
-   "baslik": "NY Cocoa Prices Pressured by a Stronger Dollar",
-   "link": "https://www.barchart.com/story/news/9455552/ny-cocoa-prices-pressured-by-a-stronger-dollar",
-   "tarih": "2026-12-28T17:08:33+00:00",
-   "ozet": "March ICE NY cocoa (CCH27 ) is down -45 (-0.79%) today, and March ICE London cocoa #7 (CAH27 ) is not trading, with UK markets closed for the Boxing Day holiday. NY cocoa prices are under pressure today from a stronger dollar ($DXY ). Also, signs of larger glo",
-   "kaynak": "Barchart · Softs",
-   "grup": "Barchart · Softs",
-   "alan": "barchart.com",
-   "w": 1.0,
-   "kaynakUyari": "",
-   "baslikTR": "NY Kakao Fiyatları Güçlenen Dolar Tarafından Baskılanıyor",
-   "okunur": false
-  },
-  {
    "baslik": "CHRAJ clears COCOBOD Deputy CEO Ato Boateng of abuse of office allegations",
    "link": "https://www.myjoyonline.com/chraj-clears-cocobod-deputy-ceo-ato-boateng-of-abuse-of-office-allegations/",
    "tarih": "2026-12-28T12:23:47+00:00",
@@ -160,6 +160,19 @@
    "kaynakUyari": "",
    "baslikTR": "CHRAJ, COCOBOD CEO yardımcısına Atlas Commodities'in ilgisini beyan etmesini ve kendisini ilgili konulardan geri çekmesini emretti",
    "okunur": true
+  },
+  {
+   "baslik": "Europe’s proposed partnership with Nigeria will be tested at the cocoa farm",
+   "link": "https://businessday.ng/pro/article/europes-proposed-partnership-with-nigeria-will-be-tested-at-the-cocoa-farm/",
+   "tarih": "2026-12-28T10:13:24+00:00",
+   "ozet": "",
+   "kaynak": "BusinessDay · NG",
+   "grup": "BusinessDay · NG",
+   "alan": "businessday.ng",
+   "w": 0.9,
+   "kaynakUyari": "",
+   "baslikTR": "Avrupa'nın Nijerya ile önerdiği ortaklık kakao çiftliğinde test edilecek",
+   "okunur": false
   },
   {
    "baslik": "Cheaper Raws Lift the March White Sugar Premium to $125.09 per Tonne (24 December 2026)",
@@ -1323,7 +1336,7 @@
   [
    "ICCO",
    "7 haber",
-   871,
+   1067,
    "https://www.icco.org/wp-json/wp/v2/posts?per_page=20&orderby=date&order=desc&_fields=title,link,date,excerpt",
    "dogrudan",
    null,
@@ -1332,7 +1345,7 @@
   [
    "CIGHCI · Fildişi-Gana",
    "10 kayit var ama hepsi 60 gunden eski",
-   7150,
+   6643,
    "",
    "",
    null,
@@ -1341,7 +1354,7 @@
   [
    "ECA · Avrupa öğütme",
    "3 haber",
-   1984,
+   2590,
    "https://www.eurococoa.com/?s=cocoa&feed=rss2",
    "dogrudan",
    null,
@@ -1350,7 +1363,7 @@
   [
    "CAOBISCO · AB sanayi",
    "konuya uyan haber yok (20 kayit tarandi)",
-   56245,
+   57974,
    "",
    "",
    null,
@@ -1359,7 +1372,7 @@
   [
    "CocoaRadar",
    "15 haber",
-   203,
+   97,
    "https://cocoaradar.com/archive/rss/",
    "dogrudan",
    null,
@@ -1368,7 +1381,7 @@
   [
    "World Cocoa Foundation",
    "5 haber",
-   393,
+   670,
    "https://worldcocoafoundation.org/news-and-resources/resources-feed.xml",
    "onbellek",
    null,
@@ -1377,7 +1390,7 @@
   [
    "The Cocoa Post",
    "3 haber",
-   1222,
+   1087,
    "https://thecocoapost.com/feed/",
    "dogrudan",
    null,
@@ -1386,7 +1399,7 @@
   [
    "CocoaIntel",
    "15 haber",
-   303,
+   386,
    "https://www.cocoaintel.com/feed/",
    "dogrudan",
    null,
@@ -1395,7 +1408,7 @@
   [
    "Panamir",
    "2 haber",
-   1798,
+   2764,
    "https://panamir.com/wp-json/wp/v2/pages?per_page=20&orderby=date&order=desc&search=cocoa&_fields=title,link,date,excerpt",
    "dogrudan",
    null,
@@ -1403,8 +1416,8 @@
   ],
   [
    "Barchart · Softs",
-   "4 haber",
-   245,
+   "3 haber",
+   132,
    "https://www.barchart.com/news/rss/commodities/softs",
    "dogrudan",
    null,
@@ -1413,7 +1426,7 @@
   [
    "ConfectioneryNews",
    "4 haber",
-   311,
+   205,
    "https://www.confectionerynews.com/arc/outboundfeeds/rss/",
    "dogrudan",
    null,
@@ -1422,7 +1435,7 @@
   [
    "FoodNavigator",
    "1 haber",
-   300,
+   114,
    "https://www.foodnavigator.com/arc/outboundfeeds/rss/",
    "dogrudan",
    null,
@@ -1431,7 +1444,7 @@
   [
    "Food Manufacture",
    "konuya uyan haber yok (20 kayit tarandi)",
-   7125,
+   9374,
    "",
    "",
    null,
@@ -1440,7 +1453,7 @@
   [
    "Bakery & Snacks",
    "2 haber",
-   324,
+   739,
    "https://www.bakeryandsnacks.com/arc/outboundfeeds/rss/",
    "dogrudan",
    null,
@@ -1449,7 +1462,7 @@
   [
    "Confectionery Production",
    "9 haber",
-   5770,
+   5238,
    "https://www.confectioneryproduction.com/?s=cocoa&feed=rss2",
    "dogrudan",
    null,
@@ -1458,7 +1471,7 @@
   [
    "MyJoyOnline · GH",
    "16 haber",
-   1056,
+   497,
    "https://www.myjoyonline.com/?s=cocoa&feed=rss2",
    "dogrudan",
    null,
@@ -1466,8 +1479,8 @@
   ],
   [
    "AIP · CI resmî ajans",
-   "2 haber",
-   13551,
+   "3 haber",
+   10673,
    "https://www.aip.ci/?s=cacao&feed=rss2",
    "dogrudan",
    null,
@@ -1476,7 +1489,7 @@
   [
    "Sika Finance · CI",
    "worker: HTTP Error 404: Not Found | allorigins: The read operation tim",
-   32870,
+   33130,
    "",
    "",
    null,
@@ -1484,8 +1497,8 @@
   ],
   [
    "Business in Cameroon",
-   "besleme tanimsiz (189520 bayt, vekil)",
-   23618,
+   "besleme tanimsiz (188888 bayt, vekil)",
+   21491,
    "",
    "",
    null,
@@ -1494,7 +1507,7 @@
   [
    "Investir au Cameroun",
    "worker: HTTP Error 500: Internal Server Err | allorigins: The read ope",
-   20443,
+   22641,
    "",
    "",
    null,
@@ -1502,26 +1515,26 @@
   ],
   [
    "BusinessDay · NG",
-   "besleme tanimsiz (86707 bayt, vekil)",
-   6730,
-   "",
-   "",
+   "1 haber",
+   1090,
+   "https://businessday.ng/category/agriculture/feed/",
+   "dogrudan",
    null,
    0
   ],
   [
    "Anecacao · EC",
    "1 haber",
-   2442,
+   4000,
    "https://www.anecacao.com/feed/",
-   "dogrudan",
+   "vekil",
    null,
    9
   ],
   [
    "Intl Cocoa Initiative",
    "8 haber",
-   421,
+   660,
    "https://www.cocoainitiative.org/rss.xml",
    "onbellek",
    null,
@@ -1530,7 +1543,7 @@
   [
    "Bank of Ghana",
    "konuya uyan haber yok (10 kayit tarandi)",
-   28644,
+   36027,
    "",
    "",
    null,
@@ -1539,7 +1552,7 @@
   [
    "3News · GH",
    "6 haber",
-   2053,
+   2829,
    "https://3news.com/tag/cocoa/feed/",
    "dogrudan",
    null,
@@ -1548,7 +1561,7 @@
   [
    "Asaase Radio · GH",
    "worker: HTTP Error 403: Forbidden | allorigins: The read operation tim",
-   19132,
+   31501,
    "",
    "",
    null,
@@ -1557,9 +1570,9 @@
   [
    "Ghanaian Times",
    "2 haber",
-   5590,
+   997491,
    "https://www.ghanaiantimes.com.gh/?s=cocoa&feed=rss2",
-   "dogrudan",
+   "vekil",
    null,
    0
   ]
